@@ -1,0 +1,1 @@
+Collect test materials, expected answers, question relevance/correctness rubric, feedback correctness rubric, latency and usage/cost logs, baseline and main system comparison, time saved and at least one failure case. Never invent measurements.
