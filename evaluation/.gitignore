@@ -1,0 +1,6 @@
+.env
+env.txt
+venv/
+results/
+__pycache__/
+data/materials/
