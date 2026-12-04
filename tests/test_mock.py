@@ -1,5 +1,5 @@
 import unittest
-from shared import services
+from shared import mock_data as services
 from shared.mock_data import next_level
 class MockTests(unittest.TestCase):
     def test_flow(self):
