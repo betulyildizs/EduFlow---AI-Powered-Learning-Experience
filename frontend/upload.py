@@ -15,6 +15,6 @@ def render():
             st.session_state.material_text=text
             st.session_state.filename=file.name
             reset_outputs()
-            st.success('Material loaded (mock).')
+            st.success('Material loaded (mock).' if services.MODE == 'mock' else 'Material loaded.')
         except Exception as exc: st.error(str(exc))
     if st.session_state.filename: st.write('Current material:',st.session_state.filename)
