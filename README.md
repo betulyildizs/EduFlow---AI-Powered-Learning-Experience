@@ -40,27 +40,3 @@ Working live application with new material, summary, quiz, feedback and level ad
 
 ## Validation status
 Python mock unit tests and syntax checks run locally; Streamlit UI and real LLM integration have not been run in this environment. Install dependencies and smoke-test UI before team distribution or final merge. This starter uses fixed example content and is not suitable as a final submission.
-
-## Team Responsibilities & File Ownership
-
-| Role | Responsible Files and Directories |
-|---|---|
-| Member 1 - Team Leader & Integration | `backend/engine.py`, `backend/llm_service.py`, `backend/session.py`, `shared/`, `app.py`, `README.md`, `requirements.txt` |
-| Member 2 - Document Processing | `backend/document.py` |
-| Member 3 - Quiz & Summary Generation | `backend/generation.py` |
-| Member 4 - Feedback & Personalization | `backend/feedback.py` |
-| Member 5 - Evaluation | `evaluation/` |
-| Member 6 - Frontend & Research | `frontend/dashboard.py`, `frontend/upload.py`, `frontend/summary.py`, `frontend/quiz.py`, `frontend/results.py` |
-
-### Collaboration Rules
-
-- Pull the latest changes before starting development.
-- Work within your assigned files and directories.
-- Coordinate with the team leader before modifying shared contracts.
-- Preserve existing function signatures and data structures.
-- Use mock services until the real LLM integration is completed.
-- Pull the latest changes before pushing your commits.
-- Never commit API keys, .env files or virtual environments.
-- Test your changes before committing.
-- The team leader manages final integration and end-to-end testing.
-
