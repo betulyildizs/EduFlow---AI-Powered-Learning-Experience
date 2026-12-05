@@ -80,11 +80,14 @@ def render():
             f"Based on your score of **{result['score']:.0f}%**, your recommended level is "
             f"**{result['next_level']}**."
         )
-        if st.button(
+        def start_new_cycle():
+            st.session_state.level = result['next_level']
+            reset_outputs()
+            st.session_state.eduflow_navigation = 'Quiz'
+
+        st.button(
             f"Apply Recommended Level ({result['next_level']}) & Start New Cycle",
             type='primary',
             key='results_apply_level_btn',
-        ):
-            st.session_state.level = result['next_level']
-            reset_outputs()
-            st.rerun()
+            on_click=start_new_cycle,
+        )
