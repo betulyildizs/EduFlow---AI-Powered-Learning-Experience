@@ -11,11 +11,12 @@ Owner: Gonca Yıldız (Evaluation)
 | File | Purpose |
 |---|---|
 | `run_eval_app.py` | Main evaluation script. Evaluates any backend that implements the EduFlow service contract (`extract_text`, `generate_summary`, `generate_quiz`, `evaluate_quiz`). |
-| `team_adapter.py` | Runs the team's real backend (`backend/engine.py`) outside Streamlit for evaluation: replaces the Streamlit answer-key store with a dict (as in `tests/test_engine.py`), maps the evaluation `.env` to `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`, records token usage from API responses and retries HTTP 429/503. No team file is modified. |
+| `team_adapter.py` | Runs the team's real backend (`backend/engine.py`) outside Streamlit for evaluation: replaces the Streamlit answer-key store with a dict (as in `tests/test_engine.py`), maps the evaluation `.env` to `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`, records token usage and model time from API responses, and retries and counts HTTP 429/503 errors. No team file is modified. |
 | `make_rating_sheet.py`, `compare_ratings.py` | Human review: creates a blind rating sheet (10 questions, 10 feedback items, judge scores hidden, relevant slide text shown) and compares human scores with judge scores (mean, exact and within-1 agreement). |
 | `judge.py` | LLM-as-judge prompts and scoring functions for summaries, quiz questions and feedback. |
 | `llm.py` | Shared LLM client (OpenAI-compatible API): reads configuration, rate limiting, retries on HTTP 429/503, stops on daily quota errors. |
-| `basic_prompting.py` | Approach 1 (baseline): basic zero-shot prompting. Same contract, transport, model and PDF extraction as the application; only the prompts differ (identical to the first backend version, commit `db8591b`). |
+| `basic_prompting.py` | Approach 1 (baseline): basic zero-shot prompting. Same contract, transport, model and PDF extraction as the application; prompts and feedback logic are identical to the first backend version (commit `db8591b`). |
+| `analyze_outputs.py` | Deterministic checks on generated outputs without an LLM: repeated questions across levels, position of the correct option, summary length per level, meta-commentary. |
 | `materials.py` | Reads course material from PDF, PPTX or TXT. |
 | `env.example.txt` | Configuration template. Copy to `.env` and fill in the API key. |
 
@@ -100,7 +101,8 @@ python compare_ratings.py            # judge vs human agreement
 
 ## Limitations
 
-- Judge scores are produced by an LLM; agreement with human ratings is measured on a small sample only.
+- Judge scores are produced by an LLM and have not been validated against human ratings (the scripts for a
+  blind human review are included but were not used for the reported results).
 - If the judge and the generator use models from the same family, the judge may rate the generated output
   more favourably.
 - The simulated student answers are deterministic and do not represent real student behaviour.

@@ -2,7 +2,7 @@
 
 All numbers below come from our own runs of `run_eval_app.py` on 5 December 2026.
 Raw per-item outputs (summaries, questions, answer keys, feedback texts, judge scores and judge reasons)
-are in `measured_results/<approach>/`.
+are in `measured_results/<approach>/`. Failure cases were found by reading these outputs.
 
 ## Setup
 
@@ -56,6 +56,43 @@ Tokens = `usage.total_tokens` (input + output) reported by the API, summed over 
 - Summary time, approach 2 vs 1: (4.73 − 5.51) / 5.51 = **−14.2 %**
 - Summary tokens, approach 2 vs 1: (3,271 − 3,384) / 3,384 = **−3.3 %**
 
+## Deterministic output checks (no LLM)
+
+Computed by `analyze_outputs.py` on the same outputs (`measured_results/*/output_checks.csv`).
+
+| Check | 1. Basic prompting | 2. Structured adaptive + grounding |
+|---|---|---|
+| Cross-level near-duplicate question pairs ¹ | 12 | 2 |
+| Summaries starting with meta-commentary ("Here is a concise study summary…") | 8 of 9 | 0 of 9 |
+| Avg summary length, Beginner / Intermediate / Advanced (words) | 500 / 509 / 504 | 221 / 400 / 428 |
+| Correct option at position 1 / 2 / 3 / 4 (45 questions) | 6 / 19 / 19 / 1 | 13 / 19 / 12 / 1 |
+
+¹ Pairs of questions on the same material but for different levels with similar wording
+(`difflib` ratio > 0.6) or an identical answer.
+
+These checks show differences that the LLM judge did not reflect: with basic prompting the same
+questions were often repeated across levels and summary length did not change with the level, while
+the structured adaptive prompts produced level-dependent summary lengths (the Beginner length is within
+the prompt's 180–250-word target; Intermediate and Advanced exceed their 220–300 and 250–350 targets).
+Both approaches almost never placed the correct answer in the fourth position.
+
+## Failure cases found by manual inspection
+
+1. **Wrong answer key caused by slide layout (approach 2).** For "What two conditions must simultaneously
+   be met for effective demand to exist…" (W3, Intermediate) the keyed answer was "A simple daily desire and
+   the ability to pay". On the slide, "A Simple Daily Desire" is the heading of the column that is contrasted
+   with effective demand ("desire alone carries no weight"); the correct answer is willingness and ability
+   to pay. The extracted slide text places the two column headings next to the list, which the model
+   misread. The judge scored this question's answer key 5/5.
+2. **Factually wrong feedback (approach 2).** The feedback for the monopsony question (W4, Beginner) states
+   that "Oligopoly and monopolistic competition describe structures with many buyers and sellers", whereas
+   the material defines oligopoly as "few giants". The judge scored this feedback 5/5 for correctness.
+3. **Formatting.** When an option ends with a full stop, the feedback text ends the quotation with `.".`
+   (e.g. `Correct: "They fixed prices and outlawed price competition.".`).
+
+Cases 1 and 2 show that the LLM judge can miss factual errors; its 5/5 scores should not be read as
+proof of correctness.
+
 ## Observations
 
 - The judge rated both approaches at or near the maximum on every quality criterion. Approach 2 scored
@@ -63,13 +100,16 @@ Tokens = `usage.total_tokens` (input + output) reported by the API, summed over 
   coverage (4.78 vs 5.00); all differences are at most 0.24 points on the 5-point scale. With this judge and
   a single run per approach, these differences are too small to conclude that one approach produces better
   quality (ceiling effect).
+- The deterministic checks favour approach 2 on level adaptation (2 vs 12 repeated question pairs, summary
+  length growing with the level, no meta-commentary), which the judge scores did not capture.
 - The structured adaptive prompts used 18.7 % more tokens and 47.0 % more model time per quiz than basic prompting.
 - The grounding check of approach 2 rejected no question on these materials (0 internal regenerations).
 - Free-tier HTTP 503 ("high demand") errors occurred in both runs (1 and 2 requests) and were resolved by retrying.
 
 ## Limitations
 
-- LLM-as-judge scores have not been validated against human ratings for these runs.
+- LLM-as-judge scores have not been validated against human ratings for these runs, and the judge missed
+  at least two factual errors (see failure cases).
 - Judge and generator are from the same model family (Gemini), which may favour the generated outputs.
 - Feedback was judged on the student-facing text: approach 2 returns a `feedback` field that names the chosen
   and the correct option; approach 1 returns only `explanation`. The texts therefore differ in form, not only

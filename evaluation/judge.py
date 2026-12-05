@@ -3,8 +3,8 @@ LLM-as-judge: scores generated summaries, quiz questions and feedback.
 
 JUDGE_MODE=mock  -> no API call, random scores (for testing the pipeline only)
 JUDGE_MODE=api   -> calls an OpenAI-compatible API (OpenAI, Gemini's OpenAI-compatible
-                    endpoint, etc.). Set OPENAI_API_KEY, OPENAI_BASE_URL,
-                    JUDGE_MODEL yaz.
+                    endpoint, etc.). Set OPENAI_API_KEY, OPENAI_BASE_URL and
+                    JUDGE_MODEL.
 """
 import json
 import os

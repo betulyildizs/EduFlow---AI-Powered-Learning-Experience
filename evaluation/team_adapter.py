@@ -10,8 +10,8 @@ No team file is modified; everything below is done at runtime inside the evaluat
 3. Token usage and model time: backend.llm_service.urlopen is wrapped to read the `usage` field
    and time each successful request. Values are summed over ALL LLM calls of one service call,
    because generate_quiz may regenerate internally (LLM_CALLS > 1).
-4. Retries: HTTP 429 / 503 / timeouts are retried (the backend itself does not retry).
-   Every retry is counted in RETRIES so it can be reported.
+4. Retries: HTTP 429 / 500 / 503 and timeouts are retried here, before the backend's own retry
+   logic in llm_service._send is reached, so that every retry can be counted in RETRIES.
 """
 import io
 import json
