@@ -13,9 +13,14 @@ LEVEL_DESCRIPTIONS = {
 def _on_level_change() -> None:
     new_level = st.session_state.upload_level_select
     if new_level != st.session_state.level:
+        had_outputs = bool(
+            st.session_state.summary_text
+            or st.session_state.quiz
+            or st.session_state.feedback is not None
+        )
         st.session_state.level = new_level
         reset_outputs()
-        st.session_state.upload_level_notice = new_level
+        st.session_state.upload_level_notice = (new_level, had_outputs)
 
 
 def render():
@@ -36,7 +41,11 @@ def render():
         st.caption(LEVEL_DESCRIPTIONS[level])
         notice_level = st.session_state.pop('upload_level_notice', None)
         if notice_level:
-            st.info(f'Level updated to **{notice_level}**. Previous summary and quiz outputs have been cleared.')
+            updated_level, had_outputs = notice_level
+            message = f'Level updated to **{updated_level}**.'
+            if had_outputs:
+                message += ' Previous summary, quiz and feedback have been cleared.'
+            st.info(message)
 
     with st.container(border=True):
         st.subheader('2. Upload PDF Document')
