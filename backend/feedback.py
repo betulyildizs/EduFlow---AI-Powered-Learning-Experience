@@ -8,6 +8,8 @@ What this module does:
 * grades multiple-choice answers deterministically against the per-session answer keys
   (no LLM call, so grading is instant, free and reproducible);
 * returns per-question feedback built from the grounded explanation produced at generation time;
+  when generation also stored option_notes (one note per option), a wrong answer is explained
+  with the note for the option the student actually chose plus the note for the correct option;
 * identifies weak topics and writes a recommendation that names them;
 * recommends the next level with the agreed rule: score >= 80 -> up one level,
   score < 50 -> down one level, otherwise unchanged; clamped at Beginner / Advanced.
@@ -64,12 +66,32 @@ def _validate(quiz, answers, level):
             raise ValueError(f"Invalid answer for question {n}.")
 
 
-def _question_feedback(q, selected, correct, explanation):
+def _unpack_key(key, n_options):
+    """Answer key stored by generation: (correct_index, explanation) or
+    (correct_index, explanation, option_notes). option_notes[i] explains why options[i]
+    is right or wrong; it is ignored unless it has one non-empty string per option."""
+    if not isinstance(key, (tuple, list)) or len(key) not in (2, 3):
+        raise ValueError("Invalid answer key; generate a new quiz.")
+    correct, explanation = key[0], key[1]
+    notes = key[2] if len(key) == 3 else None
+    if type(correct) is not int or not 0 <= correct < n_options:
+        raise ValueError("Invalid answer key; generate a new quiz.")
+    if not (isinstance(notes, (list, tuple)) and len(notes) == n_options
+            and all(isinstance(n, str) and n.strip() for n in notes)):
+        notes = None
+    return correct, (explanation or "").strip(), [n.strip() for n in notes] if notes else None
+
+
+def _question_feedback(q, selected, correct, explanation, notes=None):
     options = q["options"]
     chosen = options[selected]
-    right = options[correct] if 0 <= correct < len(options) else "the keyed option"
+    right = options[correct]
     if selected == correct:
         return f"Correct: \"{chosen}\". {explanation}".strip()
+    if notes:
+        # Explain the option the student actually chose, then why the keyed option is right.
+        return (f"Not quite. You chose \"{chosen}\": {notes[selected]} "
+                f"The correct answer is \"{right}\": {notes[correct]}").strip()
     return f"Not quite. You chose \"{chosen}\"; the correct answer is \"{right}\". {explanation}".strip()
 
 
@@ -103,7 +125,7 @@ def evaluate_quiz(quiz, answers, level):
     for q in quiz:
         if q["id"] not in keys:
             raise ValueError("Generate a new quiz first.")
-        correct, explanation = keys[q["id"]]
+        correct, explanation, notes = _unpack_key(keys[q["id"]], len(q["options"]))
         selected = answers[q["id"]]
         is_correct = selected == correct
         details.append({
@@ -117,8 +139,10 @@ def evaluate_quiz(quiz, answers, level):
             "explanation": explanation,
             # Additional keys (backward compatible; UI may ignore them):
             "selected_option": q["options"][selected],
-            "correct_option": q["options"][correct] if 0 <= correct < len(q["options"]) else None,
-            "feedback": _question_feedback(q, selected, correct, explanation),
+            "correct_option": q["options"][correct],
+            "selected_note": notes[selected] if notes else None,
+            "correct_note": notes[correct] if notes else None,
+            "feedback": _question_feedback(q, selected, correct, explanation, notes),
         })
 
     total = len(details)
