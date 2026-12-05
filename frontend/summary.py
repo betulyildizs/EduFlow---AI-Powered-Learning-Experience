@@ -1,11 +1,11 @@
 import streamlit as st
 from shared import services
-from frontend.ui import apply_theme, render_context_bar
+from frontend.ui import apply_theme, render_context_bar, render_page_header
 
 
 def render():
     apply_theme()
-    st.header('AI Study Summary')
+    render_page_header('02 / Study notes', 'Understand the essentials.', 'Explore a personalized summary tailored to your learning level.')
     render_context_bar()
 
     if not st.session_state.material_text:

@@ -1,7 +1,7 @@
 import streamlit as st
 from shared import services
 from shared.state import reset_outputs
-from frontend.ui import apply_theme, render_context_bar
+from frontend.ui import apply_theme, render_context_bar, render_page_header
 
 LEVEL_DESCRIPTIONS = {
     'Beginner': 'Focuses on core definitions, foundational intuition, and direct factual recall.',
@@ -20,7 +20,7 @@ def _on_level_change() -> None:
 
 def render():
     apply_theme()
-    st.header('Upload Course Material')
+    render_page_header('01 / Course material', 'Start your learning journey.', 'Choose your proficiency level and upload a readable course PDF.')
     render_context_bar()
 
     levels = ['Beginner', 'Intermediate', 'Advanced']

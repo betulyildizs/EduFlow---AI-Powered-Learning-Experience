@@ -1,11 +1,11 @@
 import streamlit as st
 from shared import services
-from frontend.ui import apply_theme, render_context_bar
+from frontend.ui import apply_theme, render_context_bar, render_page_header
 
 
 def render():
     apply_theme()
-    st.header('Adaptive AI Quiz')
+    render_page_header('03 / Practice', 'Put your knowledge to the test.', 'Practice with full-document or topic-focused AI questions.')
     render_context_bar()
 
     if not st.session_state.material_text:
