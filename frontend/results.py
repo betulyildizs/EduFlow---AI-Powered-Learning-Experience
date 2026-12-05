@@ -8,7 +8,7 @@ def render():
     st.write(f"Correct: {result['correct']} / {result['total']}")
     for item in result['details']:
         st.write(item['prompt'], 'Correct' if item['is_correct'] else 'Incorrect')
-        st.write(item['explanation'])
+        st.write(item.get('feedback') or item['explanation'])
     st.write(result['recommendation'])
     st.write('Recommended level:',result['next_level'])
     if st.button('Apply recommended level and start again'):
