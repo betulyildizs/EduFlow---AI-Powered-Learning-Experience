@@ -1,0 +1,2063 @@
+{
+ "summary|Convolutional_Neural_Networkss.pdf|Beginner": {
+  "summary": "**Overview**\nThis material explores why traditional deep neural networks are difficult to train due to unstable gradients and introduces convolutional networks as a solution. By combining local receptive fields, shared weights, and pooling, convolutional architectures drastically reduce parameters and enable effective deep learning with near-human performance on image recognition tasks like MNIST.\n\n**Key Concepts**\n- **Unstable Gradients**: The phenomenon where gradients vanish or explode as they propagate backward through multiple layers, causing early layers to learn much slower than later layers.\n- **Local Receptive Fields**: Small, localized windows of input pixels that individual hidden neurons connect to, allowing networks to learn local patterns.\n- **Shared Weights**: A mechanism where all neurons in a feature map use the same weights and bias, allowing the network to detect the same feature everywhere and exploit translation invariance.\n- **Pooling**: A downsampling operation (such as max-pooling) that condenses feature maps into smaller outputs, reducing spatial dimensions and parameters for subsequent layers.\n- **Spatial Hierarchies**: The structural property where deeper layers compose features from lower layers into increasingly abstract representations, such as combining edges into complex shapes.\n\n**Main Takeaway**\nLeveraging local receptive fields, shared weights, and pooling dramatically reduces parameter counts and grants translation invariance, enabling successful training of deep convolutional networks that surpass dense networks.",
+  "latency": 3.169329874916002,
+  "api_s": 3.1687226250069216,
+  "tokens": 8009,
+  "attempts": 1
+ },
+ "summary|Convolutional_Neural_Networkss.pdf|Intermediate": {
+  "summary": "**Overview**\nThis study material examines the transition from fully-connected neural networks to deep convolutional networks, exploring why traditional deep networks are difficult to train and how convolutional architectures resolve these obstacles. Through concepts like local receptive fields, shared weights, and pooling, convolutional networks build spatial hierarchies of abstraction while maintaining a dramatically reduced parameter budget.\n\n**Core Concepts & Connections**\n- **The Depth Problem & Unstable Gradients**: While deep networks are intrinsically more powerful than shallow ones, empirical tests show that adding layers eventually stops helping. This occurs because the gradient in early layers is calculated as a long product of terms from later layers. Since standard weight initialisations and the sigmoid derivative peak at $\\sigma'(0) = 1/4$ yield terms where $|w\\sigma'(z)| < 1/4$, gradients shrink exponentially backward, causing the vanishing gradient problem. Conversely, large weights can cause gradients to explode, leading to unstable learning where different layers train at vastly different speeds.\n- **Local Receptive Fields**: Instead of connecting every input to every hidden neuron, convolutional layers use small, localized windows (such as $5 \\times 5$ regions) on the input image. This design allows hidden neurons to analyze specific local regions rather than global patterns.\n- **Shared Weights and Biases**: All neurons within a single feature map share the exact same weights and bias, forming a kernel or filter that detects the same feature everywhere in the image. This leverages the translation invariance of images, drastically cutting parameter counts (e.g., 520 parameters for 20 feature maps compared to 23,550 in a fully-connected layer) and enabling faster training.\n- **Pooling Layers**: Placed immediately after convolutional layers, pooling layers (such as max-pooling over $2 \\times 2$ regions) condense feature maps by determining whether a feature is present while discarding its exact position. This reduces the number of features for subsequent layers and ensures that rough spatial relative locations are preserved.\n- **Complete Architecture and Spatial Hierarchies**: A complete convolutional network chains convolutional layers, pooling layers, and a final fully-connected classifier trained via stochastic gradient descent and backpropagation. Convnets process 3D tensors (height, width, and channels) to construct spatial hierarchies—progressing from low-level edges to mid-level local patterns (like eyes and ears) and ultimately to abstract concepts (like a complete object).\n- **Practical Enhancements**: Modern frameworks like Keras implement these architectures alongside techniques such as increased capacity (more feature maps), GPUs, data augmentation, dropout, and ensembles to reduce overfitting and achieve near-human performance on image recognition tasks like MNIST.\n\n**Synthesis**\nDeep networks face severe training limitations due to the unstable, vanishing gradients that occur when backpropagating through multiple layers of sigmoid activations. Convolutional networks circumvent these challenges by utilizing local receptive fields, shared weights, and pooling operations, which drastically reduce parameter counts and exploit image translation invariance. Ultimately, these structural designs make it practical to stack layers into deep architectures that successfully learn spatial hierarchies and achieve near-human classification performance.",
+  "latency": 4.606017375015654,
+  "api_s": 4.6048633749596775,
+  "tokens": 8359,
+  "attempts": 1
+ },
+ "summary|Convolutional_Neural_Networkss.pdf|Advanced": {
+  "summary": "**Analytical Overview**\nDeep fully-connected neural networks suffer from the unstable gradient problem, where backpropagated gradients either vanish exponentially or explode across layers, rendering deep training ineffective. Convolutional neural networks (convnets) bypass these limitations by exploiting spatial hierarchies and translation invariance through local receptive fields, shared weights, and pooling. These structural constraints dramatically reduce the parameter budget, enabling efficient deep learning with near-human performance on image classification benchmarks.\n\n**Technical Mechanisms, Trade-offs & Nuances**\n- **Vanishing and Exploding Gradients:** In deep networks with sigmoid activations, the gradient of an early layer is a long product of weight matrices and activation derivatives. Because the derivative $\\sigma'(z)$ reaches a maximum of $1/4$ at $z=0$ and standard Gaussian initializations typically keep $|w_j| < 1$, individual terms satisfy $|w_j \\sigma'(z_j)| < 1/4$, causing early-layer gradients to shrink exponentially (vanishing gradients). Conversely, large weights and biases centered where $\\sigma'(z_j) = 1/4$ can cause gradients to grow exponentially backward (exploding gradients), creating unstable training where layers learn at wildly different speeds.\n- **Local Receptive Fields:** Hidden neurons connect only to a small, localized region of the input image. For a $28 \\times 28$ input and $5 \\times 5$ fields with a default stride of 1, this produces $24 \\times 24$ hidden neurons per feature map. Strided convolutions (e.g., stride 2) halve the dimensions of the feature map, though max-pooling is more commonly used for downsampling in practice.\n- **Shared Weights and Biases:** All neurons within a single feature map share an identical kernel (e.g., a $5 \\times 5$ array of 25 weights plus 1 shared bias). This leverages translation invariance, ensuring that a feature detector can recognize patterns regardless of their spatial location.\n- **Parameter Efficiency Trade-off:** Tied weights drastically reduce parameter counts compared to untied (locally connected) or fully-connected architectures, accelerating training and reducing overfitting. The primary trade-off is that shared weights sacrifice the ability to learn position-specific features, which is disadvantageous if spatial position carries specific meaning.\n- **Shared Gradient Accumulation:** Because a shared weight is used across all window positions, its gradient is computed as the sum of individual gradients from every position. A single update shifts the entire feature map uniformly, averaging out noise and keeping the distributed detector coherent.\n- **Pooling Mechanisms:** Pooling layers immediately follow convolutional layers to simplify outputs. Max-pooling summarizes local $20 \\times 20$ (or $2 \\times 2$) regions by outputting the maximum activation, confirming feature presence while discarding exact spatial coordinates. L2 pooling computes the square root of the sum of squares instead, offering an alternative condensation strategy.\n- **Tensor Operations and Spatial Hierarchies:** Convolutions operate on 3D tensors (height, width, channels), where depth represents color channels or feature map stacks. Stacking convolutional layers builds spatial hierarchies, composing low-level local patterns (edges) into intermediate structures (eyes and ears) and high-level abstractions (\"cat\").\n\n**Critical Synthesis**\nWhile theoretical principles establish that deep circuits are intrinsically more powerful than shallow ones, unconstrained fully-connected networks fail to scale due to the destabilizing mathematics of backpropagation across multiple layers. Convolutional neural networks resolve this bottleneck by enforcing architectural priors—specifically local connectivity, weight sharing, and pooling—which constrain the parameter space and stabilize learning. Consequently, convnets achieve vastly superior data efficiency, faster training cycles, and higher classification accuracy than densely connected networks.",
+  "latency": 3.9918794999830425,
+  "api_s": 3.9909455419983715,
+  "tokens": 8504,
+  "attempts": 1
+ },
+ "judge_summary|Convolutional_Neural_Networkss.pdf": [
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary is accurate, covers all essential points, and uses accessible language perfectly suited for a beginner."
+  },
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary provides a comprehensive overview with appropriate technical depth, correctly explaining the mathematical intuition behind the vanishing gradient problem and the architectural benefits of convnets."
+  },
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary is excellent for an advanced audience, correctly identifying the nuances of gradient accumulation, the trade-offs of weight sharing, and the mathematical basis of the vanishing gradient problem."
+  }
+ ],
+ "quiz|Convolutional_Neural_Networkss.pdf|Beginner": {
+  "quiz": [
+   {
+    "id": "444b0e14d0cb4f319c516523ea148e67",
+    "prompt": "What is the primary reason deep networks are hard to train using standard backpropagation and sigmoid activations?",
+    "options": [
+     "Unstable gradients where early-layer gradients vanish or explode exponentially",
+     "An excessive number of output classes compared to input features",
+     "The mandatory requirement to use GPU hardware for all computations",
+     "The complete lack of activation functions in hidden layers"
+    ],
+    "topic": "Unstable gradients"
+   },
+   {
+    "id": "e6bbe144282040f9889ee883c5f402b1",
+    "prompt": "Which of the following describes the function of local receptive fields in a convolutional network?",
+    "options": [
+     "Replacing all activation functions with linear operations across the network",
+     "Connecting each hidden neuron to the entire input image globally",
+     "Connecting each hidden neuron only to a small, localised region of the input image",
+     "Pooling all input pixels directly into a single scalar value"
+    ],
+    "topic": "Local receptive fields"
+   },
+   {
+    "id": "7fa535ecfd714fbbb3c2d8068df69a11",
+    "prompt": "What is the main advantage of using shared weights and biases across a feature map?",
+    "options": [
+     "It completely eliminates the need for any bias terms in the network",
+     "It ensures that different layers always learn at identical speeds",
+     "It forces the network to learn position-specific features at every single pixel",
+     "It significantly reduces the number of parameters, leading to faster training and less overfitting"
+    ],
+    "topic": "Shared weights"
+   },
+   {
+    "id": "b398de4c9897471fa40cdbe777f29dca",
+    "prompt": "What does a max-pooling layer output when summarizing a 2 x 2 region of the previous layer?",
+    "options": [
+     "The maximum activation of that region",
+     "The average activation of all four pixels",
+     "The exact spatial coordinates of the highest activation",
+     "The minimum activation found within that region"
+    ],
+    "topic": "Max-pooling"
+   },
+   {
+    "id": "437e95f519144d46a1fff1953794666d",
+    "prompt": "What operation is combined with stochastic gradient descent to train a complete convolutional network?",
+    "options": [
+     "Backpropagation",
+     "Unsupervised pre-training",
+     "K-means clustering",
+     "Genetic algorithms"
+    ],
+    "topic": "Network training"
+   }
+  ],
+  "answers": {
+   "444b0e14d0cb4f319c516523ea148e67": 0,
+   "e6bbe144282040f9889ee883c5f402b1": 1,
+   "7fa535ecfd714fbbb3c2d8068df69a11": 2,
+   "b398de4c9897471fa40cdbe777f29dca": 3,
+   "437e95f519144d46a1fff1953794666d": 0
+  },
+  "feedback": {
+   "score": 40.0,
+   "correct": 2,
+   "total": 5,
+   "details": [
+    {
+     "id": "444b0e14d0cb4f319c516523ea148e67",
+     "prompt": "What is the primary reason deep networks are hard to train using standard backpropagation and sigmoid activations?",
+     "topic": "Unstable gradients",
+     "selected_index": 0,
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "Early-layer gradients are products of many later-layer terms, leading to the vanishing or exploding gradient problem where early layers learn significantly slower than later layers. This makes standard deep networks difficult to train, whereas choices like activation functions, weight initialisation, and architectures help address these issues.",
+     "selected_option": "Unstable gradients where early-layer gradients vanish or explode exponentially",
+     "correct_option": "Unstable gradients where early-layer gradients vanish or explode exponentially",
+     "selected_note": "Correct because early-layer gradients are a product of terms from all later layers, causing exponential shrinkage or growth.",
+     "correct_note": "Correct because early-layer gradients are a product of terms from all later layers, causing exponential shrinkage or growth.",
+     "feedback": "Correct: \"Unstable gradients where early-layer gradients vanish or explode exponentially\". Early-layer gradients are products of many later-layer terms, leading to the vanishing or exploding gradient problem where early layers learn significantly slower than later layers. This makes standard deep networks difficult to train, whereas choices like activation functions, weight initialisation, and architectures help address these issues."
+    },
+    {
+     "id": "e6bbe144282040f9889ee883c5f402b1",
+     "prompt": "Which of the following describes the function of local receptive fields in a convolutional network?",
+     "topic": "Local receptive fields",
+     "selected_index": 1,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "Local receptive fields allow each hidden neuron to connect only to a small, localized region of the input image, acting as a little window on the input pixels. This contrasts with fully connected layers that link every neuron globally.",
+     "selected_option": "Connecting each hidden neuron to the entire input image globally",
+     "correct_option": "Connecting each hidden neuron only to a small, localised region of the input image",
+     "selected_note": "Incorrect because global connections describe fully-connected layers rather than local receptive fields.",
+     "correct_note": "Correct because each hidden neuron connects only to a small, localised region of the input image.",
+     "feedback": "Not quite. You chose \"Connecting each hidden neuron to the entire input image globally\": Incorrect because global connections describe fully-connected layers rather than local receptive fields. The correct answer is \"Connecting each hidden neuron only to a small, localised region of the input image\": Correct because each hidden neuron connects only to a small, localised region of the input image."
+    },
+    {
+     "id": "7fa535ecfd714fbbb3c2d8068df69a11",
+     "prompt": "What is the main advantage of using shared weights and biases across a feature map?",
+     "topic": "Shared weights",
+     "selected_index": 2,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "Using a single kernel or filter reused across every position in a feature map results in far fewer parameters, which enables faster training and less overfitting. However, a trade-off is that the layer cannot learn a position-specific feature.",
+     "selected_option": "It forces the network to learn position-specific features at every single pixel",
+     "correct_option": "It significantly reduces the number of parameters, leading to faster training and less overfitting",
+     "selected_note": "Incorrect because shared weights detect the same feature everywhere, meaning they cannot learn position-specific features.",
+     "correct_note": "Correct because fewer parameters mean faster training and less overfitting by exploiting translation invariance.",
+     "feedback": "Not quite. You chose \"It forces the network to learn position-specific features at every single pixel\": Incorrect because shared weights detect the same feature everywhere, meaning they cannot learn position-specific features. The correct answer is \"It significantly reduces the number of parameters, leading to faster training and less overfitting\": Correct because fewer parameters mean faster training and less overfitting by exploiting translation invariance."
+    },
+    {
+     "id": "b398de4c9897471fa40cdbe777f29dca",
+     "prompt": "What does a max-pooling layer output when summarizing a 2 x 2 region of the previous layer?",
+     "topic": "Max-pooling",
+     "selected_index": 3,
+     "correct_index": 0,
+     "is_correct": false,
+     "explanation": "Max-pooling layers summarize a 2 x 2 region of the previous layer by outputting the maximum activation of that region. This asks whether a feature is found anywhere in that region while discarding its exact position.",
+     "selected_option": "The minimum activation found within that region",
+     "correct_option": "The maximum activation of that region",
+     "selected_note": "Incorrect because max-pooling outputs the maximum activation rather than the minimum.",
+     "correct_note": "Correct because max-pooling outputs the maximum activation of that region.",
+     "feedback": "Not quite. You chose \"The minimum activation found within that region\": Incorrect because max-pooling outputs the maximum activation rather than the minimum. The correct answer is \"The maximum activation of that region\": Correct because max-pooling outputs the maximum activation of that region."
+    },
+    {
+     "id": "437e95f519144d46a1fff1953794666d",
+     "prompt": "What operation is combined with stochastic gradient descent to train a complete convolutional network?",
+     "topic": "Network training",
+     "selected_index": 0,
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "Convolutional networks are trained using stochastic gradient descent along with backpropagation, with the backpropagation equations receiving a small modification to account for shared weights and pooling.",
+     "selected_option": "Backpropagation",
+     "correct_option": "Backpropagation",
+     "selected_note": "Correct because convolutional networks are trained using stochastic gradient descent with backpropagation.",
+     "correct_note": "Correct because convolutional networks are trained using stochastic gradient descent with backpropagation.",
+     "feedback": "Correct: \"Backpropagation\". Convolutional networks are trained using stochastic gradient descent along with backpropagation, with the backpropagation equations receiving a small modification to account for shared weights and pooling."
+    }
+   ],
+   "recommendation": "Review: Local receptive fields, Shared weights, Max-pooling. Re-read these parts of the material, then retry this level. Recommended level: stay at Beginner.",
+   "next_level": "Beginner"
+  },
+  "quiz_latency": 5.529504957958125,
+  "quiz_api_s": 5.506139499950223,
+  "quiz_tokens": 9408,
+  "quiz_llm_calls": 1,
+  "eval_latency": 0.00010779104195535183,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Convolutional_Neural_Networkss.pdf|Beginner": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question directly addresses the core concept of the 'Unstable Gradient Problem' as described in the lecture notes."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the definition of local receptive fields provided in the text."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the primary benefits of weight sharing as stated in the material."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question clearly defines the mechanism of max-pooling as explained in the lecture notes."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the training method mentioned in the 'Putting it all together' section."
+  }
+ ],
+ "quiz|Convolutional_Neural_Networkss.pdf|Intermediate": {
+  "quiz": [
+   {
+    "id": "931ec00ef68843539d2a3a06444843c5",
+    "prompt": "During an experiment adding hidden layers to an MNIST network with fixed hyper-parameters, what happened to validation accuracy as depth increased beyond two hidden layers?",
+    "options": [
+     "Accuracy peaked briefly and then stopped helping further.",
+     "Accuracy continuously dropped back down to baseline levels.",
+     "Accuracy scaled exponentially with the number of layers.",
+     "Accuracy remained permanently fixed at 96.48 percent."
+    ],
+    "topic": "MNIST Depth Experiment"
+   },
+   {
+    "id": "51a797111dec41f6ba87b072f24e2d3d",
+    "prompt": "Why do gradients tend to vanish exponentially as they propagate backward through early layers in deep sigmoid networks?",
+    "options": [
+     "Because random weight initialisation forces all bias terms to adopt negative values.",
+     "Because earlier layers possess fewer parameters and therefore generate completely zero gradients.",
+     "Because the activation function's derivative reaches a maximum of 1/4 and multiplies with typical weights smaller than 1.",
+     "Because backpropagation naturally increases learning rates in proportion to the total network depth."
+    ],
+    "topic": "Vanishing Gradient Causes"
+   },
+   {
+    "id": "e54e8625fbb14d678a6069c40aafad5d",
+    "prompt": "What is the primary operational consequence of implementing shared weights and biases across a convolutional feature map?",
+    "options": [
+     "The parameter count scales upward linearly with every movement of the input window.",
+     "The network loses its translation invariance properties entirely.",
+     "Every hidden neuron calculates a completely distinct set of weights to capture position-specific details.",
+     "All neurons in the feature map utilize the exact same weights and bias to detect the same feature everywhere."
+    ],
+    "topic": "Shared Weights Mechanism"
+   },
+   {
+    "id": "523da921182145878df74345572fc55f",
+    "prompt": "How does max-pooling process information immediately after a convolutional layer?",
+    "options": [
+     "It outputs the maximum activation of a localized region while discarding exact positional details.",
+     "It multiplies every input activation by a set of shared convolutional kernels.",
+     "It calculates the square root of the sum of squares across every receptive window.",
+     "It expands the width and height dimensions of the feature map by doubling the stride."
+    ],
+    "topic": "Max-Pooling Operation"
+   },
+   {
+    "id": "62c6bcce2b444c5a88c40dd6dc87557a",
+    "prompt": "How do convolutional layers achieve greater parameter efficiency compared to fully-connected layers?",
+    "options": [
+     "By restricting the input image to greyscale channels rather than RGB formats.",
+     "By reusing a single small kernel across every position of the input via weight sharing.",
+     "By using random weight initialisation exclusively in the final dense classification layers.",
+     "By completely eliminating all bias terms from the hidden representation."
+    ],
+    "topic": "Parameter Efficiency"
+   }
+  ],
+  "answers": {
+   "931ec00ef68843539d2a3a06444843c5": 0,
+   "51a797111dec41f6ba87b072f24e2d3d": 1,
+   "e54e8625fbb14d678a6069c40aafad5d": 2,
+   "523da921182145878df74345572fc55f": 3,
+   "62c6bcce2b444c5a88c40dd6dc87557a": 0
+  },
+  "feedback": {
+   "score": 20.0,
+   "correct": 1,
+   "total": 5,
+   "details": [
+    {
+     "id": "931ec00ef68843539d2a3a06444843c5",
+     "prompt": "During an experiment adding hidden layers to an MNIST network with fixed hyper-parameters, what happened to validation accuracy as depth increased beyond two hidden layers?",
+     "topic": "MNIST Depth Experiment",
+     "selected_index": 0,
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "The material notes that a network with one hidden layer gave 96.48 percent, adding a second hidden layer raised it slightly to 96.90 percent, but further layers yielded 96.57 percent and 96.53 percent, demonstrating that depth stops helping. This clarifies that extra depth does not cause continuous scaling or permanent stagnation at baseline, but rather hits a peak before additional layers cease to improve performance.",
+     "selected_option": "Accuracy peaked briefly and then stopped helping further.",
+     "correct_option": "Accuracy peaked briefly and then stopped helping further.",
+     "selected_note": "Accuracy peaked briefly with two hidden layers and then stopped helping further as more layers were added.",
+     "correct_note": "Accuracy peaked briefly with two hidden layers and then stopped helping further as more layers were added.",
+     "feedback": "Correct: \"Accuracy peaked briefly and then stopped helping further.\". The material notes that a network with one hidden layer gave 96.48 percent, adding a second hidden layer raised it slightly to 96.90 percent, but further layers yielded 96.57 percent and 96.53 percent, demonstrating that depth stops helping. This clarifies that extra depth does not cause continuous scaling or permanent stagnation at baseline, but rather hits a peak before additional layers cease to improve performance."
+    },
+    {
+     "id": "51a797111dec41f6ba87b072f24e2d3d",
+     "prompt": "Why do gradients tend to vanish exponentially as they propagate backward through early layers in deep sigmoid networks?",
+     "topic": "Vanishing Gradient Causes",
+     "selected_index": 1,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "The text explains that the derivative of the sigmoid function reaches its maximum at 1/4 and standard weight initializations typically keep weights below 1, meaning their product shrinks exponentially. This rules out the ideas that depth increases learning rates or that zero gradients occur due to fewer parameters.",
+     "selected_option": "Because earlier layers possess fewer parameters and therefore generate completely zero gradients.",
+     "correct_option": "Because the activation function's derivative reaches a maximum of 1/4 and multiplies with typical weights smaller than 1.",
+     "selected_note": "Earlier layers do not generate completely zero gradients simply because they have fewer parameters.",
+     "correct_note": "The derivative reaches a maximum of 1/4 and combines with typical weights smaller than 1 to shrink the product exponentially.",
+     "feedback": "Not quite. You chose \"Because earlier layers possess fewer parameters and therefore generate completely zero gradients.\": Earlier layers do not generate completely zero gradients simply because they have fewer parameters. The correct answer is \"Because the activation function's derivative reaches a maximum of 1/4 and multiplies with typical weights smaller than 1.\": The derivative reaches a maximum of 1/4 and combines with typical weights smaller than 1 to shrink the product exponentially."
+    },
+    {
+     "id": "e54e8625fbb14d678a6069c40aafad5d",
+     "prompt": "What is the primary operational consequence of implementing shared weights and biases across a convolutional feature map?",
+     "topic": "Shared Weights Mechanism",
+     "selected_index": 2,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "According to the material, all neurons in a feature map use the same weights and bias, which means the same feature is detected everywhere. This contrasts with untied locally connected layers where parameters grow with positions.",
+     "selected_option": "Every hidden neuron calculates a completely distinct set of weights to capture position-specific details.",
+     "correct_option": "All neurons in the feature map utilize the exact same weights and bias to detect the same feature everywhere.",
+     "selected_note": "Neurons do not calculate distinct weights; instead, they share weights across positions.",
+     "correct_note": "All neurons in the feature map utilize the exact same weights and bias to detect the same feature everywhere.",
+     "feedback": "Not quite. You chose \"Every hidden neuron calculates a completely distinct set of weights to capture position-specific details.\": Neurons do not calculate distinct weights; instead, they share weights across positions. The correct answer is \"All neurons in the feature map utilize the exact same weights and bias to detect the same feature everywhere.\": All neurons in the feature map utilize the exact same weights and bias to detect the same feature everywhere."
+    },
+    {
+     "id": "523da921182145878df74345572fc55f",
+     "prompt": "How does max-pooling process information immediately after a convolutional layer?",
+     "topic": "Max-Pooling Operation",
+     "selected_index": 3,
+     "correct_index": 0,
+     "is_correct": false,
+     "explanation": "Max-pooling outputs the maximum activation of a region and asks whether a feature is found anywhere while throwing away the exact position. Calculating square roots of sums of squares describes L2 pooling instead.",
+     "selected_option": "It expands the width and height dimensions of the feature map by doubling the stride.",
+     "correct_option": "It outputs the maximum activation of a localized region while discarding exact positional details.",
+     "selected_note": "Pooling condenses and downsizes feature maps rather than expanding their width and height.",
+     "correct_note": "It outputs the maximum activation of a localized region while discarding exact positional details.",
+     "feedback": "Not quite. You chose \"It expands the width and height dimensions of the feature map by doubling the stride.\": Pooling condenses and downsizes feature maps rather than expanding their width and height. The correct answer is \"It outputs the maximum activation of a localized region while discarding exact positional details.\": It outputs the maximum activation of a localized region while discarding exact positional details."
+    },
+    {
+     "id": "62c6bcce2b444c5a88c40dd6dc87557a",
+     "prompt": "How do convolutional layers achieve greater parameter efficiency compared to fully-connected layers?",
+     "topic": "Parameter Efficiency",
+     "selected_index": 0,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "The text contrasts fully-connected layers with convolutional layers, noting that reusing one kernel per feature map dramatically reduces parameter counts (e.g., 520 parameters instead of 23,550). This occurs because weights are tied and shared, not because biases are eliminated or greyscale is enforced.",
+     "selected_option": "By restricting the input image to greyscale channels rather than RGB formats.",
+     "correct_option": "By reusing a single small kernel across every position of the input via weight sharing.",
+     "selected_note": "Parameter efficiency applies regardless of color channels, driven instead by kernel reuse.",
+     "correct_note": "By reusing a single small kernel across every position of the input via weight sharing.",
+     "feedback": "Not quite. You chose \"By restricting the input image to greyscale channels rather than RGB formats.\": Parameter efficiency applies regardless of color channels, driven instead by kernel reuse. The correct answer is \"By reusing a single small kernel across every position of the input via weight sharing.\": By reusing a single small kernel across every position of the input via weight sharing."
+    }
+   ],
+   "recommendation": "Review: Vanishing Gradient Causes, Shared Weights Mechanism, Max-Pooling Operation, Parameter Efficiency. Re-read these parts of the material and try an easier quiz. Recommended level: Beginner (moved down from Intermediate).",
+   "next_level": "Beginner"
+  },
+  "quiz_latency": 5.496439832961187,
+  "quiz_api_s": 5.475311000016518,
+  "quiz_tokens": 9644,
+  "quiz_llm_calls": 1,
+  "eval_latency": 6.445799954235554e-05,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Convolutional_Neural_Networkss.pdf|Intermediate": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "The question accurately reflects the experiment described in the lecture notes regarding the MNIST depth experiment."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "The question correctly identifies the mathematical cause of the vanishing gradient problem as explained in the text."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "The question clearly addresses the core concept of weight sharing in convolutional networks."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "The question accurately describes the function and purpose of max-pooling as defined in the material."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "The question correctly identifies the mechanism (weight sharing) that leads to parameter efficiency in convnets."
+  }
+ ],
+ "quiz|Convolutional_Neural_Networkss.pdf|Advanced": {
+  "quiz": [
+   {
+    "id": "11f9efc081ab40b1ab5795da1602e3d3",
+    "prompt": "Consider the experiment examining network depth on MNIST where adding hidden layers eventually fails to improve validation accuracy (moving from 30 to 30-30-30-30 hidden neurons). What underlying reason does the material provide for why extra layers stop helping in this experiment?",
+    "options": [
+     "The learning algorithm fails to find the right weights and biases because early layers learn exponentially slower than later layers due to unstable gradients.",
+     "Extra layers fundamentally alter the input dimensionality, preventing the softmax output layer from computing categorical crossentropy.",
+     "The architectural capacity of fully connected layers reaches a mathematical bound where additional parameters lead to immediate catastrophic forgetting.",
+     "The validation dataset for MNIST is too small to measure improvements beyond three hidden layers with a standard learning rate of 0.1."
+    ],
+    "topic": "Vanishing gradient problem"
+   },
+   {
+    "id": "ccf5f3d148334748aa084739151dc669",
+    "prompt": "When examining the mathematical formulation of a simple deep network with one neuron per layer, why does the product of terms across multiple layers typically lead to a vanishing gradient for early layers?",
+    "options": [
+     "The cost function derivative is multiplied by the input activation vector at every step, which grows exponentially smaller as the network width decreases.",
+     "The shared weights across the layers enforce an orthogonal constraint that dampens the backward propagation of error signals.",
+     "The bias terms are initialized to zero, forcing every pre-activation value to negative infinity and driving the activation function derivative to zero.",
+     "The derivative of the activation function reaches a maximum of 1/4 and standard Gaussian initialisation keeps weights mostly under 1, causing the gradient product to shrink exponentially."
+    ],
+    "topic": "Gradient shrinkage mechanics"
+   },
+   {
+    "id": "0548b5e533aa451ab134c2c97927ca87",
+    "prompt": "How do shared weights and biases affect the gradient calculation during backpropagation in a convolutional layer compared to an ordinary fully connected layer?",
+    "options": [
+     "A shared weight accumulates gradients only from the max-pooling layer, bypassing the convolutional patch activations entirely.",
+     "A shared weight divides its gradient update by the total number of hidden neurons to prevent the feature maps from drifting apart.",
+     "A shared weight restricts gradient updates to a single central window, leaving the remaining receptive fields frozen during stochastic gradient descent.",
+     "A shared weight is used at every position, so its gradient is the sum of the individual gradients from all positions across the feature map."
+    ],
+    "topic": "Shared weight gradients"
+   },
+   {
+    "id": "d2f97b40df9642569b30b3dc1845f229",
+    "prompt": "In the context of architectural trade-offs between tied (convolutional) and untied (locally connected) weight layers, what is the primary structural cost incurred by using tied weights?",
+    "options": [
+     "The pooling layer can no longer summarize regional activations, forcing the network to rely on fully connected classification.",
+     "The layer cannot learn a position-specific feature because the identical kernel is forced to apply everywhere.",
+     "The parameter count scales exponentially with input image dimensions, negating the training speed advantages.",
+     "The network loses its translation invariance property, requiring expanded training data to recognize translated objects."
+    ],
+    "topic": "Tied vs untied weights"
+   },
+   {
+    "id": "1628db4fdfd14df59acef3ef20337a6d",
+    "prompt": "When comparing max-pooling and L2 pooling operations applied immediately after convolutional layers, what conceptual function do both techniques share according to the material?",
+    "options": [
+     "They both eliminate the need for shared weights by converting local receptive fields into global fully connected inputs.",
+     "They both normalize the variance of input tensors to prevent activation functions from saturating in the final hidden layer.",
+     "They both condense regional activations to simplify the information and discard exact positional details once a feature's presence is established.",
+     "They both compute the exact coordinate of an edge within a local receptive field to preserve spatial hierarchies for dense classification."
+    ],
+    "topic": "Pooling layer purpose"
+   }
+  ],
+  "answers": {
+   "11f9efc081ab40b1ab5795da1602e3d3": 0,
+   "ccf5f3d148334748aa084739151dc669": 1,
+   "0548b5e533aa451ab134c2c97927ca87": 2,
+   "d2f97b40df9642569b30b3dc1845f229": 3,
+   "1628db4fdfd14df59acef3ef20337a6d": 0
+  },
+  "feedback": {
+   "score": 20.0,
+   "correct": 1,
+   "total": 5,
+   "details": [
+    {
+     "id": "11f9efc081ab40b1ab5795da1602e3d3",
+     "prompt": "Consider the experiment examining network depth on MNIST where adding hidden layers eventually fails to improve validation accuracy (moving from 30 to 30-30-30-30 hidden neurons). What underlying reason does the material provide for why extra layers stop helping in this experiment?",
+     "topic": "Vanishing gradient problem",
+     "selected_index": 0,
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "The text demonstrates that while extra layers should at worst do nothing, they fail because the learning algorithm cannot properly adjust weights and biases. Specifically, early layers experience the vanishing gradient problem, causing them to learn up to 100 times slower than later layers and discard vital input information. The distractors incorrectly claim a capacity bound, data scarcity, or dimensionality mismatch, none of which are cited as the cause of failure in depth experiments.",
+     "selected_option": "The learning algorithm fails to find the right weights and biases because early layers learn exponentially slower than later layers due to unstable gradients.",
+     "correct_option": "The learning algorithm fails to find the right weights and biases because early layers learn exponentially slower than later layers due to unstable gradients.",
+     "selected_note": "The learning algorithm fails to find the right weights and biases because early layers learn exponentially slower than later layers due to unstable gradients.",
+     "correct_note": "The learning algorithm fails to find the right weights and biases because early layers learn exponentially slower than later layers due to unstable gradients.",
+     "feedback": "Correct: \"The learning algorithm fails to find the right weights and biases because early layers learn exponentially slower than later layers due to unstable gradients.\". The text demonstrates that while extra layers should at worst do nothing, they fail because the learning algorithm cannot properly adjust weights and biases. Specifically, early layers experience the vanishing gradient problem, causing them to learn up to 100 times slower than later layers and discard vital input information. The distractors incorrectly claim a capacity bound, data scarcity, or dimensionality mismatch, none of which are cited as the cause of failure in depth experiments."
+    },
+    {
+     "id": "ccf5f3d148334748aa084739151dc669",
+     "prompt": "When examining the mathematical formulation of a simple deep network with one neuron per layer, why does the product of terms across multiple layers typically lead to a vanishing gradient for early layers?",
+     "topic": "Gradient shrinkage mechanics",
+     "selected_index": 1,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "The gradient of an early layer is a long product of terms including the activation derivative and weights. Because the maximum of the derivative is 1/4 and typical weights satisfy |w| < 1, each layer multiplies the gradient by a factor less than 1/4, leading to exponential decay. The other options introduce false mechanisms such as width reduction, zero-initialized biases driving activations to infinity, or non-existent orthogonal weight constraints.",
+     "selected_option": "The shared weights across the layers enforce an orthogonal constraint that dampens the backward propagation of error signals.",
+     "correct_option": "The derivative of the activation function reaches a maximum of 1/4 and standard Gaussian initialisation keeps weights mostly under 1, causing the gradient product to shrink exponentially.",
+     "selected_note": "The shared weights across the layers enforce an orthogonal constraint that dampens the backward propagation of error signals.",
+     "correct_note": "The derivative of the activation function reaches a maximum of 1/4 and standard Gaussian initialisation keeps weights mostly under 1, causing the gradient product to shrink exponentially.",
+     "feedback": "Not quite. You chose \"The shared weights across the layers enforce an orthogonal constraint that dampens the backward propagation of error signals.\": The shared weights across the layers enforce an orthogonal constraint that dampens the backward propagation of error signals. The correct answer is \"The derivative of the activation function reaches a maximum of 1/4 and standard Gaussian initialisation keeps weights mostly under 1, causing the gradient product to shrink exponentially.\": The derivative of the activation function reaches a maximum of 1/4 and standard Gaussian initialisation keeps weights mostly under 1, causing the gradient product to shrink exponentially."
+    },
+    {
+     "id": "0548b5e533aa451ab134c2c97927ca87",
+     "prompt": "How do shared weights and biases affect the gradient calculation during backpropagation in a convolutional layer compared to an ordinary fully connected layer?",
+     "topic": "Shared weight gradients",
+     "selected_index": 2,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "Because a shared weight is utilized across multiple positions in the feature map, its overall gradient is formed by summing the individual gradients computed at every position. This causes the gradient to average over many positions and move the entire feature map simultaneously. The distractors incorrectly suggest updates are restricted to a single window, divided by hidden count, or bypassed by pooling.",
+     "selected_option": "A shared weight restricts gradient updates to a single central window, leaving the remaining receptive fields frozen during stochastic gradient descent.",
+     "correct_option": "A shared weight is used at every position, so its gradient is the sum of the individual gradients from all positions across the feature map.",
+     "selected_note": "A shared weight restricts gradient updates to a single central window, leaving the remaining receptive fields frozen during stochastic gradient descent.",
+     "correct_note": "A shared weight is used at every position, so its gradient is the sum of the individual gradients from all positions across the feature map.",
+     "feedback": "Not quite. You chose \"A shared weight restricts gradient updates to a single central window, leaving the remaining receptive fields frozen during stochastic gradient descent.\": A shared weight restricts gradient updates to a single central window, leaving the remaining receptive fields frozen during stochastic gradient descent. The correct answer is \"A shared weight is used at every position, so its gradient is the sum of the individual gradients from all positions across the feature map.\": A shared weight is used at every position, so its gradient is the sum of the individual gradients from all positions across the feature map."
+    },
+    {
+     "id": "d2f97b40df9642569b30b3dc1845f229",
+     "prompt": "In the context of architectural trade-offs between tied (convolutional) and untied (locally connected) weight layers, what is the primary structural cost incurred by using tied weights?",
+     "topic": "Tied vs untied weights",
+     "selected_index": 3,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Tied weights mean a single kernel is reused at every position, which brings the benefit of fewer parameters and translation invariance, but costs the ability to learn position-specific features. The distractors falsely claim that tied weights increase parameters exponentially, lose translation invariance, or disable pooling.",
+     "selected_option": "The network loses its translation invariance property, requiring expanded training data to recognize translated objects.",
+     "correct_option": "The layer cannot learn a position-specific feature because the identical kernel is forced to apply everywhere.",
+     "selected_note": "The network loses its translation invariance property, requiring expanded training data to recognize translated objects.",
+     "correct_note": "The layer cannot learn a position-specific feature because the identical kernel is forced to apply everywhere.",
+     "feedback": "Not quite. You chose \"The network loses its translation invariance property, requiring expanded training data to recognize translated objects.\": The network loses its translation invariance property, requiring expanded training data to recognize translated objects. The correct answer is \"The layer cannot learn a position-specific feature because the identical kernel is forced to apply everywhere.\": The layer cannot learn a position-specific feature because the identical kernel is forced to apply everywhere."
+    },
+    {
+     "id": "1628db4fdfd14df59acef3ef20337a6d",
+     "prompt": "When comparing max-pooling and L2 pooling operations applied immediately after convolutional layers, what conceptual function do both techniques share according to the material?",
+     "topic": "Pooling layer purpose",
+     "selected_index": 0,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "Pooling layers (whether max-pooling or L2 pooling) function by summarizing regional activations to condense information, operating under the principle that once a feature is found, its rough relative location matters more than its exact pixel position. The distractors incorrectly attribute coordinate preservation, weight elimination, or variance normalization to pooling.",
+     "selected_option": "They both eliminate the need for shared weights by converting local receptive fields into global fully connected inputs.",
+     "correct_option": "They both condense regional activations to simplify the information and discard exact positional details once a feature's presence is established.",
+     "selected_note": "They both eliminate the need for shared weights by converting local receptive fields into global fully connected inputs.",
+     "correct_note": "They both condense regional activations to simplify the information and discard exact positional details once a feature's presence is established.",
+     "feedback": "Not quite. You chose \"They both eliminate the need for shared weights by converting local receptive fields into global fully connected inputs.\": They both eliminate the need for shared weights by converting local receptive fields into global fully connected inputs. The correct answer is \"They both condense regional activations to simplify the information and discard exact positional details once a feature's presence is established.\": They both condense regional activations to simplify the information and discard exact positional details once a feature's presence is established."
+    }
+   ],
+   "recommendation": "Review: Gradient shrinkage mechanics, Shared weight gradients, Tied vs untied weights, Pooling layer purpose. Re-read these parts of the material and try an easier quiz. Recommended level: Intermediate (moved down from Advanced).",
+   "next_level": "Intermediate"
+  },
+  "quiz_latency": 6.779724334017374,
+  "quiz_api_s": 6.757574582938105,
+  "quiz_tokens": 10058,
+  "quiz_llm_calls": 1,
+  "eval_latency": 7.56249064579606e-05,
+  "attempts": 2,
+  "errors": [
+   "Invalid quiz output after 2 attempts: Expected exactly 5 questions, received 4."
+  ]
+ },
+ "judge_quiz|Convolutional_Neural_Networkss.pdf|Advanced": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the experiment described in the lecture notes regarding depth and the vanishing gradient problem."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the mathematical reasoning provided in the text for why gradients vanish in deep networks."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly addresses the mechanism of gradient summation for shared weights as explained in the lecture notes."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately identifies the trade-off between parameter efficiency and the inability to learn position-specific features."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly captures the conceptual purpose of pooling layers as described in the provided material."
+  }
+ ],
+ "summary|Deep_Learning_for_Computer_Visionn.pdf|Beginner": {
+  "summary": "**Overview**\nThis material introduces convolutional neural networks (convnets) for computer vision, explaining how they work from first principles and how to apply them in practice. It covers foundational mechanics like convolutions and max pooling, training on small datasets using data augmentation, reusing and fine-tuning pretrained networks, and visualizing internal representations.\n\n**Key Concepts**\n* **Convolution Layer**: A building block that scans small 2D windows across an image to learn local spatial patterns like edges and textures while preserving spatial structure.\n* **Max-Pooling Operation**: A downsampling step that extracts maximum values from input windows to reduce spatial dimensions and focus on the strongest feature presences.\n* **Data Augmentation**: A technique that applies random transformations to training images so the model never sees the exact same picture twice, helping to fight overfitting on small datasets.\n* **Pretrained Convnet**: A saved network previously trained on a massive dataset (such as ImageNet) whose learned spatial hierarchy acts as a generic model of the visual world.\n* **Feature Extraction**: Reusing the convolutional base of an existing network to process new samples and running them through a newly trained classifier.\n* **Fine-Tuning**: Unfreezing the top layers of a pretrained convolutional base and jointly training them with a new classifier using a very low learning rate to adapt specialized representations.\n\n**Main Takeaway**\nConvnets are powerful tools for computer vision that learn hierarchical visual concepts, and their performance on small datasets can be dramatically improved through data augmentation, feature extraction, and fine-tuning.",
+  "latency": 3.524575790972449,
+  "api_s": 3.524188584065996,
+  "tokens": 9379,
+  "attempts": 1
+ },
+ "summary|Deep_Learning_for_Computer_Visionn.pdf|Intermediate": {
+  "summary": "**Overview**\nConvolutional neural networks (convnets) serve as foundational tools for computer vision tasks, processing inputs via spatial hierarchies of local patterns. While basic models can be trained from scratch on small datasets, techniques such as data augmentation, feature extraction from pretrained networks, and fine-tuning significantly boost performance and combat overfitting. Furthermore, convnet representations can be directly inspected through intermediate activations, filter visualization, and class activation heatmaps.\n\n**Core Concepts & Connections**\n- **Convnets vs. Dense Networks:** Unlike densely connected layers that learn global patterns and destroy spatial structure by flattening inputs, convolutional layers use small 2D windows (kernels) to learn local patterns, yielding translation invariance and high data efficiency.\n- **Convolution and Pooling Mechanics:** Convolutions produce 3D feature maps where the channels represent learned filters responding to specific local features. Padding controls border effects to maintain feature map dimensions, while max pooling downsamples spatial dimensions by extracting maximal activations over patches without introducing additional parameters.\n- **Training from Scratch & Overfitting:** When training small datasets (such as a few thousand images), validation loss typically bottoms out early while training accuracy climbs to 100%, indicating severe overfitting. Data augmentation (generating varied training images via random transformations) combined with Dropout layers successfully aligns training curves and improves validation performance.\n- **Pretrained Networks & Feature Extraction:** Reusing a network pretrained on a large-scale dataset like ImageNet (such as VGG16) is highly effective for small data. By keeping the generic convolutional base frozen and swapping out the dense classifier, features can either be extracted rapidly or trained end-to-end with data augmentation.\n- **Fine-Tuning:** Fine-tuning unfreezes the top layers of a frozen model base—specifically the higher layers containing specialized representations rather than generic lower layers like edges and colors—and jointly trains them at a very low learning rate to adapt to a new task.\n- **Model Interpretability and Visualization:** Convnets function as open systems rather than black boxes. Intermediate activations reveal an information distillation pipeline where deeper layers encode increasingly abstract visual concepts sparsely, while gradient ascent visualizes what individual filters respond to, and Grad-CAM heatmaps highlight which parts of an image drove a specific classification.\n\n**Synthesis**\nConvnets learn modular hierarchies of visual concepts ranging from low-level edges to high-level abstractions, making them exceptionally well-suited for image classification. Through architectural mechanisms like shared convolutional weights and max pooling, alongside practical strategies like data augmentation, feature extraction, and fine-tuning, models can achieve high accuracy even when trained on restricted amounts of data.",
+  "latency": 2.760807791026309,
+  "api_s": 2.760005124961026,
+  "tokens": 9584,
+  "attempts": 1
+ },
+ "summary|Deep_Learning_for_Computer_Visionn.pdf|Advanced": {
+  "summary": "### Analytical Overview\nConvolutional neural networks (convnets) excel at computer vision tasks by leveraging shared weights, local pattern detection, and spatial hierarchies, allowing them to outperform densely connected networks significantly. When working with small datasets, techniques such as data augmentation, feature extraction using pretrained models (e.g., VGG16 trained on ImageNet), and fine-tuning are critical for mitigating overfitting and achieving high predictive accuracy. Furthermore, convnets are inspectable models whose internal mechanics—such as intermediate activations, learned filters, and class activation heatmaps—can be directly visualized to interpret how visual concepts are abstracted and processed.\n\n### Technical Mechanisms, Trade-offs & Nuances\n- **Local vs. Global Patterns:** Dense layers learn global patterns by evaluating all pixels simultaneously and destroying spatial structures via flattening, whereas convolutional layers extract local patterns across small 2D windows (e.g., $3 \\times 3$), preserving spatial relationships and ensuring translation invariance.\n- **Feature Maps & Dimensions:** Convolutions operate on 3D tensors consisting of spatial axes (height and width) and a depth axis representing filters. Border effects shrink spatial dimensions unless handled by padding (e.g., `padding='same'` vs `padding='valid'`), while max-pooling downsamples maps by extracting maximal patch activations rather than averages or sparse strides, retaining more feature-presence information.\n- **Small-Dataset Overfitting & Augmentation:** Training convnets from scratch on small datasets (like 4,000 images from the Dogs vs. Cats task) leads to textbook overfitting. Data augmentation mixes existing samples through random transformations to ensure the model rarely sees the exact same image twice, though it requires supplementary regularization like Dropout to control intercorrelated inputs.\n- **Pretrained Feature Extraction:** Reusing a pretrained convolutional base (such as VGG16) acts as a generic model of the visual world. Lower layers capture generic local features (edges, colors, textures), while higher layers encode abstract concepts (\"cat ear\"). Feature extraction can be performed via fast cached feature generation (Route 1, which prohibits augmentation) or end-to-end execution with a frozen base (Route 2, which enables data augmentation).\n- **Fine-Tuning Trade-offs:** Fine-tuning unfreezes the top layers of a pretrained base (e.g., `block5` in VGG16) to adapt specialized representations jointly with a newly trained classifier. It requires a very low learning rate (e.g., RMSProp with $\\text{lr} = 1\\text{e}-5$) to prevent destructive gradient signals from altering generic lower-layer features, trading off the risk of overfitting against performance gains.\n- **Loss vs. Metric Divergence:** During fine-tuning, average validation loss may occasionally deteriorate while validation accuracy continues to improve. This occurs because validation loss averages pointwise values where a single badly-wrong sample can dominate, whereas accuracy depends on the binary thresholding of class probabilities.\n- **Model Inspectability Pipelines:** Convnets are interpretable via three visualization methods: plotting intermediate channel activations to observe spatial information distillation (where sparsity and abstraction increase with depth), applying gradient ascent in input space to discover what individual filters respond to, and generating Class Activation Mapping (CAM/Grad-CAM) heatmaps to localize object classes and debug misclassifications.\n\n### Critical Synthesis\nConvnets fundamentally process perceptual inputs by hierarchically distilling raw pixel data into abstract visual concepts, mirroring aspects of human perception by filtering out irrelevant details. Through structured combinations of feature extraction, data augmentation, and fine-tuning, practitioners can successfully bypass data scarcity limitations and achieve high accuracy on specialized vision tasks. Ultimately, the inspectable nature of convolutional representations allows developers to directly visualize learned filters and class activation heatmaps, proving that convnets function as transparent, interpretable models rather than opaque black boxes.",
+  "latency": 3.4292107089422643,
+  "api_s": 3.4283909999066964,
+  "tokens": 9841,
+  "attempts": 1
+ },
+ "judge_summary|Deep_Learning_for_Computer_Visionn.pdf": [
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary is accurate, covers all key sections of the lecture notes, and uses clear, accessible language appropriate for a beginner."
+  },
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary effectively synthesizes the technical concepts with appropriate terminology for an intermediate student, maintaining high fidelity to the source material."
+  },
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary is excellent, providing a sophisticated technical analysis that captures the nuances of the lecture, including the distinction between loss and metrics and the specific mechanics of fine-tuning."
+  }
+ ],
+ "quiz|Deep_Learning_for_Computer_Visionn.pdf|Beginner": {
+  "quiz": [
+   {
+    "id": "33a3fa9823f74f488aebdc99a4899aa6",
+    "prompt": "What is the primary operational difference between a densely connected layer and a convolution layer regarding spatial structure in inputs?",
+    "options": [
+     "Convolution layers learn global patterns while dense layers learn local patterns",
+     "Both dense and convolution layers destroy spatial structure during the flattening process",
+     "Convolution layers learn global patterns and flatten inputs into 1D vectors automatically",
+     "Dense layers learn global patterns and destroy spatial structure, whereas convolution layers learn local patterns and keep spatial structure"
+    ],
+    "topic": "Dense vs Convolution Layers"
+   },
+   {
+    "id": "ff927ad60f9b4ff89a2908debc1dc3fa",
+    "prompt": "What type of padding is the default in Keras Conv2D layers, which applies no padding at all and causes feature maps to shrink?",
+    "options": [
+     "same",
+     "valid",
+     "zero",
+     "full"
+    ],
+    "topic": "Convolution Padding"
+   },
+   {
+    "id": "4354a06383dc40309054fdb3d4fd239b",
+    "prompt": "Why is max pooling generally preferred over average pooling and strided convolutions when downsampling feature maps?",
+    "options": [
+     "It learns linear transformations through gradient descent to extract features effectively",
+     "It averages each patch to preserve the exact spatial location of every single pixel",
+     "It relies on trainable parameters to determine the most important values in an image",
+     "It looks at the maximal presence of features over small patches, which loses less feature-presence information than averaging or sparsity"
+    ],
+    "topic": "Max Pooling Operation"
+   },
+   {
+    "id": "0491ea63af08435d869cc0d9b31d3a95",
+    "prompt": "When performing feature extraction using a pretrained network like VGG16, what does the argument include_top=False do?",
+    "options": [
+     "Drops the convolutional base and retains only the final dense layers",
+     "Initializes the network weights randomly instead of loading ImageNet checkpoints",
+     "Drops the 1,000-class ImageNet densely connected classifier that is not needed for a new classification task",
+     "Forces the network to process inputs of any size without restriction"
+    ],
+    "topic": "Pretrained Network Arguments"
+   },
+   {
+    "id": "8a07c01ae55044dfb77b069f1cd8ceef",
+    "prompt": "What is the primary purpose of data augmentation when training a convnet on a small image dataset?",
+    "options": [
+     "To completely replace the need for dropout layers in the network architecture",
+     "To ensure the model never sees the exact same picture twice at training time and to help fight overfitting",
+     "To introduce brand new external information and increase the resolution of original images",
+     "To convert raw JPEG files directly into floating-point tensors of uniform size"
+    ],
+    "topic": "Data Augmentation Purpose"
+   }
+  ],
+  "answers": {
+   "33a3fa9823f74f488aebdc99a4899aa6": 0,
+   "ff927ad60f9b4ff89a2908debc1dc3fa": 1,
+   "4354a06383dc40309054fdb3d4fd239b": 2,
+   "0491ea63af08435d869cc0d9b31d3a95": 3,
+   "8a07c01ae55044dfb77b069f1cd8ceef": 0
+  },
+  "feedback": {
+   "score": 20.0,
+   "correct": 1,
+   "total": 5,
+   "details": [
+    {
+     "id": "33a3fa9823f74f488aebdc99a4899aa6",
+     "prompt": "What is the primary operational difference between a densely connected layer and a convolution layer regarding spatial structure in inputs?",
+     "topic": "Dense vs Convolution Layers",
+     "selected_index": 0,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "Dense layers learn global patterns by considering all pixels at once and have no notion of space because flattening destroys it. In contrast, convolution layers learn local patterns within small 2D windows and successfully keep the spatial structure of the image.",
+     "selected_option": "Convolution layers learn global patterns while dense layers learn local patterns",
+     "correct_option": "Dense layers learn global patterns and destroy spatial structure, whereas convolution layers learn local patterns and keep spatial structure",
+     "selected_note": "This is incorrect because convolution layers learn local patterns in small windows, while dense layers learn global patterns.",
+     "correct_note": "This is correct because dense layers learn global patterns and destroy spatial structure when flattening, whereas convolution layers learn local patterns while keeping spatial structure.",
+     "feedback": "Not quite. You chose \"Convolution layers learn global patterns while dense layers learn local patterns\": This is incorrect because convolution layers learn local patterns in small windows, while dense layers learn global patterns. The correct answer is \"Dense layers learn global patterns and destroy spatial structure, whereas convolution layers learn local patterns and keep spatial structure\": This is correct because dense layers learn global patterns and destroy spatial structure when flattening, whereas convolution layers learn local patterns while keeping spatial structure."
+    },
+    {
+     "id": "ff927ad60f9b4ff89a2908debc1dc3fa",
+     "prompt": "What type of padding is the default in Keras Conv2D layers, which applies no padding at all and causes feature maps to shrink?",
+     "topic": "Convolution Padding",
+     "selected_index": 1,
+     "correct_index": 1,
+     "is_correct": true,
+     "explanation": "The default padding argument in Conv2D is 'valid', which means no padding at all and only valid window locations are used, causing every convolution layer to shrink the feature map slightly. Options like same are used to keep the input size.",
+     "selected_option": "valid",
+     "correct_option": "valid",
+     "selected_note": "This is correct because 'valid' is the default padding setting in Conv2D and means no padding at all.",
+     "correct_note": "This is correct because 'valid' is the default padding setting in Conv2D and means no padding at all.",
+     "feedback": "Correct: \"valid\". The default padding argument in Conv2D is 'valid', which means no padding at all and only valid window locations are used, causing every convolution layer to shrink the feature map slightly. Options like same are used to keep the input size."
+    },
+    {
+     "id": "4354a06383dc40309054fdb3d4fd239b",
+     "prompt": "Why is max pooling generally preferred over average pooling and strided convolutions when downsampling feature maps?",
+     "topic": "Max Pooling Operation",
+     "selected_index": 2,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "Max pooling is preferred because features encode the spatial presence of a pattern, and looking at the maximal presence of features is more informative than average pooling (which dilutes information) or strided convolutions (which look at sparser windows and may miss features). Furthermore, max pooling has no trainable parameters.",
+     "selected_option": "It relies on trainable parameters to determine the most important values in an image",
+     "correct_option": "It looks at the maximal presence of features over small patches, which loses less feature-presence information than averaging or sparsity",
+     "selected_note": "This is incorrect because max pooling contains no parameters at all to learn.",
+     "correct_note": "This is correct because max pooling looks at the maximal presence of features over small patches, preventing the dilution caused by averaging or the missed features caused by sparsity.",
+     "feedback": "Not quite. You chose \"It relies on trainable parameters to determine the most important values in an image\": This is incorrect because max pooling contains no parameters at all to learn. The correct answer is \"It looks at the maximal presence of features over small patches, which loses less feature-presence information than averaging or sparsity\": This is correct because max pooling looks at the maximal presence of features over small patches, preventing the dilution caused by averaging or the missed features caused by sparsity."
+    },
+    {
+     "id": "0491ea63af08435d869cc0d9b31d3a95",
+     "prompt": "When performing feature extraction using a pretrained network like VGG16, what does the argument include_top=False do?",
+     "topic": "Pretrained Network Arguments",
+     "selected_index": 3,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "Setting include_top=False drops the densely connected 1,000-class ImageNet classifier at the top of the network, which is useless for a different classification task like distinguishing dogs from cats. The convolutional base is kept for feature extraction instead.",
+     "selected_option": "Forces the network to process inputs of any size without restriction",
+     "correct_option": "Drops the 1,000-class ImageNet densely connected classifier that is not needed for a new classification task",
+     "selected_note": "This is incorrect because processing inputs of any size is handled by optional input_shape settings, not include_top.",
+     "correct_note": "This is correct because include_top=False drops the 1,000-class ImageNet classifier since those specific classes are useless for our task.",
+     "feedback": "Not quite. You chose \"Forces the network to process inputs of any size without restriction\": This is incorrect because processing inputs of any size is handled by optional input_shape settings, not include_top. The correct answer is \"Drops the 1,000-class ImageNet densely connected classifier that is not needed for a new classification task\": This is correct because include_top=False drops the 1,000-class ImageNet classifier since those specific classes are useless for our task."
+    },
+    {
+     "id": "8a07c01ae55044dfb77b069f1cd8ceef",
+     "prompt": "What is the primary purpose of data augmentation when training a convnet on a small image dataset?",
+     "topic": "Data Augmentation Purpose",
+     "selected_index": 0,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Data augmentation generates more training data through random transformations so that the model never sees the exact same picture twice during training, which serves as a powerful way to fight overfitting on small image datasets.",
+     "selected_option": "To completely replace the need for dropout layers in the network architecture",
+     "correct_option": "To ensure the model never sees the exact same picture twice at training time and to help fight overfitting",
+     "selected_note": "This is incorrect because data augmentation is typically combined with dropout rather than replacing it.",
+     "correct_note": "This is correct because data augmentation ensures the model never sees the exact same picture twice at training time to combat overfitting.",
+     "feedback": "Not quite. You chose \"To completely replace the need for dropout layers in the network architecture\": This is incorrect because data augmentation is typically combined with dropout rather than replacing it. The correct answer is \"To ensure the model never sees the exact same picture twice at training time and to help fight overfitting\": This is correct because data augmentation ensures the model never sees the exact same picture twice at training time to combat overfitting."
+    }
+   ],
+   "recommendation": "Review: Dense vs Convolution Layers, Max Pooling Operation, Pretrained Network Arguments, Data Augmentation Purpose. Re-read these parts of the material, then retry this level. Recommended level: stay at Beginner.",
+   "next_level": "Beginner"
+  },
+  "quiz_latency": 5.1857672919286415,
+  "quiz_api_s": 5.160041332943365,
+  "quiz_tokens": 10975,
+  "quiz_llm_calls": 1,
+  "eval_latency": 5.8415927924215794e-05,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Deep_Learning_for_Computer_Visionn.pdf|Beginner": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the core conceptual difference between dense and convolutional layers as described in the lecture notes."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question directly references the default padding behavior of Keras Conv2D as stated in the provided text."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the rationale for max pooling over alternatives based on the 'Why downsample at all?' section."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly explains the function of the include_top parameter in the context of transfer learning."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately captures the purpose of data augmentation as a regularization technique for small datasets."
+  }
+ ],
+ "quiz|Deep_Learning_for_Computer_Visionn.pdf|Intermediate": {
+  "quiz": [
+   {
+    "id": "37f35091ea4247669476417970077c8a",
+    "prompt": "What is the primary operational difference between a densely connected layer and a convolution layer regarding spatial processing in image classification?",
+    "options": [
+     "Convolution layers learn global representations of pixel locations, whereas dense layers operate exclusively on local 2x2 spatial patches.",
+     "Convolution layers process flattened vectors globally across all channels, whereas dense layers process local windows using shared kernels.",
+     "Dense layers preserve the spatial height and width dimensions by utilizing max pooling, whereas convolution layers require input images to be strictly one-dimensional.",
+     "Dense layers learn global patterns across all pixels at once and destroy spatial structure when flattening, whereas convolution layers learn local patterns in small windows and maintain spatial structure."
+    ],
+    "topic": "Dense vs Convolution layers"
+   },
+   {
+    "id": "9fabea73cdcc496f98dd0f3876516663",
+    "prompt": "Why is max pooling preferred over average pooling or strided convolutions for downsampling feature maps in typical convnets?",
+    "options": [
+     "It looks at the maximal activation over small patches rather than averaging or taking sparse windows, which avoids diluting feature-presence information.",
+     "Max pooling applies a learned linear transformation with trainable parameters that dynamically adjusts filter weights during downsampling.",
+     "Max pooling forces the feature map width and height to expand rather than shrink, preventing border effects.",
+     "Average pooling completely eliminates the depth dimension, whereas max pooling preserves all channel counts."
+    ],
+    "topic": "Max-pooling operation"
+   },
+   {
+    "id": "ccfd5947cb9541269c2d73e894e9ca1d",
+    "prompt": "What is the specific consequence of changing the trainability of a pretrained convolutional base after the model has already been compiled?",
+    "options": [
+     "The change is silently ignored by the model unless you explicitly recompile it after modifying trainability.",
+     "An immediate execution error is raised by Keras, halting the script to prevent gradient propagation failures.",
+     "The model automatically recompiles in the background and correctly updates layer weights during subsequent training epochs.",
+     "All pre-existing weights in the convolutional base are instantly reset to random initial values."
+    ],
+    "topic": "Freezing and recompiling"
+   },
+   {
+    "id": "50262fbf24564055a049433ccb8d2445",
+    "prompt": "How can a model's validation accuracy continue to improve while its average validation loss remains flat or deteriorates?",
+    "options": [
+     "Validation loss measures binary class probabilities directly without thresholding, whereas accuracy evaluates the continuous mean squared error.",
+     "Accuracy is calculated strictly on training batches, whereas validation loss incorporates data augmentation perturbations.",
+     "Average loss is heavily dominated by a few badly-wrong samples, whereas accuracy depends on the distribution of loss values via a binary thresholding of predicted probabilities.",
+     "Loss curves reflect exponential moving averages, whereas accuracy curves are computed using unadjusted raw data points."
+    ],
+    "topic": "Loss vs accuracy divergence"
+   },
+   {
+    "id": "1e6eb1abc1894435b9d89dd8347fedc8",
+    "prompt": "What is the primary purpose and mechanism of using gradient ascent in input space when visualizing convnet filters?",
+    "options": [
+     "It builds a loss that maximizes a given filter's activation and applies gradient descent to the input image to generate a visual pattern the filter responds to.",
+     "It computes class activation heatmaps to localize objects like elephants by resizing feature maps from block5_conv3.",
+     "It fine-tunes the top layers of VGG16 by freezing the convolutional base and retraining dense layers on 4,000 images.",
+     "It applies random geometric transformations to generate diverse training images from disk JPEGs and prevent overfitting."
+    ],
+    "topic": "Visualizing convnet filters"
+   }
+  ],
+  "answers": {
+   "37f35091ea4247669476417970077c8a": 0,
+   "9fabea73cdcc496f98dd0f3876516663": 1,
+   "ccfd5947cb9541269c2d73e894e9ca1d": 2,
+   "50262fbf24564055a049433ccb8d2445": 3,
+   "1e6eb1abc1894435b9d89dd8347fedc8": 0
+  },
+  "feedback": {
+   "score": 20.0,
+   "correct": 1,
+   "total": 5,
+   "details": [
+    {
+     "id": "37f35091ea4247669476417970077c8a",
+     "prompt": "What is the primary operational difference between a densely connected layer and a convolution layer regarding spatial processing in image classification?",
+     "topic": "Dense vs Convolution layers",
+     "selected_index": 0,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "Convolution layers learn local patterns in small 2D windows and keep the spatial structure of the image, whereas dense layers learn global patterns and destroy spatial structure because flattening turns 3D tensors into 1D vectors. Confusingly assuming dense layers preserve space or that convolutions are global contradicts the foundational property of convnets described in the text.",
+     "selected_option": "Convolution layers learn global representations of pixel locations, whereas dense layers operate exclusively on local 2x2 spatial patches.",
+     "correct_option": "Dense layers learn global patterns across all pixels at once and destroy spatial structure when flattening, whereas convolution layers learn local patterns in small windows and maintain spatial structure.",
+     "selected_note": "Incorrectly attributes global feature learning to convolutions and local patch processing to dense layers.",
+     "correct_note": "Correctly states that dense layers learn global patterns and destroy space via flattening, while convolutions learn local patterns and keep spatial structure.",
+     "feedback": "Not quite. You chose \"Convolution layers learn global representations of pixel locations, whereas dense layers operate exclusively on local 2x2 spatial patches.\": Incorrectly attributes global feature learning to convolutions and local patch processing to dense layers. The correct answer is \"Dense layers learn global patterns across all pixels at once and destroy spatial structure when flattening, whereas convolution layers learn local patterns in small windows and maintain spatial structure.\": Correctly states that dense layers learn global patterns and destroy space via flattening, while convolutions learn local patterns and keep spatial structure."
+    },
+    {
+     "id": "9fabea73cdcc496f98dd0f3876516663",
+     "prompt": "Why is max pooling preferred over average pooling or strided convolutions for downsampling feature maps in typical convnets?",
+     "topic": "Max-pooling operation",
+     "selected_index": 1,
+     "correct_index": 0,
+     "is_correct": false,
+     "explanation": "Max pooling is preferred because features encode the spatial presence of a pattern, and looking at the maximal presence is more informative than averaging each patch (which dilutes feature presence) or using sparse strided windows (which might miss features entirely). The incorrect options mischaracterize max pooling as having trainable parameters or expanding dimensions.",
+     "selected_option": "Max pooling applies a learned linear transformation with trainable parameters that dynamically adjusts filter weights during downsampling.",
+     "correct_option": "It looks at the maximal activation over small patches rather than averaging or taking sparse windows, which avoids diluting feature-presence information.",
+     "selected_note": "Incorrect because max pooling uses a hardcoded max operation with no parameters to learn, unlike convolutions.",
+     "correct_note": "Correctly explains that max pooling focuses on maximal presence rather than diluting information or missing features.",
+     "feedback": "Not quite. You chose \"Max pooling applies a learned linear transformation with trainable parameters that dynamically adjusts filter weights during downsampling.\": Incorrect because max pooling uses a hardcoded max operation with no parameters to learn, unlike convolutions. The correct answer is \"It looks at the maximal activation over small patches rather than averaging or taking sparse windows, which avoids diluting feature-presence information.\": Correctly explains that max pooling focuses on maximal presence rather than diluting information or missing features."
+    },
+    {
+     "id": "ccfd5947cb9541269c2d73e894e9ca1d",
+     "prompt": "What is the specific consequence of changing the trainability of a pretrained convolutional base after the model has already been compiled?",
+     "topic": "Freezing and recompiling",
+     "selected_index": 2,
+     "correct_index": 0,
+     "is_correct": false,
+     "explanation": "If you change trainability after compiling a model, the change is silently ignored unless you recompile it. Assuming the model automatically recompiles or throws an error ignores the explicit Keras requirement stated in the notes.",
+     "selected_option": "The model automatically recompiles in the background and correctly updates layer weights during subsequent training epochs.",
+     "correct_option": "The change is silently ignored by the model unless you explicitly recompile it after modifying trainability.",
+     "selected_note": "Incorrect because Keras does not automatically recompile when trainability attributes are modified after initial compilation.",
+     "correct_note": "Correctly states that modifying layer trainability after compilation without recompiling causes the change to be silently ignored.",
+     "feedback": "Not quite. You chose \"The model automatically recompiles in the background and correctly updates layer weights during subsequent training epochs.\": Incorrect because Keras does not automatically recompile when trainability attributes are modified after initial compilation. The correct answer is \"The change is silently ignored by the model unless you explicitly recompile it after modifying trainability.\": Correctly states that modifying layer trainability after compilation without recompiling causes the change to be silently ignored."
+    },
+    {
+     "id": "50262fbf24564055a049433ccb8d2445",
+     "prompt": "How can a model's validation accuracy continue to improve while its average validation loss remains flat or deteriorates?",
+     "topic": "Loss vs accuracy divergence",
+     "selected_index": 3,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "The average loss is a pointwise mean where one badly-wrong sample can dominate many slightly-better ones, whereas accuracy depends on the distribution of loss values through a binary thresholding of predicted class probabilities. The distractors incorrectly describe metrics, smoothing, or augmentation interactions.",
+     "selected_option": "Loss curves reflect exponential moving averages, whereas accuracy curves are computed using unadjusted raw data points.",
+     "correct_option": "Average loss is heavily dominated by a few badly-wrong samples, whereas accuracy depends on the distribution of loss values via a binary thresholding of predicted probabilities.",
+     "selected_note": "Incorrect because smoothing is applied to visualize noisy raw curves in both loss and accuracy, not as a fundamental definition of how they differ.",
+     "correct_note": "Correctly explains that average loss is dominated by a few poorly predicted samples while accuracy relies on thresholded class probability distributions.",
+     "feedback": "Not quite. You chose \"Loss curves reflect exponential moving averages, whereas accuracy curves are computed using unadjusted raw data points.\": Incorrect because smoothing is applied to visualize noisy raw curves in both loss and accuracy, not as a fundamental definition of how they differ. The correct answer is \"Average loss is heavily dominated by a few badly-wrong samples, whereas accuracy depends on the distribution of loss values via a binary thresholding of predicted probabilities.\": Correctly explains that average loss is dominated by a few poorly predicted samples while accuracy relies on thresholded class probability distributions."
+    },
+    {
+     "id": "1e6eb1abc1894435b9d89dd8347fedc8",
+     "prompt": "What is the primary purpose and mechanism of using gradient ascent in input space when visualizing convnet filters?",
+     "topic": "Visualizing convnet filters",
+     "selected_index": 0,
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "Visualizing convnet filters involves building a loss that maximizes the value of a given filter and applying gradient ascent to the input image to see what pattern activates that filter. The other choices describe fine-tuning, Grad-CAM heatmaps, or data augmentation.",
+     "selected_option": "It builds a loss that maximizes a given filter's activation and applies gradient descent to the input image to generate a visual pattern the filter responds to.",
+     "correct_option": "It builds a loss that maximizes a given filter's activation and applies gradient descent to the input image to generate a visual pattern the filter responds to.",
+     "selected_note": "Correctly describes building a loss to maximize a filter value and applying gradient ascent to the input image.",
+     "correct_note": "Correctly describes building a loss to maximize a filter value and applying gradient ascent to the input image.",
+     "feedback": "Correct: \"It builds a loss that maximizes a given filter's activation and applies gradient descent to the input image to generate a visual pattern the filter responds to.\". Visualizing convnet filters involves building a loss that maximizes the value of a given filter and applying gradient ascent to the input image to see what pattern activates that filter. The other choices describe fine-tuning, Grad-CAM heatmaps, or data augmentation."
+    }
+   ],
+   "recommendation": "Review: Dense vs Convolution layers, Max-pooling operation, Freezing and recompiling, Loss vs accuracy divergence. Re-read these parts of the material and try an easier quiz. Recommended level: Beginner (moved down from Intermediate).",
+   "next_level": "Beginner"
+  },
+  "quiz_latency": 14.76457516697701,
+  "quiz_api_s": 14.73733995796647,
+  "quiz_tokens": 22394,
+  "quiz_llm_calls": 2,
+  "eval_latency": 5.758402403444052e-05,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Deep_Learning_for_Computer_Visionn.pdf|Intermediate": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the core conceptual difference between dense and convolutional layers as described in the lecture notes."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the rationale for max pooling over alternatives based on the provided text."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "This is a specific technical detail mentioned in the text regarding Keras model compilation behavior."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question addresses a nuanced point about metrics provided in the lecture notes."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly describes the mechanism of gradient ascent for filter visualization as explained in the material."
+  }
+ ],
+ "quiz|Deep_Learning_for_Computer_Visionn.pdf|Advanced": {
+  "quiz": [
+   {
+    "id": "f5ab30760d5345d286ce977783db8dd4",
+    "prompt": "Why does max pooling generally outperform average pooling and strided convolutions when downsampling feature maps in convolutional neural networks?",
+    "options": [
+     "It computes learned linear transformations with parameters that dynamically adjust to local spatial variations.",
+     "It focuses on the maximal presence of features across tiles rather than averaging or diluting feature-presence information.",
+     "It eliminates border effects completely by padding spatial dimensions automatically before extracting patches.",
+     "It retains global spatial connectivity similar to densely connected layers without destroying spatial structure."
+    ],
+    "topic": "Max Pooling Advantages"
+   },
+   {
+    "id": "f711ebf2c64745bbbfabd8311a5d4902",
+    "prompt": "When performing feature extraction using a pretrained convolutional base like VGG16, what structural limitation prevents Route 1 (fast feature extraction by caching features) from utilizing data augmentation?",
+    "options": [
+     "Cached features are stored as one-dimensional dense vectors, making spatial transformations invalid.",
+     "Running the convolutional base only once beforehand means images are processed statically without dynamic random transformations during training.",
+     "Data augmentation requires unfreezing the convolutional base parameters, which contradicts the definition of Route 1.",
+     "The densely connected classifier added on top requires raw float tensors scaled strictly between zero and one."
+    ],
+    "topic": "Route 1 Feature Extraction"
+   },
+   {
+    "id": "9a051b7c834a4851add0c72b6844402d",
+    "prompt": "During the fine-tuning phase of a pretrained network, why are only the top two or three layers of the convolutional base unfreezed and retrained, rather than the entire base?",
+    "options": [
+     "Unfreezing more than three layers breaks the compatibility with the newly added densely connected classifier.",
+     "Earlier layers contain task-specific filters that would otherwise cause gradient explosions during backpropagation.",
+     "The lower layers are hardcoded with non-differentiable operations that prevent gradient-based weight updates.",
+     "Training all fifteen million parameters of the base with a small dataset creates a severe overfitting risk, and earlier layers already encode generic, reusable features."
+    ],
+    "topic": "Fine-Tuning Layer Selection"
+   },
+   {
+    "id": "7900e9f5b2614acdb1e8fabfadf0348b",
+    "prompt": "Why might validation accuracy continue to improve during model fine-tuning even when the average validation loss fails to decrease or even deteriorates?",
+    "options": [
+     "Validation loss measures the exact binary thresholding of predicted classes, whereas accuracy evaluates continuous probability distributions.",
+     "Loss curves are computed using exponential moving averages that lag behind instantaneous accuracy updates.",
+     "Loss is an average of pointwise values where a single badly-wrong sample can dominate, whereas accuracy depends on the distribution and binary thresholding of predictions.",
+     "Dropout layers selectively disable loss calculation during validation epochs while keeping accuracy metrics active."
+    ],
+    "topic": "Loss vs Accuracy Discrepancy"
+   },
+   {
+    "id": "a184267945994242b2efb40480307894",
+    "prompt": "How do intermediate activations change as information flows deeper through the successive layers of a convolutional neural network?",
+    "options": [
+     "Activations retain full spatial resolution, increase in channel density, and preserve all pixel-level details from the original input image.",
+     "Activations eliminate all zero-valued filters after the first convolutional layer, resulting in dense feature maps across the entire network depth.",
+     "Activations transition from global spatial patterns in early layers to localized pixel-level color grids in deeper layers.",
+     "Activations become increasingly sparse, encode more abstract high-level concepts, and carry progressively less raw visual detail about the initial picture."
+    ],
+    "topic": "Intermediate Activations"
+   }
+  ],
+  "answers": {
+   "f5ab30760d5345d286ce977783db8dd4": 0,
+   "f711ebf2c64745bbbfabd8311a5d4902": 1,
+   "9a051b7c834a4851add0c72b6844402d": 2,
+   "7900e9f5b2614acdb1e8fabfadf0348b": 3,
+   "a184267945994242b2efb40480307894": 0
+  },
+  "feedback": {
+   "score": 20.0,
+   "correct": 1,
+   "total": 5,
+   "details": [
+    {
+     "id": "f5ab30760d5345d286ce977783db8dd4",
+     "prompt": "Why does max pooling generally outperform average pooling and strided convolutions when downsampling feature maps in convolutional neural networks?",
+     "topic": "Max Pooling Advantages",
+     "selected_index": 0,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Max pooling looks at the maximal activation over small patches, which preserves the spatial presence of features more effectively than average pooling (which dilutes information) or strided convolutions (which look at sparser windows and risk missing features entirely). The other options incorrectly attribute learned transformations, border effect elimination, or global connectivity to max pooling, none of which are true.",
+     "selected_option": "It computes learned linear transformations with parameters that dynamically adjust to local spatial variations.",
+     "correct_option": "It focuses on the maximal presence of features across tiles rather than averaging or diluting feature-presence information.",
+     "selected_note": "Max pooling is a hardcoded max operation with no parameters to learn, unlike convolutions.",
+     "correct_note": "Features encode spatial presence, and looking at maximal presence is more informative than average presence.",
+     "feedback": "Not quite. You chose \"It computes learned linear transformations with parameters that dynamically adjust to local spatial variations.\": Max pooling is a hardcoded max operation with no parameters to learn, unlike convolutions. The correct answer is \"It focuses on the maximal presence of features across tiles rather than averaging or diluting feature-presence information.\": Features encode spatial presence, and looking at maximal presence is more informative than average presence."
+    },
+    {
+     "id": "f711ebf2c64745bbbfabd8311a5d4902",
+     "prompt": "When performing feature extraction using a pretrained convolutional base like VGG16, what structural limitation prevents Route 1 (fast feature extraction by caching features) from utilizing data augmentation?",
+     "topic": "Route 1 Feature Extraction",
+     "selected_index": 1,
+     "correct_index": 1,
+     "is_correct": true,
+     "explanation": "Route 1 involves running the convolutional base over the dataset once and saving the output to disk, meaning the data is processed statically and cannot be augmented dynamically during training epochs. The other options introduce misconceptions about dense vector storage, tensor scaling requirements, or unfreezing constraints.",
+     "selected_option": "Running the convolutional base only once beforehand means images are processed statically without dynamic random transformations during training.",
+     "correct_option": "Running the convolutional base only once beforehand means images are processed statically without dynamic random transformations during training.",
+     "selected_note": "Because the base is run once and features are cached, images cannot be randomly transformed on-the-fly during training.",
+     "correct_note": "Because the base is run once and features are cached, images cannot be randomly transformed on-the-fly during training.",
+     "feedback": "Correct: \"Running the convolutional base only once beforehand means images are processed statically without dynamic random transformations during training.\". Route 1 involves running the convolutional base over the dataset once and saving the output to disk, meaning the data is processed statically and cannot be augmented dynamically during training epochs. The other options introduce misconceptions about dense vector storage, tensor scaling requirements, or unfreezing constraints."
+    },
+    {
+     "id": "9a051b7c834a4851add0c72b6844402d",
+     "prompt": "During the fine-tuning phase of a pretrained network, why are only the top two or three layers of the convolutional base unfreezed and retrained, rather than the entire base?",
+     "topic": "Fine-Tuning Layer Selection",
+     "selected_index": 2,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "Unfreezing too many layers of a large convolutional base when training on a small dataset introduces a high risk of overfitting because of the massive number of parameters. Additionally, earlier layers encode generic features like edges and colors that are useful for almost any vision problem and require no re-adaptation. The distractors incorrectly claim that lower layers are task-specific, non-differentiable, or incompatible with the classifier.",
+     "selected_option": "The lower layers are hardcoded with non-differentiable operations that prevent gradient-based weight updates.",
+     "correct_option": "Training all fifteen million parameters of the base with a small dataset creates a severe overfitting risk, and earlier layers already encode generic, reusable features.",
+     "selected_note": "Layers in the convolutional base are fully differentiable neural network layers.",
+     "correct_note": "Training all 15 million parameters with a small dataset risks severe overfitting, and earlier layers are already general.",
+     "feedback": "Not quite. You chose \"The lower layers are hardcoded with non-differentiable operations that prevent gradient-based weight updates.\": Layers in the convolutional base are fully differentiable neural network layers. The correct answer is \"Training all fifteen million parameters of the base with a small dataset creates a severe overfitting risk, and earlier layers already encode generic, reusable features.\": Training all 15 million parameters with a small dataset risks severe overfitting, and earlier layers are already general."
+    },
+    {
+     "id": "7900e9f5b2614acdb1e8fabfadf0348b",
+     "prompt": "Why might validation accuracy continue to improve during model fine-tuning even when the average validation loss fails to decrease or even deteriorates?",
+     "topic": "Loss vs Accuracy Discrepancy",
+     "selected_index": 3,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "Validation loss is an average of pointwise loss values across the set, meaning a single poorly predicted sample can heavily inflate the average loss. In contrast, accuracy relies on a binary thresholding of predicted class probabilities and depends on the overall distribution of values rather than their mathematical average. The distractors invert these definitions or invent unrelated dropout and moving-average mechanisms.",
+     "selected_option": "Dropout layers selectively disable loss calculation during validation epochs while keeping accuracy metrics active.",
+     "correct_option": "Loss is an average of pointwise values where a single badly-wrong sample can dominate, whereas accuracy depends on the distribution and binary thresholding of predictions.",
+     "selected_note": "Dropout is a regularization technique active during training, not a metric calculation modifier during validation.",
+     "correct_note": "Loss is an average dominated by outliers, while accuracy depends on thresholded class probability distributions.",
+     "feedback": "Not quite. You chose \"Dropout layers selectively disable loss calculation during validation epochs while keeping accuracy metrics active.\": Dropout is a regularization technique active during training, not a metric calculation modifier during validation. The correct answer is \"Loss is an average of pointwise values where a single badly-wrong sample can dominate, whereas accuracy depends on the distribution and binary thresholding of predictions.\": Loss is an average dominated by outliers, while accuracy depends on thresholded class probability distributions."
+    },
+    {
+     "id": "a184267945994242b2efb40480307894",
+     "prompt": "How do intermediate activations change as information flows deeper through the successive layers of a convolutional neural network?",
+     "topic": "Intermediate Activations",
+     "selected_index": 0,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "As information moves deeper into a convnet, activations become more abstract (representing concepts like cat eyes or ears), sparsity increases as more filters are blanked out, and they carry less and less raw visual information about the original image. The distractors incorrectly claim that raw detail is preserved, that patterns transition from global to local, or that sparsity decreases.",
+     "selected_option": "Activations retain full spatial resolution, increase in channel density, and preserve all pixel-level details from the original input image.",
+     "correct_option": "Activations become increasingly sparse, encode more abstract high-level concepts, and carry progressively less raw visual detail about the initial picture.",
+     "selected_note": "Spatial resolution shrinks with depth, and raw pixel detail is filtered out rather than preserved.",
+     "correct_note": "Higher activations become more abstract, carry less raw visual detail, and sparsity increases.",
+     "feedback": "Not quite. You chose \"Activations retain full spatial resolution, increase in channel density, and preserve all pixel-level details from the original input image.\": Spatial resolution shrinks with depth, and raw pixel detail is filtered out rather than preserved. The correct answer is \"Activations become increasingly sparse, encode more abstract high-level concepts, and carry progressively less raw visual detail about the initial picture.\": Higher activations become more abstract, carry less raw visual detail, and sparsity increases."
+    }
+   ],
+   "recommendation": "Review: Max Pooling Advantages, Fine-Tuning Layer Selection, Loss vs Accuracy Discrepancy, Intermediate Activations. Re-read these parts of the material and try an easier quiz. Recommended level: Intermediate (moved down from Advanced).",
+   "next_level": "Intermediate"
+  },
+  "quiz_latency": 6.918371082982048,
+  "quiz_api_s": 6.8925353329395875,
+  "quiz_tokens": 11172,
+  "quiz_llm_calls": 1,
+  "eval_latency": 5.4541975259780884e-05,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Deep_Learning_for_Computer_Visionn.pdf|Advanced": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the lecture notes regarding the rationale for max pooling over alternatives."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the structural constraint of caching features in Route 1 as described in the text."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly captures the trade-off between overfitting risk and the generic nature of early layers in fine-tuning."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question addresses the specific nuance mentioned in the lecture regarding the divergence of loss and accuracy metrics."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately summarizes the observations regarding the information distillation pipeline and activation behavior."
+  }
+ ],
+ "summary|Neural_Networks_and_Backpropagation.pdf|Beginner": {
+  "summary": "**Overview**\nNeural networks are a biologically-inspired programming paradigm that learn rules from observational training data rather than explicit programming. Starting from basic artificial neurons and layered network architectures, systems learn by minimizing a smooth cost function using gradient descent and backpropagation.\n\n**Key Concepts**\n- **Perceptrons and Sigmoid Neurons**: Perceptrons weigh binary inputs against a threshold and bias to produce a binary output, while modern sigmoid neurons use a smooth activation function ($\\sigma$) so that small changes in weights produce small, controllable changes in output.\n- **Feedforward Network Architecture**: Networks consist of an input layer, hidden layers, and an output layer where information flows strictly forward without loops, such as the 784–15–10 network used for classifying handwritten MNIST digits.\n- **Cost Function and Gradient Descent**: The network's performance is measured by a smooth cost function ($C$), which is minimized by iteratively adjusting weights and biases down the slope of the gradient vector using a learning rate ($\\eta$).\n- **Stochastic Gradient Descent (SGD)**: To speed up learning on large datasets, the gradient is estimated using small random subsets called mini-batches, processed over multiple iterations called epochs.\n- **Backpropagation Equations (BP1–BP4)**: Backpropagation uses the chain rule in a backward pass to efficiently compute the error ($\\delta$) and derive gradients for every weight ($\\partial C / \\partial w$) and bias ($\\partial C / \\partial b$).\n- **Learning Slowdown and Saturation**: Weights learn slowly if their input activation is near zero or if the connected neurons are saturated, where the activation derivative ($\\sigma'$) is close to zero.\n\n**Main Takeaway**\nBy combining layered network architectures, smooth sigmoid activation functions, and gradient-based learning via backpropagation and stochastic gradient descent, neural networks can automatically infer complex rules and accurately recognize patterns from observational data.",
+  "latency": 2.633820040966384,
+  "api_s": 2.633303124923259,
+  "tokens": 7600,
+  "attempts": 1
+ },
+ "summary|Neural_Networks_and_Backpropagation.pdf|Intermediate": {
+  "summary": "### Overview\nNeural networks learn from observational data by passing inputs through multiple layers of artificial neurons to infer complex patterns, such as recognizing handwritten digits. While basic perceptrons use step functions that flip abruptly, modern deep learning utilizes sigmoid neurons and smooth activation functions combined with gradient descent. This architecture enables backpropagation, an efficient algorithm driven by the chain rule, to compute gradients and systematically update weights and biases to minimize a cost function.\n\n### Core Concepts & Connections\n- **Perceptrons and Weights:** A perceptron takes binary inputs, weighs their importance using weights ($w_j$), and fires if the weighted sum exceeds a threshold, where bias ($b \\equiv -\\text{threshold}$) dictates how easily the neuron fires. Networks of perceptrons—such as universal NAND gates—can compute arbitrary logical functions.\n- **Sigmoid Neurons and Smoothness:** Unlike perceptrons whose outputs flip instantly from 0 to 1, sigmoid neurons provide a smooth, continuous activation via the logistic function ($\\sigma$). This smoothness ensures that small changes in weights and biases produce small, controllable changes in output, which is a fundamental requirement for learning.\n- **Network Architecture:** Feedforward networks pass information strictly forward through input, hidden, and output layers without loops. For instance, an MNIST digit classifier uses a 784-input layer, hidden representation layers, and 10 output neurons to determine the highest activation guess.\n- **Cost Function and Gradient Descent:** The learning goal is to minimize a smooth quadratic cost function ($C$) representing mean squared error. Gradient descent uses the gradient vector ($\\nabla C$) and a learning rate ($\\eta$) via the rule $v \\rightarrow v - \\eta\\nablaC$ to roll down the loss surface. \n- **Stochastic Gradient Descent (SGD):** Because calculating the exact gradient across massive datasets is computationally expensive, SGD estimates $\\nabla C$ using random mini-batches ($m$) processed across multiple epochs, balancing speed and accuracy.\n- **Backpropagation and the Four Equations:** Backpropagation applies the chain rule backward from the final layer to compute gradients efficiently in a single backward pass. Equations BP1 and BP2 define and propagate the error term ($\\delta^l$) backward through transposed weight matrices and activation derivatives, while BP3 and BP4 translate these errors into bias and weight gradients ($\\partial C/\\partial b$ and $\\partial C/\\partial w$).\n- **Saturation and Slow Learning:** Low activation inputs or saturated neurons (where $\\sigma' \\approx 0$) cause gradients to diminish, resulting in slow learning unless mitigated by alternative activation design or optimizer variants like RMSProp.\n\n### Synthesis\nNeural network learning relies on mathematical smoothness, connecting smooth activation functions to continuous cost minimization via gradient descent. By chaining error signals backward through the layers of a feedforward architecture, backpropagation translates network errors directly into precise weight and bias updates.",
+  "latency": 3.065214875037782,
+  "api_s": 3.0644787079654634,
+  "tokens": 7778,
+  "attempts": 1
+ },
+ "summary|Neural_Networks_and_Backpropagation.pdf|Advanced": {
+  "summary": "### Analytical Overview\nThis study summary examines the theoretical foundations and mechanical execution of artificial neural networks, progressing from binary perceptrons to smoothed sigmoid units, feedforward architectures, and stochastic gradient descent optimization. It details the mathematical formulation of backpropagation via its four fundamental equations (BP1–BP4) to compute weight and bias gradients efficiently.\n\n### Technical Mechanisms, Trade-offs & Nuances\n- **Perceptrons and Smoothness:** Perceptrons fire binary outputs based on weight sums exceeding a threshold, making learning erratic because infinitesimal parameter changes can flip outputs discontinuously. Sigmoid (logistic) neurons resolve this by introducing a smooth activation function $\\sigma(z) = 1 / (1 + e^{-z})$, ensuring small weight or bias changes yield linear-proportional output adjustments.\n- **Feedforward Architecture and Universal Approximation:** Networks organize neurons into input, hidden, and output layers where information flows unidirectionally without loops. Multilayer configurations of perceptrons function as universal logic gates (such as NAND implementation), allowing networks to compute arbitrary logical and mathematical functions.\n- **Cost Functions and Optimization Trade-offs:** Correct-image counts lack mathematical smoothness and provide no directional gradient; therefore, quadratic cost functions (Mean Squared Error) are employed to create continuous loss surfaces. Gradient descent updates parameters along the negative gradient ($v \\rightarrow v - \\eta \\nabla C$), where the learning rate $\\eta$ controls step size: excessively large values violate linear approximations, while excessively small values cause sluggish learning.\n- **Stochastic Gradient Descent (SGD):** Computing the exact gradient across massive datasets ($n$ training examples) is computationally prohibitive. SGD estimates the gradient using random mini-batches of size $m$, balancing GPU efficiency, speed, and gradient accuracy while organizing training into discrete passes called epochs.\n- **The Backpropagation Error Vector ($\\delta$):** Backpropagation defines the error term $\\delta^l_j \\equiv \\frac{\\partial C}{\\partial z^l_j}$ as an internal \"demon\" representing how drastically the cost changes relative to a perturbation in the weighted input of neuron $j$ at layer $l$.\n- **The Four Fundamental Equations (BP1–BP4):** \n  - **BP1 ($\\delta^L$):** Computes the output layer error via the Hadamard product ($\\odot$) of the cost derivative with respect to activations and the derivative of the activation function ($\\nabla_a C \\odot \\sigma'(z^L)$).\n  - **BP2 ($\\delta^l$):** Backpropagates errors through subsequent layers using transposed weight matrices and local activation derivatives ($((w^{l+1})^T \\delta^{l+1}) \\odot \\sigma'(z^l)$).\n  - **BP3 ($\\frac{\\partial C}{\\partial b}$):** Equates the bias gradient directly to the layer error ($\\delta^l$).\n  - **BP4 ($\\frac{\\partial C}{\\partial w}$):** Expresses the weight gradient as the product of the incoming activation and the target neuron's error ($a_{in} \\cdot \\partial_{out}$).\n- **Saturation and Slow Learning:** Network layers learn sluggishly when input activations approach zero ($a_{in} \\approx 0$) or when neurons saturate ($\\sigma' \\approx 0$), causing gradient components to vanish unless compensated by upstream weight matrices.\n\n### Critical Synthesis\nNeural networks leverage multilayer representations and smooth activation functions to approximate complex mapping functions automatically from observational data. By combining localized error propagation via the chain rule with stochastic mini-batch gradient descent, backpropagation computes exact partial derivatives across billions of parameters in a single backward pass, serving as the foundational computational engine for deep learning.",
+  "latency": 4.296040624962188,
+  "api_s": 4.294911083066836,
+  "tokens": 7957,
+  "attempts": 1
+ },
+ "judge_summary|Neural_Networks_and_Backpropagation.pdf": [
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary is accurate, covers all essential sections of the lecture notes, and uses accessible language perfectly suited for a beginner."
+  },
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary effectively bridges the gap between conceptual understanding and technical implementation, maintaining an appropriate tone for an intermediate student."
+  },
+  {
+   "faithful": 5,
+   "coverage": 5,
+   "level_fit": 5,
+   "reason": "The summary is highly technical, correctly incorporates the mathematical notation and specific equations (BP1-BP4), and provides the depth expected for an advanced student."
+  }
+ ],
+ "quiz|Neural_Networks_and_Backpropagation.pdf|Beginner": {
+  "quiz": [
+   {
+    "id": "ce8ce401a16f43fb89cdab404fd7742e",
+    "prompt": "What is the primary reason modern neural networks use sigmoid neurons instead of traditional perceptrons?",
+    "options": [
+     "Sigmoid neurons can only output binary values of exactly zero or one.",
+     "Sigmoid neurons allow small changes in weights or biases to cause only small, smooth changes in output.",
+     "Perceptrons are entirely incapable of computing basic logical functions like NAND.",
+     "Perceptrons require significantly more computational memory during the forward pass."
+    ],
+    "topic": "Sigmoid Neurons vs Perceptrons"
+   },
+   {
+    "id": "121033f381134a26a513b1d6fa53c2ca",
+    "prompt": "How are layers defined within a feedforward neural network architecture that are neither inputs nor outputs?",
+    "options": [
+     "Hidden layers",
+     "Output layers",
+     "Saturated layers",
+     "Recurrent layers"
+    ],
+    "topic": "Network Architecture Layers"
+   },
+   {
+    "id": "3d319080d2524823939c0eff12fba1a5",
+    "prompt": "Why does training a neural network rely on minimizing a smooth cost function rather than simply counting correct image classifications?",
+    "options": [
+     "Cost functions allow the network to store more training examples in memory.",
+     "Correct-image counts require too many physical computer processors to compute.",
+     "Smooth cost functions prevent the network from ever experiencing data overfitting.",
+     "Correct-image counts are not smooth and usually change nothing for small adjustments, providing no direction to improve."
+    ],
+    "topic": "Cost Function Smoothing"
+   },
+   {
+    "id": "7d063bd799134620b4c984da7dd25882",
+    "prompt": "What technique does Stochastic Gradient Descent (SGD) use to estimate the true gradient much faster when training on large datasets?",
+    "options": [
+     "Eliminating all bias terms from every layer of the network",
+     "Evaluating the gradient across a randomly chosen mini-batch of training inputs",
+     "Using only a single fixed training image for the entire learning process",
+     "Averaging second-order partial derivatives across all test writers"
+    ],
+    "topic": "Stochastic Gradient Descent"
+   },
+   {
+    "id": "49955f7aad114ec8ac56dc4f705014f7",
+    "prompt": "During the backpropagation process, what condition causes a weight to learn very slowly?",
+    "options": [
+     "The learning rate parameter is set to zero.",
+     "The input neuron has low activation or the output neuron has saturated.",
+     "The network architecture contains exactly ten output neurons.",
+     "The training dataset contains an even number of greyscale pixels."
+    ],
+    "topic": "Backpropagation Slow Learning"
+   }
+  ],
+  "answers": {
+   "ce8ce401a16f43fb89cdab404fd7742e": 0,
+   "121033f381134a26a513b1d6fa53c2ca": 1,
+   "3d319080d2524823939c0eff12fba1a5": 2,
+   "7d063bd799134620b4c984da7dd25882": 3,
+   "49955f7aad114ec8ac56dc4f705014f7": 0
+  },
+  "feedback": {
+   "score": 0.0,
+   "correct": 0,
+   "total": 5,
+   "details": [
+    {
+     "id": "ce8ce401a16f43fb89cdab404fd7742e",
+     "prompt": "What is the primary reason modern neural networks use sigmoid neurons instead of traditional perceptrons?",
+     "topic": "Sigmoid Neurons vs Perceptrons",
+     "selected_index": 0,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Sigmoid neurons provide smooth activation, ensuring that small changes in weights or biases result in small changes in the output. Traditional perceptrons flip abruptly from zero to one, which prevents smooth learning.",
+     "selected_option": "Sigmoid neurons can only output binary values of exactly zero or one.",
+     "correct_option": "Sigmoid neurons allow small changes in weights or biases to cause only small, smooth changes in output.",
+     "selected_note": "Sigmoid neurons output values anywhere in the open interval (0, 1), not just binary values.",
+     "correct_note": "Sigmoid neurons allow small changes in weights or biases to cause only small, smooth changes in output.",
+     "feedback": "Not quite. You chose \"Sigmoid neurons can only output binary values of exactly zero or one.\": Sigmoid neurons output values anywhere in the open interval (0, 1), not just binary values. The correct answer is \"Sigmoid neurons allow small changes in weights or biases to cause only small, smooth changes in output.\": Sigmoid neurons allow small changes in weights or biases to cause only small, smooth changes in output."
+    },
+    {
+     "id": "121033f381134a26a513b1d6fa53c2ca",
+     "prompt": "How are layers defined within a feedforward neural network architecture that are neither inputs nor outputs?",
+     "topic": "Network Architecture Layers",
+     "selected_index": 1,
+     "correct_index": 0,
+     "is_correct": false,
+     "explanation": "Any layer in a neural network that is neither an input layer nor an output layer is referred to as a hidden layer.",
+     "selected_option": "Output layers",
+     "correct_option": "Hidden layers",
+     "selected_note": "Output layers generate the final predictions or guesses of the network.",
+     "correct_note": "A hidden layer = simply not an input or an output.",
+     "feedback": "Not quite. You chose \"Output layers\": Output layers generate the final predictions or guesses of the network. The correct answer is \"Hidden layers\": A hidden layer = simply not an input or an output."
+    },
+    {
+     "id": "3d319080d2524823939c0eff12fba1a5",
+     "prompt": "Why does training a neural network rely on minimizing a smooth cost function rather than simply counting correct image classifications?",
+     "topic": "Cost Function Smoothing",
+     "selected_index": 2,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "Counting correct images is not smooth because small changes in weights usually change nothing, leaving no direction to improve. A smooth cost function makes it easy to find improving changes.",
+     "selected_option": "Smooth cost functions prevent the network from ever experiencing data overfitting.",
+     "correct_option": "Correct-image counts are not smooth and usually change nothing for small adjustments, providing no direction to improve.",
+     "selected_note": "Regularization fights overfitting; cost functions alone do not prevent it.",
+     "correct_note": "Correct-image count isn't smooth: small changes usually change nothing ⇒ no direction to improve.",
+     "feedback": "Not quite. You chose \"Smooth cost functions prevent the network from ever experiencing data overfitting.\": Regularization fights overfitting; cost functions alone do not prevent it. The correct answer is \"Correct-image counts are not smooth and usually change nothing for small adjustments, providing no direction to improve.\": Correct-image count isn't smooth: small changes usually change nothing ⇒ no direction to improve."
+    },
+    {
+     "id": "7d063bd799134620b4c984da7dd25882",
+     "prompt": "What technique does Stochastic Gradient Descent (SGD) use to estimate the true gradient much faster when training on large datasets?",
+     "topic": "Stochastic Gradient Descent",
+     "selected_index": 3,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Stochastic Gradient Descent speeds up training by estimating the gradient from a random mini-batch rather than processing every single input individually before updating.",
+     "selected_option": "Averaging second-order partial derivatives across all test writers",
+     "correct_option": "Evaluating the gradient across a randomly chosen mini-batch of training inputs",
+     "selected_note": "Second-order partial derivatives are avoided because they are very costly to compute.",
+     "correct_note": "SGD: estimate ∇C from a random mini-batch X₁ … Xₘ",
+     "feedback": "Not quite. You chose \"Averaging second-order partial derivatives across all test writers\": Second-order partial derivatives are avoided because they are very costly to compute. The correct answer is \"Evaluating the gradient across a randomly chosen mini-batch of training inputs\": SGD: estimate ∇C from a random mini-batch X₁ … Xₘ"
+    },
+    {
+     "id": "49955f7aad114ec8ac56dc4f705014f7",
+     "prompt": "During the backpropagation process, what condition causes a weight to learn very slowly?",
+     "topic": "Backpropagation Slow Learning",
+     "selected_index": 0,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Weights learn slowly if the input neuron has low activation, making the input term small, or if the output neuron has saturated, making the derivative of the sigmoid function close to zero.",
+     "selected_option": "The learning rate parameter is set to zero.",
+     "correct_option": "The input neuron has low activation or the output neuron has saturated.",
+     "selected_note": "While a zero learning rate stops updates, the text specifically attributes slow learning to low input activation or output saturation.",
+     "correct_note": "A weight learns slowly if the input neuron has low activation, or if the output neuron has saturated (high or low activation).",
+     "feedback": "Not quite. You chose \"The learning rate parameter is set to zero.\": While a zero learning rate stops updates, the text specifically attributes slow learning to low input activation or output saturation. The correct answer is \"The input neuron has low activation or the output neuron has saturated.\": A weight learns slowly if the input neuron has low activation, or if the output neuron has saturated (high or low activation)."
+    }
+   ],
+   "recommendation": "Review: Sigmoid Neurons vs Perceptrons, Network Architecture Layers, Cost Function Smoothing, Stochastic Gradient Descent, Backpropagation Slow Learning. Re-read these parts of the material, then retry this level. Recommended level: stay at Beginner.",
+   "next_level": "Beginner"
+  },
+  "quiz_latency": 6.465982959023677,
+  "quiz_api_s": 6.445086208055727,
+  "quiz_tokens": 8877,
+  "quiz_llm_calls": 1,
+  "eval_latency": 7.454096339643002e-05,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Neural_Networks_and_Backpropagation.pdf|Beginner": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question directly addresses a core concept from the lecture notes regarding the motivation for sigmoid neurons."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the definition provided in the lecture notes for hidden layers."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the limitation of counting correct classifications versus using a smooth cost function as explained in the text."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly describes the mechanism of SGD as defined in the lecture notes."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately tests the understanding of the 'slow learning' conditions derived from the backpropagation equations."
+  }
+ ],
+ "quiz|Neural_Networks_and_Backpropagation.pdf|Intermediate": {
+  "quiz": [
+   {
+    "id": "d099b030bca94801b87303b1abd73917",
+    "prompt": "Why are sigmoid neurons preferred over perceptrons in modern neural networks that use gradient descent for learning?",
+    "options": [
+     "Sigmoid neurons allow small changes in weights and biases to cause only small, smooth changes in the output, which is crucial for learning.",
+     "Perceptrons can only compute linear logical functions like NAND, whereas sigmoid neurons can compute non-linear functions.",
+     "Perceptrons lack the ability to handle more than two input dimensions, whereas sigmoid neurons can scale to any number of inputs.",
+     "Sigmoid neurons output strictly binary values of 0 or 1, making it easier to compute exact derivatives for gradient descent."
+    ],
+    "topic": "Sigmoid vs Perceptron"
+   },
+   {
+    "id": "a659780982004b889f8936b098e030bc",
+    "prompt": "What is the primary mathematical reason why a quadratic cost function (mean squared error) is used instead of simply counting the number of correctly classified training images during gradient descent?",
+    "options": [
+     "Counting correct images can cause the learning rate parameter to become negative, leading the ball-rolling analogy of gradient descent to roll uphill.",
+     "Counting correct images is a smooth function, but its derivative always equals zero everywhere except at the exact classification boundary.",
+     "Counting correct images is not a smooth function, meaning small changes in weights usually result in zero change to the count and provide no directional guidance for improvement.",
+     "Counting correct images results in an exact gradient vector that requires too much computational power to calculate for large datasets."
+    ],
+    "topic": "Cost Function Smoothness"
+   },
+   {
+    "id": "db4eed647e574cca9091a25849671a36",
+    "prompt": "How does Stochastic Gradient Descent (SGD) approximate the true gradient when training on a very large dataset?",
+    "options": [
+     "It completely ignores the training data distribution and updates weights using a predefined mathematical constant.",
+     "It estimates the gradient by averaging the gradient calculations over a randomly chosen mini-batch of training inputs.",
+     "It calculates the exact gradient by running a full epoch of all 60,000 training images simultaneously before every weight update.",
+     "It evaluates the gradient on every single training example and then multiplies the result by a random scaling factor."
+    ],
+    "topic": "Stochastic Gradient Descent"
+   },
+   {
+    "id": "d571a8b397934dad8ea06f86da2f0eeb",
+    "prompt": "According to the backpropagation equations, what condition causes a weight to learn very slowly during training?",
+    "options": [
+     "When the learning rate parameter is set to a value significantly greater than one.",
+     "When the input neuron has low activation or the output neuron has saturated at high or low activation.",
+     "When the input neuron has a high activation and the output neuron has an unsaturated activation.",
+     "When the cost function is defined without the 1/n averaging scaling convention."
+    ],
+    "topic": "Slow Learning and Saturation"
+   },
+   {
+    "id": "65341bd8d87a483ca4d7ff49039ca132",
+    "prompt": "In the context of network architecture design, why do empirical results show that a handwritten digit classifier with 10 output neurons performs better than a network with only 4 binary output neurons?",
+    "options": [
+     "Four binary outputs require computing exponential functions that overflow numerical limits in matrix libraries.",
+     "A 4-output network is a recurrent architecture, which suffers from powerful learning algorithm limitations compared to feedforward networks.",
+     "Ten output neurons eliminate the need for any hidden layers in the network architecture.",
+     "A 10-output network allows hidden neurons to act as shape detectors where each output corresponds directly to a specific digit category, whereas 4 outputs force the first output to decide a significant bit with no easy relation to simple shapes."
+    ],
+    "topic": "Output Layer Architecture"
+   }
+  ],
+  "answers": {
+   "d099b030bca94801b87303b1abd73917": 0,
+   "a659780982004b889f8936b098e030bc": 1,
+   "db4eed647e574cca9091a25849671a36": 2,
+   "d571a8b397934dad8ea06f86da2f0eeb": 3,
+   "65341bd8d87a483ca4d7ff49039ca132": 0
+  },
+  "feedback": {
+   "score": 20.0,
+   "correct": 1,
+   "total": 5,
+   "details": [
+    {
+     "id": "d099b030bca94801b87303b1abd73917",
+     "prompt": "Why are sigmoid neurons preferred over perceptrons in modern neural networks that use gradient descent for learning?",
+     "topic": "Sigmoid vs Perceptron",
+     "selected_index": 0,
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "Sigmoid neurons provide a smooth activation function where small changes in weights or biases lead to small, predictable changes in the output. In contrast, perceptrons can flip abruptly from 0 to 1, which prevents smooth learning via gradient descent. The other options are incorrect because sigmoid outputs are continuous in (0, 1), perceptrons can handle multiple inputs and compute NAND, and perceptrons are capable of non-linear behavior through layers.",
+     "selected_option": "Sigmoid neurons allow small changes in weights and biases to cause only small, smooth changes in the output, which is crucial for learning.",
+     "correct_option": "Sigmoid neurons allow small changes in weights and biases to cause only small, smooth changes in the output, which is crucial for learning.",
+     "selected_note": "Sigmoid neurons allow small changes in weights and biases to cause only small, smooth changes in the output, which is crucial for learning.",
+     "correct_note": "Sigmoid neurons allow small changes in weights and biases to cause only small, smooth changes in the output, which is crucial for learning.",
+     "feedback": "Correct: \"Sigmoid neurons allow small changes in weights and biases to cause only small, smooth changes in the output, which is crucial for learning.\". Sigmoid neurons provide a smooth activation function where small changes in weights or biases lead to small, predictable changes in the output. In contrast, perceptrons can flip abruptly from 0 to 1, which prevents smooth learning via gradient descent. The other options are incorrect because sigmoid outputs are continuous in (0, 1), perceptrons can handle multiple inputs and compute NAND, and perceptrons are capable of non-linear behavior through layers."
+    },
+    {
+     "id": "a659780982004b889f8936b098e030bc",
+     "prompt": "What is the primary mathematical reason why a quadratic cost function (mean squared error) is used instead of simply counting the number of correctly classified training images during gradient descent?",
+     "topic": "Cost Function Smoothness",
+     "selected_index": 1,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "The correct-image count is not smooth because small changes in weights typically leave the count unchanged, providing no directional guidance (no gradient) for improvement. A smooth quadratic cost function allows gradient descent to find continuous improvements. The other options mischaracterize the properties of the correct-image count and why it fails to work with gradient descent.",
+     "selected_option": "Counting correct images is a smooth function, but its derivative always equals zero everywhere except at the exact classification boundary.",
+     "correct_option": "Counting correct images is not a smooth function, meaning small changes in weights usually result in zero change to the count and provide no directional guidance for improvement.",
+     "selected_note": "Counting correct images is explicitly described as not smooth, not smooth with a zero derivative everywhere.",
+     "correct_note": "Counting correct images is not a smooth function, meaning small changes in weights usually result in zero change to the count and provide no directional guidance for improvement.",
+     "feedback": "Not quite. You chose \"Counting correct images is a smooth function, but its derivative always equals zero everywhere except at the exact classification boundary.\": Counting correct images is explicitly described as not smooth, not smooth with a zero derivative everywhere. The correct answer is \"Counting correct images is not a smooth function, meaning small changes in weights usually result in zero change to the count and provide no directional guidance for improvement.\": Counting correct images is not a smooth function, meaning small changes in weights usually result in zero change to the count and provide no directional guidance for improvement."
+    },
+    {
+     "id": "db4eed647e574cca9091a25849671a36",
+     "prompt": "How does Stochastic Gradient Descent (SGD) approximate the true gradient when training on a very large dataset?",
+     "topic": "Stochastic Gradient Descent",
+     "selected_index": 2,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Stochastic Gradient Descent speeds up training by estimating the full gradient from a random mini-batch of training inputs rather than computing it over all training examples. The other options incorrectly describe SGD as using a constant, processing the entire dataset at once, or multiplying by a random scaling factor.",
+     "selected_option": "It calculates the exact gradient by running a full epoch of all 60,000 training images simultaneously before every weight update.",
+     "correct_option": "It estimates the gradient by averaging the gradient calculations over a randomly chosen mini-batch of training inputs.",
+     "selected_note": "Calculating the exact gradient over all examples is batch gradient descent, which SGD avoids to save computation.",
+     "correct_note": "It estimates the gradient by averaging the gradient calculations over a randomly chosen mini-batch of training inputs.",
+     "feedback": "Not quite. You chose \"It calculates the exact gradient by running a full epoch of all 60,000 training images simultaneously before every weight update.\": Calculating the exact gradient over all examples is batch gradient descent, which SGD avoids to save computation. The correct answer is \"It estimates the gradient by averaging the gradient calculations over a randomly chosen mini-batch of training inputs.\": It estimates the gradient by averaging the gradient calculations over a randomly chosen mini-batch of training inputs."
+    },
+    {
+     "id": "d571a8b397934dad8ea06f86da2f0eeb",
+     "prompt": "According to the backpropagation equations, what condition causes a weight to learn very slowly during training?",
+     "topic": "Slow Learning and Saturation",
+     "selected_index": 3,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Backpropagation equations reveal that weights learn slowly when the input neuron has low activation (making a_in approx 0) or when the output neuron is saturated (making sigma prime approx 0). High activation of input and unsaturated output actually promote learning. The other choices involve unrelated factors like the learning rate or cost scaling conventions.",
+     "selected_option": "When the cost function is defined without the 1/n averaging scaling convention.",
+     "correct_option": "When the input neuron has low activation or the output neuron has saturated at high or low activation.",
+     "selected_note": "Cost scaling conventions do not directly cause individual neuron saturation or low activation.",
+     "correct_note": "A weight learns slowly if the input neuron has low activation, or if the output neuron has saturated (high or low activation).",
+     "feedback": "Not quite. You chose \"When the cost function is defined without the 1/n averaging scaling convention.\": Cost scaling conventions do not directly cause individual neuron saturation or low activation. The correct answer is \"When the input neuron has low activation or the output neuron has saturated at high or low activation.\": A weight learns slowly if the input neuron has low activation, or if the output neuron has saturated (high or low activation)."
+    },
+    {
+     "id": "65341bd8d87a483ca4d7ff49039ca132",
+     "prompt": "In the context of network architecture design, why do empirical results show that a handwritten digit classifier with 10 output neurons performs better than a network with only 4 binary output neurons?",
+     "topic": "Output Layer Architecture",
+     "selected_index": 0,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "A 10-output network aligns naturally with shape detectors in hidden layers where specific parts fire for a given digit class, whereas a 4-output network requires the first output to decide the most significant bit, which has no easy relation to simple shapes. The other options mention incorrect architectural limitations or false technical constraints regarding binary outputs.",
+     "selected_option": "Four binary outputs require computing exponential functions that overflow numerical limits in matrix libraries.",
+     "correct_option": "A 10-output network allows hidden neurons to act as shape detectors where each output corresponds directly to a specific digit category, whereas 4 outputs force the first output to decide a significant bit with no easy relation to simple shapes.",
+     "selected_note": "Exponential overflow is not the reason for the difficulty with 4 binary outputs.",
+     "correct_note": "A 10-output network allows hidden neurons to act as shape detectors where each output corresponds directly to a specific digit category, whereas 4 outputs force the first output to decide a significant bit with no easy relation to simple shapes.",
+     "feedback": "Not quite. You chose \"Four binary outputs require computing exponential functions that overflow numerical limits in matrix libraries.\": Exponential overflow is not the reason for the difficulty with 4 binary outputs. The correct answer is \"A 10-output network allows hidden neurons to act as shape detectors where each output corresponds directly to a specific digit category, whereas 4 outputs force the first output to decide a significant bit with no easy relation to simple shapes.\": A 10-output network allows hidden neurons to act as shape detectors where each output corresponds directly to a specific digit category, whereas 4 outputs force the first output to decide a significant bit with no easy relation to simple shapes."
+    }
+   ],
+   "recommendation": "Review: Cost Function Smoothness, Stochastic Gradient Descent, Slow Learning and Saturation, Output Layer Architecture. Re-read these parts of the material and try an easier quiz. Recommended level: Beginner (moved down from Intermediate).",
+   "next_level": "Beginner"
+  },
+  "quiz_latency": 9.247128332965076,
+  "quiz_api_s": 9.22700054210145,
+  "quiz_tokens": 9188,
+  "quiz_llm_calls": 1,
+  "eval_latency": 6.670807488262653e-05,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Neural_Networks_and_Backpropagation.pdf|Intermediate": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the core motivation for sigmoid neurons as described in section 03."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the lack of smoothness in counting correct images as the primary obstacle to gradient-based learning."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly describes the mini-batch approximation method used in SGD as outlined in section 05."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question directly tests the understanding of saturation and activation effects on learning speed as explained in section 06."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately captures the heuristic explanation provided in the lecture notes regarding output layer design for MNIST."
+  }
+ ],
+ "quiz|Neural_Networks_and_Backpropagation.pdf|Advanced": {
+  "quiz": [
+   {
+    "id": "89f6ba1e55e94a939b5f26532eb0e186",
+    "prompt": "Why is a quadratic cost function preferred over counting the number of correctly classified training images when training neural networks with gradient descent?",
+    "options": [
+     "Correct-image counts are mathematically undefined for multi-class classification problems involving continuous sigmoid outputs.",
+     "Quadratic cost functions eliminate the need for mini-batches by computing the exact global analytical minimum in a single pass.",
+     "A correct-image count is a non-smooth function whose derivative is zero almost everywhere, failing to provide gradient direction.",
+     "Counting correct images guarantees convergence to the global minimum, whereas quadratic cost surfaces contain inescapable local minima."
+    ],
+    "topic": "Cost Function Smoothness"
+   },
+   {
+    "id": "fe74b00c4bb2405d9e931caee7649aa2",
+    "prompt": "How does the structural choice between using 4 output neurons versus 10 output neurons impact a neural network designed to classify MNIST handwritten digits?",
+    "options": [
+     "Using 4 output neurons requires computing 16 distinct feedforward passes per digit, rendering mini-batch training computationally intractable.",
+     "Empirically, 4 binary outputs cause catastrophic gradient explosion during backpropagation because 2 to the 4th power exceeds the required 10 classes.",
+     "A 4-output network forces the primary output to decide the most significant bit, creating a complex relation to simple shapes, whereas 10 outputs map intuitively to shape detectors.",
+     "Ten output neurons eliminate the need for a hidden layer by directly resolving overlapping pixel regions through linear transformations."
+    ],
+    "topic": "Output Layer Architecture"
+   },
+   {
+    "id": "3053be35225748d08fdd43f3776ef12a",
+    "prompt": "During the backpropagation process, what structural mechanism causes weights connected to low-activation input neurons or weights feeding into saturated neurons to learn slowly?",
+    "options": [
+     "The Hadamard product forces all weight gradients to equal the learning rate multiplied by the negative transpose of the weight matrix.",
+     "Stochastic gradient descent dampens updates whenever mini-batch fluctuations exceed the threshold defined by the quadratic cost function.",
+     "Recurrent feedback loops delay gradient propagation across epochs until the neuron's internal state becomes quiescent.",
+     "The activation function's derivative approaches zero near saturation, and BP4 shows the weight gradient is proportional to the input activation."
+    ],
+    "topic": "Slow Learning and Saturation"
+   },
+   {
+    "id": "a7985ef8fd81466bb9fe8d58ea441e53",
+    "prompt": "What is the primary computational trade-off when substituting full batch gradient descent with stochastic gradient descent using mini-batches?",
+    "options": [
+     "Mini-batches eliminate the need for activation functions by computing exact analytic gradients for every training epoch simultaneously.",
+     "Mini-batch SGD ensures convergence to the global minimum in a single epoch, whereas batch gradient descent requires millions of epochs.",
+     "True SGD requires second partial derivatives of the cost function, whereas mini-batches completely bypass derivative calculations using random guessing.",
+     "Mini-batch SGD trades exact gradient precision for significantly faster updates per epoch by estimating the gradient from a random subset of examples."
+    ],
+    "topic": "Stochastic Gradient Descent Trade-offs"
+   },
+   {
+    "id": "bcbc69041acb43c28e7a998aaf6b0c4a",
+    "prompt": "Why are sigmoid neurons mathematically preferred over perceptrons in multi-layer neural networks capable of learning via gradient descent?",
+    "options": [
+     "Perceptrons require exponential cost functions that cannot be differentiated using the chain rule during backpropagation.",
+     "Sigmoid neurons output continuous values strictly between zero and one where changes are a linear function of weight changes, preventing abrupt output flips.",
+     "Perceptrons utilize continuous thresholds that allow second-order Newton methods to bypass backpropagation completely.",
+     "Sigmoid neurons rely exclusively on linear activation functions that eliminate the vanishing gradient problem entirely across deep architectures."
+    ],
+    "topic": "Sigmoid Smoothness and Learning"
+   }
+  ],
+  "answers": {
+   "89f6ba1e55e94a939b5f26532eb0e186": 0,
+   "fe74b00c4bb2405d9e931caee7649aa2": 1,
+   "3053be35225748d08fdd43f3776ef12a": 2,
+   "a7985ef8fd81466bb9fe8d58ea441e53": 3,
+   "bcbc69041acb43c28e7a998aaf6b0c4a": 0
+  },
+  "feedback": {
+   "score": 20.0,
+   "correct": 1,
+   "total": 5,
+   "details": [
+    {
+     "id": "89f6ba1e55e94a939b5f26532eb0e186",
+     "prompt": "Why is a quadratic cost function preferred over counting the number of correctly classified training images when training neural networks with gradient descent?",
+     "topic": "Cost Function Smoothness",
+     "selected_index": 0,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "Correct-image count isn't smooth because small weight changes usually leave the count unchanged, yielding a zero derivative and no direction for improvement. A smooth cost function like mean squared error allows gradient descent to find improving changes by providing a continuous slope. The other options introduce false mathematical claims regarding differentiability and convergence guarantees.",
+     "selected_option": "Correct-image counts are mathematically undefined for multi-class classification problems involving continuous sigmoid outputs.",
+     "correct_option": "A correct-image count is a non-smooth function whose derivative is zero almost everywhere, failing to provide gradient direction.",
+     "selected_note": "Incorrect because sigmoid outputs can be evaluated against discrete labels using thresholds regardless of continuity.",
+     "correct_note": "Correct because correct-image counts are non-smooth and yield zero derivatives, providing no direction to improve.",
+     "feedback": "Not quite. You chose \"Correct-image counts are mathematically undefined for multi-class classification problems involving continuous sigmoid outputs.\": Incorrect because sigmoid outputs can be evaluated against discrete labels using thresholds regardless of continuity. The correct answer is \"A correct-image count is a non-smooth function whose derivative is zero almost everywhere, failing to provide gradient direction.\": Correct because correct-image counts are non-smooth and yield zero derivatives, providing no direction to improve."
+    },
+    {
+     "id": "fe74b00c4bb2405d9e931caee7649aa2",
+     "prompt": "How does the structural choice between using 4 output neurons versus 10 output neurons impact a neural network designed to classify MNIST handwritten digits?",
+     "topic": "Output Layer Architecture",
+     "selected_index": 1,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "Empirically, a 10-output network learns better because hidden neurons act as shape detectors where four parts firing can directly trigger the '0' output. In contrast, 4 outputs struggle because the first output must decide the most significant bit, which has no easy relation to simple shapes. The other options rely on incorrect claims regarding feedforward passes, gradient explosion, or eliminating hidden layers.",
+     "selected_option": "Empirically, 4 binary outputs cause catastrophic gradient explosion during backpropagation because 2 to the 4th power exceeds the required 10 classes.",
+     "correct_option": "A 4-output network forces the primary output to decide the most significant bit, creating a complex relation to simple shapes, whereas 10 outputs map intuitively to shape detectors.",
+     "selected_note": "Incorrect because the text notes a heuristic failure of mapping shapes, not gradient explosion caused by base-2 arithmetic.",
+     "correct_note": "Correct because 4 outputs force a difficult representation of the most significant bit, while 10 outputs align naturally with shape detectors.",
+     "feedback": "Not quite. You chose \"Empirically, 4 binary outputs cause catastrophic gradient explosion during backpropagation because 2 to the 4th power exceeds the required 10 classes.\": Incorrect because the text notes a heuristic failure of mapping shapes, not gradient explosion caused by base-2 arithmetic. The correct answer is \"A 4-output network forces the primary output to decide the most significant bit, creating a complex relation to simple shapes, whereas 10 outputs map intuitively to shape detectors.\": Correct because 4 outputs force a difficult representation of the most significant bit, while 10 outputs align naturally with shape detectors."
+    },
+    {
+     "id": "3053be35225748d08fdd43f3776ef12a",
+     "prompt": "During the backpropagation process, what structural mechanism causes weights connected to low-activation input neurons or weights feeding into saturated neurons to learn slowly?",
+     "topic": "Slow Learning and Saturation",
+     "selected_index": 2,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "According to BP4, the weight gradient is proportional to the input activation (a_in * delta_out), so low activation yields a small gradient. Furthermore, when neurons saturate, their derivative approaches zero, dampening the error signal passed backward through the network. The other options misattribute slow learning to Hadamard products, SGD mini-batch fluctuations, or recurrent delays.",
+     "selected_option": "Recurrent feedback loops delay gradient propagation across epochs until the neuron's internal state becomes quiescent.",
+     "correct_option": "The activation function's derivative approaches zero near saturation, and BP4 shows the weight gradient is proportional to the input activation.",
+     "selected_note": "Incorrect because feedforward networks do not rely on recurrent quiescent state delays.",
+     "correct_note": "Correct because BP4 links weight gradients to input activations and saturated activations yield near-zero derivatives.",
+     "feedback": "Not quite. You chose \"Recurrent feedback loops delay gradient propagation across epochs until the neuron's internal state becomes quiescent.\": Incorrect because feedforward networks do not rely on recurrent quiescent state delays. The correct answer is \"The activation function's derivative approaches zero near saturation, and BP4 shows the weight gradient is proportional to the input activation.\": Correct because BP4 links weight gradients to input activations and saturated activations yield near-zero derivatives."
+    },
+    {
+     "id": "a7985ef8fd81466bb9fe8d58ea441e53",
+     "prompt": "What is the primary computational trade-off when substituting full batch gradient descent with stochastic gradient descent using mini-batches?",
+     "topic": "Stochastic Gradient Descent Trade-offs",
+     "selected_index": 3,
+     "correct_index": 3,
+     "is_correct": true,
+     "explanation": "True gradient descent requires computing exact gradients across all n examples, which is slow, whereas mini-batch SGD estimates the gradient from a random mini-batch to achieve a speed-accuracy balance. This provides much faster gradient estimates without needing expensive full-dataset passes for every step. The other options contain false assertions regarding analytic solutions, second derivatives, or single-epoch convergence.",
+     "selected_option": "Mini-batch SGD trades exact gradient precision for significantly faster updates per epoch by estimating the gradient from a random subset of examples.",
+     "correct_option": "Mini-batch SGD trades exact gradient precision for significantly faster updates per epoch by estimating the gradient from a random subset of examples.",
+     "selected_note": "Correct because mini-batches balance speed and accuracy by approximating full gradients via random data subsets.",
+     "correct_note": "Correct because mini-batches balance speed and accuracy by approximating full gradients via random data subsets.",
+     "feedback": "Correct: \"Mini-batch SGD trades exact gradient precision for significantly faster updates per epoch by estimating the gradient from a random subset of examples.\". True gradient descent requires computing exact gradients across all n examples, which is slow, whereas mini-batch SGD estimates the gradient from a random mini-batch to achieve a speed-accuracy balance. This provides much faster gradient estimates without needing expensive full-dataset passes for every step. The other options contain false assertions regarding analytic solutions, second derivatives, or single-epoch convergence."
+    },
+    {
+     "id": "bcbc69041acb43c28e7a998aaf6b0c4a",
+     "prompt": "Why are sigmoid neurons mathematically preferred over perceptrons in multi-layer neural networks capable of learning via gradient descent?",
+     "topic": "Sigmoid Smoothness and Learning",
+     "selected_index": 0,
+     "correct_index": 1,
+     "is_correct": false,
+     "explanation": "Sigmoid neurons provide smooth activation where outputs and inputs span continuous ranges and output change is a linear function of weight and bias changes. Perceptrons have step-like outputs that can abruptly flip from 0 to 1 with small changes, preventing smooth learning. The other options incorrectly cite linear activation claims, exponential cost incompatibilities, or Newton methods bypassing backpropagation.",
+     "selected_option": "Perceptrons require exponential cost functions that cannot be differentiated using the chain rule during backpropagation.",
+     "correct_option": "Sigmoid neurons output continuous values strictly between zero and one where changes are a linear function of weight changes, preventing abrupt output flips.",
+     "selected_note": "Incorrect because perceptrons are not inherently tied to exponential cost functions, and backpropagation uses the chain rule.",
+     "correct_note": "Correct because sigmoid smoothness ensures small parameter changes cause small, controllable output changes vital for gradient descent.",
+     "feedback": "Not quite. You chose \"Perceptrons require exponential cost functions that cannot be differentiated using the chain rule during backpropagation.\": Incorrect because perceptrons are not inherently tied to exponential cost functions, and backpropagation uses the chain rule. The correct answer is \"Sigmoid neurons output continuous values strictly between zero and one where changes are a linear function of weight changes, preventing abrupt output flips.\": Correct because sigmoid smoothness ensures small parameter changes cause small, controllable output changes vital for gradient descent."
+    }
+   ],
+   "recommendation": "Review: Cost Function Smoothness, Output Layer Architecture, Slow Learning and Saturation, Sigmoid Smoothness and Learning. Re-read these parts of the material and try an easier quiz. Recommended level: Intermediate (moved down from Advanced).",
+   "next_level": "Intermediate"
+  },
+  "quiz_latency": 8.660779333091341,
+  "quiz_api_s": 8.640171125065535,
+  "quiz_tokens": 9405,
+  "quiz_llm_calls": 1,
+  "eval_latency": 6.358406972140074e-05,
+  "attempts": 1,
+  "errors": []
+ },
+ "judge_quiz|Neural_Networks_and_Backpropagation.pdf|Advanced": [
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately reflects the lecture notes regarding the limitations of discrete counting versus smooth cost functions."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the heuristic explanation provided in the notes regarding output layer design."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly synthesizes the relationship between BP4, input activation, and the derivative of the activation function."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question accurately captures the trade-off between gradient precision and computational speed discussed in the SGD section."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "The question correctly identifies the core motivation for using sigmoid neurons over perceptrons as described in the lecture."
+  }
+ ],
+ "judge_fb|0|10": [
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback confirms the correct answer and provides a clear, concise explanation of the underlying mechanism (gradient product chain)."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback clearly identifies the student's misconception and explains the difference between local receptive fields and fully-connected layers."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback effectively corrects the student's misunderstanding about position-specific features and explains the benefit of parameter reduction."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback is direct and provides the correct definition of max-pooling compared to the student's incorrect assumption."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback confirms the correct answer and adds helpful context regarding the necessary modifications for CNNs."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback provides specific data points from the material to justify why the student's answer is correct, reinforcing the learning."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback addresses the student's specific error and explains the mathematical reason (derivative of sigmoid and weight magnitude) for vanishing gradients."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback clearly contrasts the student's incorrect idea of distinct weights with the actual concept of shared weights."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback corrects the student's misunderstanding about the spatial impact of pooling (downsizing vs. expanding)."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback correctly identifies that parameter efficiency is a structural property of weight sharing, not related to input color channels."
+  }
+ ],
+ "judge_fb|10|10": [
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback confirms the correct answer and provides a clear, concise explanation of the underlying mechanism (vanishing gradients) while explaining why the distractors are incorrect."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 2,
+   "reason": "The feedback is factually correct but is not helpful; it simply repeats the student's incorrect choice and the correct answer without explaining the underlying mathematical concepts."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 2,
+   "reason": "The feedback is factually correct but fails to explain the concept of weight sharing or why the student's answer was conceptually flawed."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 2,
+   "reason": "The feedback is factually correct but provides no pedagogical explanation for why the student's answer regarding translation invariance was incorrect."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 2,
+   "reason": "The feedback is factually correct but does not explain the conceptual function of pooling or why the student's answer was wrong."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback is excellent; it identifies the error, explains the conceptual difference between local and global patterns, and reinforces the correct answer."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback is correct and helpful, providing context on why the answer is 'valid' and mentioning the alternative 'same' padding."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback is excellent; it corrects the student's misconception about trainable parameters and explains the benefit of max pooling."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback is excellent; it explains why the student's answer was wrong and clarifies the specific purpose of the include_top argument."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback is excellent; it corrects the student's misunderstanding about the relationship between data augmentation and dropout."
+  }
+ ],
+ "judge_fb|20|10": [
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback clearly identifies the student's misconception and provides the correct conceptual explanation."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback correctly points out the lack of parameters in max pooling and explains why the student's answer was wrong."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback accurately addresses the technical requirement of recompiling in Keras."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback correctly clarifies that smoothing is a visualization tool, not a fundamental difference in metric calculation."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback confirms the correct answer and provides a concise summary of the mechanism."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback effectively corrects the misconception regarding parameters in max pooling."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback confirms the correct answer and explains the limitation of static feature extraction."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback correctly identifies that the layers are differentiable and explains the overfitting risk."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback correctly clarifies the role of dropout and explains the discrepancy between loss and accuracy."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback accurately describes how spatial resolution and abstraction change in deeper layers."
+  }
+ ],
+ "judge_fb|30|10": [
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The tutor clearly identifies the misconception and provides the correct definition."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate and helpful, though the explanation of the hidden layer could be slightly more formal."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The tutor correctly distinguishes between regularization and cost function properties."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The tutor correctly identifies why the student's answer is wrong and explains the purpose of SGD."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The tutor addresses the student's specific incorrect choice while reinforcing the correct concept."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "Excellent feedback that confirms the correct answer and provides additional context on why other options are incorrect."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate, though it relies heavily on repeating the correct answer rather than explaining the concept of 'smoothness' in more depth."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The tutor correctly identifies the student's confusion between batch gradient descent and SGD."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The tutor correctly dismisses the irrelevant technical detail and reinforces the core concept of backpropagation."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The tutor effectively corrects the student's technical misconception and explains the architectural reasoning."
+  }
+ ],
+ "judge_fb|40|5": [
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback clearly identifies the student's error, explains why the student's reasoning was flawed, and reinforces the correct concept with a clear explanation."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback effectively corrects the student's misconception about gradient explosion and clarifies the actual structural reasoning behind the output neuron choice."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback correctly identifies that the student's answer describes a mechanism (recurrent loops) that is irrelevant to the feedforward architecture being discussed."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback provides excellent reinforcement for a correct answer, expanding on the trade-offs involved in gradient descent methods."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback accurately addresses the student's misunderstanding of perceptrons and clearly explains the necessity of smoothness in sigmoid neurons for gradient-based learning."
+  }
+ ]
+}

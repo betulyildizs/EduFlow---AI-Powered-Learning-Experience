@@ -117,6 +117,57 @@ These checks show differences that the LLM judge did not reflect:
 
 Cases 2–4 show that the LLM judge can miss errors; its 5/5 scores should not be read as proof of correctness.
 
+## Re-evaluation after fixes (approach 2, commit `65fc675`)
+
+The failure cases above were reported to the team, and the backend was changed in three commits:
+`7e23a33` (summary synthesis must only restate conclusions stated in the material; answer options are
+shuffled in code after validation), `9b61c9d` (the quiz prompt asks for a short note per option, `option_notes`)
+and `dda542f` (feedback for a wrong answer shows the note of the chosen option). Approach 2 was then measured
+again with the same materials, models, judge and simulated answers (`measured_results/3_structured_adaptive_fixed/`).
+
+| Metric | 2. Before fixes (`433a53d`) | 2. After fixes (`65fc675`) |
+|---|---|---|
+| Summary faithful / coverage / level fit (1–5) | 5.00 / 4.89 / 5.00 | 5.00 / 5.00 / 5.00 |
+| Question grounded / answer key / clarity (1–5) | 5.00 / 5.00 / 5.00 | 5.00 / 5.00 / 5.00 |
+| Difficulty match (1–5) | 5.00 | 4.87 |
+| Feedback correct / helpful (1–5) | 5.00 / 5.00 | 5.00 / 4.69 |
+| Invalid quiz outputs (regenerated) | 0 | 1 |
+| Internal regenerations by the backend | 0 | 1 |
+| Avg tokens per summary | 8,511 | 8,557 (+0.5 %) |
+| Avg tokens per quiz (5 questions) | 9,396 | 11,236 (+19.6 %) |
+| Correct option at position 1 / 2 / 3 / 4 | 10 / 23 / 11 / 1 | 11 / 12 / 9 / 13 |
+| Cross-level near-duplicate question pairs | 8 | 10 |
+| Avg summary length, B / I / A (words) | 258 / 439 / 443 | 247 / 439 / 528 |
+
+Quiz tokens after the fixes are 29.5 % above basic prompting ((11,235.7 − 8,677.9) / 8,677.9). The average
+includes one quiz that needed two backend calls (22,394 tokens). Model times are not compared here: the second
+run had no rate-limit waits and ran at a different time of day, so the difference in time cannot be attributed
+to the code change.
+
+**Effect on each failure case**
+
+| Failure case | Status after fixes |
+|---|---|
+| Correct answer almost never in position 4 | **Fixed.** 13 of 45 correct answers are now in position 4; the distribution is close to uniform (≈ 11 per position). |
+| Feedback does not explain the chosen option (case 4) | **Mostly fixed.** For a wrong answer the feedback now states why the chosen option is wrong (e.g. "You chose … : Incorrect because global connections describe fully-connected layers rather than local receptive fields"). Exception: see new case B. |
+| Summary claim not supported by the material (case 3) | **Partly fixed.** The CNN Beginner summary no longer makes the claim, but the Intermediate and Advanced syntheses still say convnets "circumvent" / "resolve" the unstable-gradient problem. The judge again scored them 5/5. |
+| Repeated questions across levels | Not addressed by these fixes (8 → 10 pairs). |
+
+**New failure cases after the fixes**
+
+- **A. Wrong number of questions.** For *Convolutional Neural Networks*, Advanced, the backend returned 4 instead
+  of 5 questions in both of its internal attempts; the quiz was only produced on the evaluator's second request.
+  The longer output with per-option notes is a likely cause.
+- **B. Option notes that only repeat the option.** In the same quiz the model filled `option_notes` with the option
+  texts themselves, so the feedback reads "You chose X: X. The correct answer is Y: Y." without any explanation.
+  The judge rated these 4 feedback items 2/5 for helpfulness, which explains most of the drop to 4.69. The
+  validation does not check that a note differs from its option. In 13 of 45 items the note for the correct
+  option also only repeats the option text.
+- **C. Wrong number in a summary.** The CNN Advanced summary says max-pooling summarizes "local 20 × 20 (or 2 × 2)
+  regions"; the lecture only uses 2 × 2 pooling regions. The judge scored this summary 5/5 for faithfulness.
+- **D. Advanced summaries are longer.** Advanced summaries now average 528 words, well above the prompt's
+  250–350-word target.
+
 ## Observations
 
 - The judge rated both approaches at or near the maximum on every quality criterion. Approach 2 scored
