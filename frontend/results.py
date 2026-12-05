@@ -1,6 +1,6 @@
 import streamlit as st
 from shared.state import reset_outputs
-from frontend.ui import apply_theme, render_context_bar
+from frontend.ui import apply_theme, render_context_bar, render_page_header, render_score_ring
 
 
 def _resolve_option_text(item: dict, quiz_lookup: dict, index_key: str, option_key: str) -> str | None:
@@ -15,7 +15,7 @@ def _resolve_option_text(item: dict, quiz_lookup: dict, index_key: str, option_k
 
 def render():
     apply_theme()
-    st.header('Results & Personalized Feedback')
+    render_page_header('04 / Results and feedback', 'Every answer is a step forward.', 'Review your performance and discover your recommended next level.')
     render_context_bar()
 
     result = st.session_state.feedback
@@ -25,13 +25,24 @@ def render():
 
     quiz_lookup = {q['id']: q for q in st.session_state.quiz if isinstance(q, dict) and 'id' in q}
 
-    c1, c2, c3 = st.columns(3)
+    c1, c2 = st.columns([1, 1.5])
+
     with c1:
-        st.metric('Quiz Score', f"{result['score']:.0f}%")
+        render_score_ring(
+            result['score'],
+            result['correct'],
+            result['total'],
+        )
+
     with c2:
-        st.metric('Correct Answers', f"{result['correct']} / {result['total']}")
-    with c3:
-        st.metric('Recommended Next Level', result['next_level'])
+        st.metric(
+            'Correct Answers',
+            f"{result['correct']} / {result['total']}",
+        )
+        st.metric(
+            'Recommended Next Level',
+            result['next_level'],
+        )
 
     st.info(f"**Tutor Recommendation:** {result['recommendation']}")
 
