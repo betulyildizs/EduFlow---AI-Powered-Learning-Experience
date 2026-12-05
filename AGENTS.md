@@ -1,3 +1,29 @@
+# Final Integration Status
+
+> Development freeze: 5 December 2026.
+>
+> The integrated application includes real Gemini generation, PDF extraction,
+> semantic retrieval, MCQ assessment, personalized feedback, adaptive learning,
+> evaluation results and the final Warm Editorial interface.
+>
+> The development integration suite passed 45 unit tests.
+> All 10 development pull requests were merged.
+>
+> The original development instructions below are retained for historical
+> ownership, academic responsibilities and collaboration requirements.
+> Baseline descriptions and pending implementation tasks below must not be
+> interpreted as the current application status.
+>
+> For current setup, capabilities, architecture and limitations, use README.md.
+> For measured model performance, use evaluation/RESULTS.md.
+> For actual interfaces, inspect the current source code.
+>
+> Short-answer assessment and OCR are not implemented.
+> Do not introduce new features during the final submission phase.
+> Only approved documentation corrections and verified critical fixes are allowed.
+
+---
+
 # EduFlow – AI-Powered Learning Experience
 
 ## 1. Agent entry point
