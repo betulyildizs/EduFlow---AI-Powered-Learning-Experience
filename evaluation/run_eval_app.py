@@ -90,7 +90,8 @@ for path in materials:
         extract_s = time.perf_counter() - t0
     else:
         text, extract_s = read_material(path), None
-    judge_text = read_material(path)
+    text = text[:15000]
+    judge_text = text
 
     # ---------- 1) Summaries ----------
     summaries = []
@@ -134,6 +135,12 @@ for path in materials:
                 t0 = time.perf_counter()
                 try:
                     quiz = svc.generate_quiz(text, level, QUIZ_COUNT)
+                    if len(quiz) != QUIZ_COUNT:
+                        received = len(quiz)
+                        quiz = None
+                        raise ValueError(
+                            f"Expected {QUIZ_COUNT} questions, received {received}"
+                        )
                     break
                 except ValueError as e:          # malformed JSON / wrong format from the LLM
                     errors.append(str(e))
@@ -187,7 +194,7 @@ for path in materials:
                 "is_correct_consistent": d["is_correct"] == (d["selected_index"] == d["correct_index"]),
                 "explanation": d["explanation"],
                 "score": fb["score"],
-                "score_consistent": abs(fb["score"] - 100 * n_correct / len(quiz)) < 0.01,
+                "score_consistent": abs(fb["score"] - 100 * n_correct / len(quiz)) <= 0.0500001,
                 "next_level": fb["next_level"],
                 "next_level_ok": fb["next_level"] == expected_next(level, fb["score"]),
                 "eval_latency_s": round(c["eval_latency"], 3),

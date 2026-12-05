@@ -13,6 +13,9 @@ def render():
         try:
             with st.spinner('Processing...'): text=services.extract_text(file.getvalue())
             st.session_state.material_text=text
+            st.session_state.material_pdf=file.getvalue()
+            st.session_state.retrieval_index=None
+            st.session_state.retrieval_document_id=None
             st.session_state.filename=file.name
             reset_outputs()
             st.success('Material loaded (mock).' if services.MODE == 'mock' else 'Material loaded.')
