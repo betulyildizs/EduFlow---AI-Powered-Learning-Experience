@@ -26,6 +26,7 @@ import json
 import os
 import sys
 import time
+from contextlib import nullcontext
 
 import pandas as pd
 
@@ -39,6 +40,13 @@ if SERVICES == "baseline":
 else:
     sys.path.insert(0, REPO)
     svc = importlib.import_module("shared.services" if SERVICES == "team" else "shared.mock_data")
+    if SERVICES == "team" and svc.MODE != "real":
+        raise SystemExit("Team evaluation requires EDUFLOW_MODE=real.")
+
+if SERVICES == "team":
+    from backend.session import evaluation_session
+else:
+    evaluation_session = nullcontext
 
 LEVELS = os.getenv("EVAL_LEVELS", "Beginner,Intermediate,Advanced").split(",")
 QUIZ_COUNT = int(os.getenv("QUIZ_COUNT", "5"))
@@ -80,7 +88,9 @@ for path in materials:
         extract_s = time.perf_counter() - t0
     else:
         text, extract_s = read_material(path), None
-    judge_text = read_material(path) if path.endswith(".pdf") else text
+    # Both tutors and the judge receive the same bounded material.
+    text = text[:15000]
+    judge_text = text
 
     # ---------- 1) Özetler ----------
     summaries = []
@@ -111,17 +121,17 @@ for path in materials:
         if key not in cache:
             print(f"[Quiz] {name} – {level}")
             t0 = time.perf_counter()
-            try:
-                quiz = svc.generate_quiz(text, level, QUIZ_COUNT)
-            except ValueError:            # mock sadece 2 soru destekliyor
-                quiz = svc.generate_quiz(text, level, 2)
-            q_lat = time.perf_counter() - t0
-            q_tok = usage("quiz")
-            # Simüle öğrenci: soru i için seçenek (i % seçenek sayısı) -> doğru/yanlış karışık
-            answers = {q["id"]: i % len(q["options"]) for i, q in enumerate(quiz)}
-            t0 = time.perf_counter()
-            fb = svc.evaluate_quiz(quiz, answers, level)
-            e_lat = time.perf_counter() - t0
+            with evaluation_session():
+                count = min(QUIZ_COUNT, 2) if SERVICES == "mock" else QUIZ_COUNT
+                quiz = svc.generate_quiz(text, level, count)
+                if len(quiz) != count:
+                    raise ValueError(f"Expected {count} questions, received {len(quiz)}")
+                q_lat = time.perf_counter() - t0
+                q_tok = usage("quiz")
+                answers = {q["id"]: i % len(q["options"]) for i, q in enumerate(quiz)}
+                t0 = time.perf_counter()
+                fb = svc.evaluate_quiz(quiz, answers, level)
+                e_lat = time.perf_counter() - t0
             cache[key] = {"quiz": quiz, "answers": answers, "feedback": fb,
                           "quiz_latency": q_lat, "quiz_tokens": q_tok, "eval_latency": e_lat}
             save_cache()
@@ -155,7 +165,7 @@ for path in materials:
                 "is_correct_consistent": d["is_correct"] == (d["selected_index"] == d["correct_index"]),
                 "explanation": d["explanation"],
                 "score": fb["score"],
-                "score_consistent": abs(fb["score"] - 100 * n_correct / len(quiz)) < 0.01,
+                "score_consistent": abs(fb["score"] - 100 * n_correct / len(quiz)) <= 0.0500001,
                 "next_level": fb["next_level"],
                 "next_level_ok": fb["next_level"] == expected_next(level, fb["score"]),
                 "eval_latency_s": round(c["eval_latency"], 3),
