@@ -1,24 +1,25 @@
 """
-EduFlow uygulamasını FROZEN SERVICE CONTRACT üzerinden ölçer.
-Aynı script hem baseline'ı hem takımın sistemini ölçer -> adil karşılaştırma.
+Evaluates EduFlow through its frozen service contract, so the baseline and the team's system are
+measured with the same script, materials and judge.
 
     python run_eval_app.py
 
-.env içinde:
-  SERVICES=baseline   -> contract_baseline.py (basic prompting)
-  SERVICES=team       -> takımın shared/services.py (repo kökü: EDUFLOW_PATH, varsayılan: bir üst klasör)
-  SERVICES=mock       -> takımın shared/mock_data.py (sadece script testi için)
-  QUIZ_COUNT=5        -> quiz başına soru sayısı
+Settings (.env):
+  SERVICES=baseline   -> contract_baseline.py (prompting baseline)
+  SERVICES=team       -> the team's real backend (backend/engine.py) via team_adapter.py;
+                         EDUFLOW_PATH = repository root (default: parent folder)
+  SERVICES=mock       -> shared/mock_data.py (pipeline test only)
+  QUIZ_COUNT=5        -> questions per quiz
   EVAL_LEVELS=Beginner,Intermediate,Advanced
 
-Her materyal x seviye için ölçülenler:
-  1. Özet:  faithful / coverage / level_fit (judge, 1-5) + süre
-  2. Quiz:  grounded / answer_correct / clarity / difficulty_match (judge, 1-5) + süre
-  3. Feedback: simüle öğrenci cevapları gönderilir ->
-       - grading tutarlılığı (is_correct, score doğru hesaplanmış mı)
-       - seviye uyarlaması (next_level kurala uygun mu)
-       - açıklamaların doğruluğu / faydası (judge, 1-5)
-Çıktı: results/app_<SERVICES>/  (summaries.csv, questions.csv, feedback.csv, summary.csv)
+For every material x level:
+  1. Summary:  faithful / coverage / level_fit (judge, 1-5) + latency + tokens
+  2. Quiz:     grounded / answer_correct / clarity / difficulty_match (judge, 1-5) + latency + tokens
+               invalid LLM outputs are regenerated (max 3 attempts) and counted
+  3. Feedback: simulated answers are submitted ->
+               grading consistency, score consistency, next_level rule,
+               explanation correctness / helpfulness (judge, 1-5)
+Output: results/app_<SERVICES>/ (summaries.csv, questions.csv, feedback.csv, summary.csv)
 """
 import glob
 import importlib
@@ -29,19 +30,22 @@ import time
 
 import pandas as pd
 
-from judge import judge_feedback_batch, judge_quiz, judge_summary_batch  # .env okur
+from judge import judge_feedback_batch, judge_quiz, judge_summary_batch  # also loads .env
 from materials import read_material
 
 SERVICES = os.getenv("SERVICES", "baseline")
 REPO = os.path.abspath(os.getenv("EDUFLOW_PATH", os.path.join(os.path.dirname(__file__), "..")))
 if SERVICES == "baseline":
     svc = importlib.import_module("contract_baseline")
+elif SERVICES == "team":
+    svc = importlib.import_module("team_adapter")   # real backend/engine.py, outside Streamlit
 else:
     sys.path.insert(0, REPO)
-    svc = importlib.import_module("shared.services" if SERVICES == "team" else "shared.mock_data")
+    svc = importlib.import_module("shared.mock_data")
 
 LEVELS = os.getenv("EVAL_LEVELS", "Beginner,Intermediate,Advanced").split(",")
-QUIZ_COUNT = int(os.getenv("QUIZ_COUNT", "5"))
+QUIZ_COUNT = int(os.getenv("QUIZ_COUNT", "5")) if SERVICES != "mock" else 2
+MAX_ATTEMPTS = 3
 ORDER = ["Beginner", "Intermediate", "Advanced"]
 OUT = os.path.join("results", f"app_{SERVICES}")
 os.makedirs(OUT, exist_ok=True)
@@ -54,7 +58,7 @@ def save_cache():
 
 
 def expected_next(level, score):
-    """Uygulamanın kuralı (mock_data.next_level): >=80 yukarı, <50 aşağı."""
+    """Application rule (shared/mock_data.next_level): >=80 up, <50 down, clamped."""
     i = ORDER.index(level)
     return ORDER[min(2, max(0, i + (1 if score >= 80 else -1 if score < 50 else 0)))]
 
@@ -63,46 +67,61 @@ def usage(kind):
     return getattr(svc, "USAGE", {}).get(kind, None)
 
 
-print(f"=== Services: {SERVICES} | Judge: {os.getenv('JUDGE_MODEL', 'mock')} | "
-      f"levels: {LEVELS} | {QUIZ_COUNT} soru/quiz ===")
+def api_seconds(kind):
+    """Model response time of the successful call (without rate-limit waits / retries)."""
+    return getattr(svc, "API_SECONDS", {}).get(kind, None)
+
+
+print(f"=== Services: {SERVICES} ({getattr(svc, 'MODEL', 'n/a')}) | Judge: "
+      f"{os.getenv('JUDGE_MODEL', 'mock')} | levels: {LEVELS} | {QUIZ_COUNT} questions/quiz ===")
 materials = sorted(glob.glob("data/materials/*.pdf") + glob.glob("data/materials/*.txt")
                    + glob.glob("data/materials/*.pptx"))
 if not materials:
-    raise SystemExit("data/materials/ klasöründe PDF, TXT veya PPTX dosyası yok!")
+    raise SystemExit("No PDF, TXT or PPTX file in data/materials/")
+print(f"{len(materials)} materials: {[os.path.basename(m) for m in materials]}")
 
 sum_rows, q_rows, fb_rows = [], [], []
 for path in materials:
     name = os.path.basename(path)
-    # PDF ise uygulamanın kendi extract_text'i test edilir; PPTX/TXT bizim okuyucumuzla
+    # PDFs go through the system's own extract_text; PPTX/TXT through materials.py
     if path.endswith(".pdf"):
         t0 = time.perf_counter()
         text = svc.extract_text(open(path, "rb").read())
         extract_s = time.perf_counter() - t0
     else:
         text, extract_s = read_material(path), None
-    judge_text = read_material(path) if path.endswith(".pdf") else text
+    judge_text = read_material(path)
 
-    # ---------- 1) Özetler ----------
+    # ---------- 1) Summaries ----------
     summaries = []
     for level in LEVELS:
         key = f"summary|{name}|{level}"
         if key not in cache:
-            print(f"[Özet] {name} – {level}")
-            t0 = time.perf_counter()
-            s = svc.generate_summary(text, level)
+            print(f"[Summary] {name} – {level}")
+            for attempt in range(1, MAX_ATTEMPTS + 1):
+                t0 = time.perf_counter()
+                try:
+                    s = svc.generate_summary(text, level)
+                    break
+                except ValueError as e:
+                    print(f"   invalid output ({e}) – attempt {attempt}/{MAX_ATTEMPTS}")
+                    if attempt == MAX_ATTEMPTS:
+                        raise
             cache[key] = {"summary": s, "latency": time.perf_counter() - t0,
-                          "tokens": usage("summary")}
+                          "api_s": api_seconds("summary"),
+                          "tokens": usage("summary"), "attempts": attempt}
             save_cache()
         summaries.append((level, cache[key]))
     jkey = f"judge_summary|{name}"
     if jkey not in cache:
-        print(f"   özetler judge'a gönderiliyor...")
+        print("   summaries -> judge")
         cache[jkey] = judge_summary_batch(judge_text, [{"level": lv, "summary": c["summary"]}
                                                        for lv, c in summaries])
         save_cache()
     for (level, c), sc in zip(summaries, cache[jkey]):
         sum_rows.append({"material": name, "level": level, "summary": c["summary"],
-                         "latency_s": round(c["latency"], 3), "tokens": c["tokens"],
+                         "latency_s": round(c["latency"], 3), "api_s": c.get("api_s"),
+                         "tokens": c["tokens"],
                          "extract_s": extract_s, **sc})
 
     # ---------- 2) Quiz + 3) Feedback ----------
@@ -110,28 +129,41 @@ for path in materials:
         key = f"quiz|{name}|{level}"
         if key not in cache:
             print(f"[Quiz] {name} – {level}")
-            t0 = time.perf_counter()
-            try:
-                quiz = svc.generate_quiz(text, level, QUIZ_COUNT)
-            except ValueError:            # mock sadece 2 soru destekliyor
-                quiz = svc.generate_quiz(text, level, 2)
+            errors, quiz = [], None
+            for attempt in range(1, MAX_ATTEMPTS + 1):
+                t0 = time.perf_counter()
+                try:
+                    quiz = svc.generate_quiz(text, level, QUIZ_COUNT)
+                    break
+                except ValueError as e:          # malformed JSON / wrong format from the LLM
+                    errors.append(str(e))
+                    print(f"   invalid quiz output ({e}) – attempt {attempt}/{MAX_ATTEMPTS}")
             q_lat = time.perf_counter() - t0
-            q_tok = usage("quiz")
-            # Simüle öğrenci: soru i için seçenek (i % seçenek sayısı) -> doğru/yanlış karışık
-            answers = {q["id"]: i % len(q["options"]) for i, q in enumerate(quiz)}
-            t0 = time.perf_counter()
-            fb = svc.evaluate_quiz(quiz, answers, level)
-            e_lat = time.perf_counter() - t0
-            cache[key] = {"quiz": quiz, "answers": answers, "feedback": fb,
-                          "quiz_latency": q_lat, "quiz_tokens": q_tok, "eval_latency": e_lat}
-            save_cache()
+            if quiz is None:
+                cache[key] = {"failed": True, "errors": errors}
+                save_cache()
+            else:
+                q_tok, q_api = usage("quiz"), api_seconds("quiz")
+                # Simulated student: question i -> option (i mod #options): mix of right and wrong
+                answers = {q["id"]: i % len(q["options"]) for i, q in enumerate(quiz)}
+                t0 = time.perf_counter()
+                fb = svc.evaluate_quiz(quiz, answers, level)
+                e_lat = time.perf_counter() - t0
+                cache[key] = {"quiz": quiz, "answers": answers, "feedback": fb,
+                              "quiz_latency": q_lat, "quiz_api_s": q_api,
+                              "quiz_tokens": q_tok, "eval_latency": e_lat,
+                              "attempts": attempt, "errors": errors}
+                save_cache()
         c = cache[key]
+        if c.get("failed"):
+            print(f"   [{name} – {level}] quiz generation failed {MAX_ATTEMPTS}x – skipped")
+            continue
         quiz, fb = c["quiz"], c["feedback"]
         det = {d["id"]: d for d in fb["details"]}
 
         jq = f"judge_quiz|{name}|{level}"
         if jq not in cache:
-            print(f"   {len(quiz)} soru judge'a gönderiliyor...")
+            print(f"   {len(quiz)} questions -> judge")
             qs = [{"question": q["prompt"], "options": q["options"],
                    "answer": q["options"][det[q["id"]]["correct_index"]]} for q in quiz]
             cache[jq] = judge_quiz(judge_text, qs, level)
@@ -141,9 +173,9 @@ for path in materials:
                            "options": " | ".join(q["options"]),
                            "answer": q["options"][det[q["id"]]["correct_index"]],
                            "quiz_latency_s": round(c["quiz_latency"], 3),
-                           "quiz_tokens": c["quiz_tokens"], **sc})
+                           "quiz_api_s": c.get("quiz_api_s"),
+                           "quiz_tokens": c["quiz_tokens"], "attempts": c.get("attempts", 1), **sc})
 
-        # Uygulamanın kendi hesabı tutarlı mı?
         n_correct = sum(d["is_correct"] for d in fb["details"])
         for q in quiz:
             d = det[q["id"]]
@@ -161,7 +193,7 @@ for path in materials:
                 "eval_latency_s": round(c["eval_latency"], 3),
             })
 
-# ---------- Feedback açıklamalarını judge'a gönder (10'arlı) ----------
+# ---------- Feedback explanations -> judge (10 per request) ----------
 for b in range(0, len(fb_rows), 10):
     chunk = fb_rows[b:b + 10]
     fkey = f"judge_fb|{b}|{len(chunk)}"
@@ -180,31 +212,42 @@ Q.to_csv(os.path.join(OUT, "questions.csv"), index=False)
 F.to_csv(os.path.join(OUT, "feedback.csv"), index=False)
 
 quizzes = Q.drop_duplicates(["material", "level"])
+quiz_keys = [k for k in cache if k.startswith("quiz|")]
+per_quiz = F.drop_duplicates(["material", "level"])
 summary = {
     "Services": SERVICES,
+    "Model (services)": getattr(svc, "MODEL", "n/a"),
+    "Model (judge)": os.getenv("JUDGE_MODEL", "mock"),
     "Materials x levels": f"{len(materials)} x {len(LEVELS)}",
     "Summary faithful (1-5)": S["faithful"].mean(),
     "Summary coverage (1-5)": S["coverage"].mean(),
     "Summary level fit (1-5)": S["level_fit"].mean(),
-    "Avg summary time (s)": S["latency_s"].mean(),
+    "Avg summary time, wall clock incl. waits (s)": S["latency_s"].mean(),
+    "Avg summary time, model API only (s)": S["api_s"].mean() if S["api_s"].notna().any() else "n/a",
+    "Quiz requests": len(quiz_keys),
+    "Quizzes failed after retries": sum(1 for k in quiz_keys if cache[k].get("failed")),
+    "Invalid quiz outputs (regenerated)": sum(len(cache[k].get("errors", [])) for k in quiz_keys),
     "Questions generated": len(Q),
     "Question grounded (1-5)": Q["grounded"].mean(),
     "Answer key correct (1-5)": Q["answer_correct"].mean(),
     "Question clarity (1-5)": Q["clarity"].mean(),
     "Difficulty match (1-5)": Q["difficulty_match"].mean(),
-    "Avg quiz generation time (s)": quizzes["quiz_latency_s"].mean(),
+    "Avg quiz time, wall clock incl. waits (s)": quizzes["quiz_latency_s"].mean(),
+    "Avg quiz time, model API only (s)": (quizzes["quiz_api_s"].mean()
+                                          if quizzes["quiz_api_s"].notna().any() else "n/a"),
     "Feedback items": len(F),
     "Grading consistent (%)": 100 * F["is_correct_consistent"].mean(),
-    "Score consistent (%)": 100 * F.drop_duplicates(["material", "level"])["score_consistent"].mean(),
-    "Next level follows rule (%)": 100 * F.drop_duplicates(["material", "level"])["next_level_ok"].mean(),
+    "Score consistent (%)": 100 * per_quiz["score_consistent"].mean(),
+    "Next level follows rule (%)": 100 * per_quiz["next_level_ok"].mean(),
     "Feedback correct (1-5)": F["feedback_correct"].mean(),
     "Feedback helpful (1-5)": F["feedback_helpful"].mean(),
-    "Avg evaluate time (s)": F.drop_duplicates(["material", "level"])["eval_latency_s"].mean(),
+    "Avg evaluate time (s)": per_quiz["eval_latency_s"].mean(),
     "Avg tokens per summary": S["tokens"].mean() if S["tokens"].notna().any() else "n/a",
     "Avg tokens per quiz": quizzes["quiz_tokens"].mean() if quizzes["quiz_tokens"].notna().any() else "n/a",
+    "API retries (429/503/timeout)": getattr(svc, "RETRIES", {}).get("count", "n/a"),
 }
 out = pd.DataFrame(summary.items(), columns=["Metric", "Value"])
 out["Value"] = out["Value"].apply(lambda v: round(v, 3) if isinstance(v, float) else v)
 out.to_csv(os.path.join(OUT, "summary.csv"), index=False)
 print(out.to_string(index=False))
-print(f"\nSonuçlar: {OUT}/   (sıfırdan başlamak için {CACHE_PATH} dosyasını sil)")
+print(f"\nResults: {OUT}/   (delete {CACHE_PATH} to start a fresh run)")
