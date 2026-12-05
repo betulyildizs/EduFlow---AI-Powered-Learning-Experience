@@ -1,5 +1,6 @@
 """Frontend-only visual styling and layout helpers for EduFlow."""
 
+from html import escape
 import streamlit as st
 from shared.services import MODE
 
@@ -79,7 +80,7 @@ def render_context_bar() -> None:
         <div style="margin-bottom: 1rem;">
             <span class="eduflow-pill">Mode: {mode_label}</span>
             <span class="eduflow-pill">Level: {st.session_state.level}</span>
-            <span class="eduflow-pill">Document: {doc_label}</span>
+            <span class="eduflow-pill">Document: {escape(doc_label)}</span>
         </div>
         """,
         unsafe_allow_html=True,
