@@ -48,8 +48,22 @@ def render():
                             topic.strip(),
                             limit=5,
                         )
-                        if not hits:
-                            raise ValueError('No relevant passages found.')
+                        # Reject topics with insufficient semantic relevance.
+                        relevance_threshold = 0.30
+
+                        if not hits or max(
+                            float(hit["score"]) for hit in hits
+                        ) < relevance_threshold:
+                            raise ValueError(
+                                "Topic not found in your material. "
+                                "Please enter a related topic or leave "
+                                "the field empty for a full-document quiz."
+                            )
+
+                        hits = [
+                            hit for hit in hits
+                            if float(hit["score"]) >= relevance_threshold
+                        ]
 
                         material = "\n\n".join(
                             hit["text"] for hit in hits
