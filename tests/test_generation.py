@@ -27,9 +27,10 @@ def _valid_item(
         "unseen data, whereas training and validation splits fit parameters and tune "
         "hyperparameters."
     ),
+    option_notes=None,
     source_quote="a held-out test split for final unbiased evaluation",
 ):
-    return {
+    item = {
         "prompt": prompt,
         "options": options
         or [
@@ -43,6 +44,9 @@ def _valid_item(
         "explanation": explanation,
         "source_quote": source_quote,
     }
+    if option_notes is not None:
+        item["option_notes"] = option_notes
+    return item
 
 
 class GenerationPromptTests(unittest.TestCase):
@@ -55,6 +59,10 @@ class GenerationPromptTests(unittest.TestCase):
         self.assertIn("Beginner", beginner)
         self.assertIn("Intermediate", intermediate)
         self.assertIn("Advanced", advanced)
+        self.assertIn(
+            "Takeaway/Synthesis must only restate conclusions the material explicitly states",
+            beginner,
+        )
 
     def test_quiz_prompts_differ_by_level_and_include_retry_reason(self):
         beginner = generation.build_quiz_prompt("Beginner", 3)
@@ -104,7 +112,36 @@ class QuizGenerationValidTests(unittest.TestCase):
         self.assertNotIn("explanation", quiz[0])
         self.assertNotIn("source_quote", quiz[0])
         self.assertIn(quiz[0]["id"], keys)
-        self.assertEqual(keys[quiz[0]["id"]], (2, item["explanation"]))
+        stored_index, stored_explanation = keys[quiz[0]["id"]]
+        self.assertEqual(
+            quiz[0]["options"][stored_index], item["options"][item["correct_index"]]
+        )
+        self.assertEqual(stored_explanation, item["explanation"])
+
+    def test_shuffles_options_and_remaps_correct_index(self):
+        notes = [
+            "Training splits fit model parameters, not test splits.",
+            "Validation splits are used to tune hyperparameters.",
+            "Correct: held-out test splits give an unbiased final generalization estimate.",
+            "Test splits do not generate synthetic training noise.",
+        ]
+        item = _valid_item(correct_index=2, option_notes=notes)
+        keys = {}
+        with (
+            patch.object(generation, "_request", return_value=json.dumps([item])),
+            patch.object(generation, "_store", return_value=keys),
+            patch.object(generation.random, "shuffle", side_effect=lambda seq: seq.reverse()),
+        ):
+            quiz = generation.generate_quiz(SAMPLE_MATERIAL, "Intermediate", count=1)
+
+        self.assertEqual(quiz[0]["options"], list(reversed(item["options"])))
+        self.assertNotIn("option_notes", quiz[0])
+        stored_index, stored_explanation, stored_notes = keys[quiz[0]["id"]]
+        self.assertEqual(stored_index, 1)
+        self.assertEqual(stored_explanation, item["explanation"])
+        self.assertEqual(stored_notes, list(reversed(notes)))
+        self.assertEqual(quiz[0]["options"][stored_index], item["options"][2])
+        self.assertEqual(stored_notes[stored_index], notes[2])
 
     def test_parses_fenced_and_prose_wrapped_and_object_wrapped_json(self):
         item = _valid_item()
@@ -169,6 +206,9 @@ class QuizGenerationInvalidTests(unittest.TestCase):
             json.dumps([_valid_item(correct_index=True)]),
             json.dumps([_valid_item(correct_index=4)]),
             json.dumps([_valid_item(explanation="   ")]),
+            json.dumps([_valid_item(option_notes=["Only", "three", "notes"])]),
+            json.dumps([_valid_item(option_notes=["A", " ", "C", "D"])]),
+            json.dumps([_valid_item(option_notes="not a list")]),
             json.dumps([_valid_item(), _valid_item()]),  # wrong count for count=1
         ]
         for payload in bad_payloads:
