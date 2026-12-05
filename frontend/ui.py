@@ -523,7 +523,7 @@ def apply_theme():
         }
     }
 
-    
+
     /* FINAL SIDEBAR AND LAYOUT REFINEMENTS */
 
     [data-testid="stSidebar"] {
