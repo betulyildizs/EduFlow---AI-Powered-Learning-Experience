@@ -168,6 +168,29 @@ to the code change.
 - **D. Advanced summaries are longer.** Advanced summaries now average 528 words, well above the prompt's
   250–350-word target.
 
+## User value: time to create a quiz
+
+One team member (not a subject expert) created a 5-question multiple-choice quiz (question, 4 options,
+answer key, one-sentence explanation) for *Deep Learning for Computer Vision* in two ways, timed with a stopwatch
+on 5 December 2026:
+
+| | Manual | EduFlow (approach 2, commit `65fc675`, Beginner) |
+|---|---|---|
+| Creating the quiz | 22 min (1,320 s) | 10 s (generation) |
+| Checking the quiz against the PDF | included while writing | 6 min (reading, checking each answer in the PDF and answering) |
+| **Total** | **22 min (1,320 s)** | **≈ 6 min 10 s (370 s)** |
+
+- Time saved per quiz: (1,320 − 370) / 1,320 = **72 %** (≈ 16 minutes).
+- Generation alone: 1,320 / 10 ≈ 132 times faster; the total including the human check is the fairer comparison.
+- All 5 generated questions were correct when checked against the PDF. The application also produced an
+  explanation and student-specific feedback per question and a level recommendation (Beginner → Intermediate),
+  which the manual quiz does not have.
+- The manual quiz had one missing answer-key line and distractors that were easy to rule out (e.g. "It converts a
+  3D tensor into a text file"); the generated distractors were plausible (e.g. "The default is same padding…").
+
+Limitations: one person, one quiz, one material (n = 1); the person is not a subject expert; the 6-minute check
+also includes answering the quiz.
+
 ## Observations
 
 - The judge rated both approaches at or near the maximum on every quality criterion. Approach 2 scored
