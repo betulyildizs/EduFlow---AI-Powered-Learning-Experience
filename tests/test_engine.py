@@ -9,7 +9,7 @@ class EngineTests(unittest.TestCase):
         with patch.object(generation,'_request',return_value=json.dumps([item])), patch.object(generation,'_store',return_value=keys), patch.object(feedback,'_store',return_value=keys):
             quiz=engine.generate_quiz('text','Beginner',1)
             self.assertNotIn('correct_index',quiz[0])
-            result=engine.evaluate_quiz(quiz,{quiz[0]['id']:1},'Beginner')
+            result=engine.evaluate_quiz(quiz,{quiz[0]['id']:quiz[0]['options'].index('B')},'Beginner')
             self.assertEqual(result['score'],100)
             self.assertEqual(result['next_level'],'Intermediate')
     def test_empty_pdf(self):

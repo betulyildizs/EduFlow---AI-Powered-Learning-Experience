@@ -98,6 +98,63 @@ class FeedbackTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 feedback.evaluate_quiz(quiz, {"q0": 1}, "Beginner")
 
+    # ---- option_notes (3-tuple keys from generation)
+    def notes_quiz(self, correct=2):
+        quiz = [{"id": "q0", "prompt": "Q?", "options": ["Alpha", "Beta", "Gamma", "Delta"], "topic": "T"}]
+        notes = [f"Note for {o}." for o in quiz[0]["options"]]
+        return quiz, {"q0": (correct, "General explanation.", notes)}
+
+    def test_wrong_answer_explains_chosen_option(self):
+        quiz, keys = self.notes_quiz(correct=2)
+        with patch.object(feedback, "_store", return_value=keys):
+            d = feedback.evaluate_quiz(quiz, {"q0": 0}, "Beginner")["details"][0]
+        self.assertIn('You chose "Alpha": Note for Alpha.', d["feedback"])
+        self.assertIn('correct answer is "Gamma": Note for Gamma.', d["feedback"])
+        self.assertNotIn("Note for Beta", d["feedback"])
+        self.assertEqual((d["selected_note"], d["correct_note"]), ("Note for Alpha.", "Note for Gamma."))
+        self.assertEqual(d["explanation"], "General explanation.")
+
+    def test_correct_answer_with_notes_uses_explanation(self):
+        quiz, keys = self.notes_quiz(correct=3)
+        with patch.object(feedback, "_store", return_value=keys):
+            d = feedback.evaluate_quiz(quiz, {"q0": 3}, "Beginner")["details"][0]
+        self.assertTrue(d["is_correct"])
+        self.assertEqual(d["feedback"], 'Correct: "Delta". General explanation.')
+
+    def test_notes_follow_shuffled_order(self):
+        # generation shuffles options and notes together; feedback must index both the same way
+        for correct in range(4):
+            for chosen in range(4):
+                if chosen == correct:
+                    continue
+                quiz, keys = self.notes_quiz(correct=correct)
+                with patch.object(feedback, "_store", return_value=keys):
+                    d = feedback.evaluate_quiz(quiz, {"q0": chosen}, "Beginner")["details"][0]
+                opt = quiz[0]["options"]
+                self.assertIn(f'"{opt[chosen]}": Note for {opt[chosen]}.', d["feedback"])
+                self.assertIn(f'"{opt[correct]}": Note for {opt[correct]}.', d["feedback"])
+
+    def test_two_tuple_key_still_supported(self):
+        r = self.run_quiz(["RAG"], [0])
+        d = r["details"][0]
+        self.assertIsNone(d["selected_note"])
+        self.assertIn("B is correct for question 0.", d["feedback"])
+
+    def test_malformed_notes_fall_back_to_explanation(self):
+        quiz = [{"id": "q0", "prompt": "Q?", "options": ["A", "B", "C", "D"], "topic": "T"}]
+        for bad in (["only", "three", "notes"], ["a", "b", "", "d"], "not a list", None):
+            with self.subTest(bad=bad), patch.object(feedback, "_store", return_value={"q0": (1, "Expl.", bad)}):
+                d = feedback.evaluate_quiz(quiz, {"q0": 0}, "Beginner")["details"][0]
+                self.assertIn("Expl.", d["feedback"])
+                self.assertIsNone(d["selected_note"])
+
+    def test_invalid_key_rejected(self):
+        quiz = [{"id": "q0", "prompt": "Q?", "options": ["A", "B", "C", "D"], "topic": "T"}]
+        for bad in ((7, "x"), ("1", "x"), (1,), (1, "x", [], "extra")):
+            with self.subTest(bad=bad), patch.object(feedback, "_store", return_value={"q0": bad}):
+                with self.assertRaises(ValueError):
+                    feedback.evaluate_quiz(quiz, {"q0": 0}, "Beginner")
+
     # ---- level rule
     def test_threshold_boundaries(self):
         cases = [("Intermediate", 80, "Advanced"), ("Intermediate", 79.9, "Intermediate"),
