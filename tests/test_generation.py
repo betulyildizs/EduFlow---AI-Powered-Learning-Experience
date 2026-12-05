@@ -55,6 +55,10 @@ class GenerationPromptTests(unittest.TestCase):
         self.assertIn("Beginner", beginner)
         self.assertIn("Intermediate", intermediate)
         self.assertIn("Advanced", advanced)
+        self.assertIn(
+            "Takeaway/Synthesis must only restate conclusions the material explicitly states",
+            beginner,
+        )
 
     def test_quiz_prompts_differ_by_level_and_include_retry_reason(self):
         beginner = generation.build_quiz_prompt("Beginner", 3)
@@ -104,7 +108,26 @@ class QuizGenerationValidTests(unittest.TestCase):
         self.assertNotIn("explanation", quiz[0])
         self.assertNotIn("source_quote", quiz[0])
         self.assertIn(quiz[0]["id"], keys)
-        self.assertEqual(keys[quiz[0]["id"]], (2, item["explanation"]))
+        stored_index, stored_explanation = keys[quiz[0]["id"]]
+        self.assertEqual(
+            quiz[0]["options"][stored_index], item["options"][item["correct_index"]]
+        )
+        self.assertEqual(stored_explanation, item["explanation"])
+
+    def test_shuffles_options_and_remaps_correct_index(self):
+        item = _valid_item(correct_index=2)
+        keys = {}
+        with (
+            patch.object(generation, "_request", return_value=json.dumps([item])),
+            patch.object(generation, "_store", return_value=keys),
+            patch.object(generation.random, "shuffle", side_effect=lambda seq: seq.reverse()),
+        ):
+            quiz = generation.generate_quiz(SAMPLE_MATERIAL, "Intermediate", count=1)
+
+        self.assertEqual(quiz[0]["options"], list(reversed(item["options"])))
+        stored_index, _ = keys[quiz[0]["id"]]
+        self.assertEqual(stored_index, 1)
+        self.assertEqual(quiz[0]["options"][stored_index], item["options"][2])
 
     def test_parses_fenced_and_prose_wrapped_and_object_wrapped_json(self):
         item = _valid_item()
