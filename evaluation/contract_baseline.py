@@ -19,9 +19,9 @@ import os
 import uuid
 
 try:  # evaluation/ klasöründen ya da repo kökünden import edilebilsin
-    from llm import as_list, call_json
+    from llm import LAST_API_SECONDS, as_list, call_json
 except ImportError:
-    from evaluation.llm import as_list, call_json
+    from evaluation.llm import LAST_API_SECONDS, as_list, call_json
 
 MODEL = os.getenv("TUTOR_MODEL", "gemini-3-flash-preview")
 LEVELS = ["Beginner", "Intermediate", "Advanced"]
@@ -30,6 +30,8 @@ LEVELS = ["Beginner", "Intermediate", "Advanced"]
 _KEYS: dict[str, dict] = {}
 # Evaluation için: son çağrıların token kullanımı
 USAGE = {"summary": 0, "quiz": 0, "evaluate": 0}
+# Evaluation: API time of the last call (excludes rate-limit waits and retries)
+API_SECONDS = {"summary": None, "quiz": None}
 
 SUMMARY_PROMPT = """You are a university tutor. Summarise the course material below for a
 {level} student.
@@ -79,6 +81,7 @@ def generate_summary(text: str, level: str) -> str:
         raise ValueError("No material")
     out, tokens = call_json(SUMMARY_PROMPT.format(level=level, material=text[:15000]), MODEL)
     USAGE["summary"] = tokens
+    API_SECONDS["summary"] = LAST_API_SECONDS[0]
     return out["summary"] if isinstance(out, dict) else str(out)
 
 
@@ -90,6 +93,7 @@ def generate_quiz(text: str, level: str, count: int = 2) -> list[dict]:
     out, tokens = call_json(QUIZ_PROMPT.format(level=level, count=count, material=text[:15000]),
                             MODEL, temperature=0.7)
     USAGE["quiz"] = tokens
+    API_SECONDS["quiz"] = LAST_API_SECONDS[0]
     quiz = []
     for q in as_list(out, "questions")[:count]:
         qid = uuid.uuid4().hex[:8]

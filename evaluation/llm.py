@@ -21,7 +21,8 @@ for _name in ("env.txt", ".env"):
                 os.environ.setdefault(_k.strip(), _v.strip())
 
 MIN_INTERVAL = float(os.getenv("JUDGE_MIN_INTERVAL", "13"))
-_last_call = {}  # model -> zaman
+_last_call = {}  # model -> time of last request
+LAST_API_SECONDS = [None]  # duration of the last successful request (no throttling / retry waits)
 
 
 def call_json(prompt: str, model: str, temperature: float = 0) -> tuple[dict, int]:
@@ -36,12 +37,14 @@ def call_json(prompt: str, model: str, temperature: float = 0) -> tuple[dict, in
             time.sleep(wait)
         _last_call[model] = time.time()
         try:
+            t_api = time.perf_counter()
             resp = client.chat.completions.create(
                 model=model,
                 messages=[{"role": "user", "content": prompt}],
                 temperature=temperature,
                 response_format={"type": "json_object"},
             )
+            LAST_API_SECONDS[0] = time.perf_counter() - t_api
             text = resp.choices[0].message.content.strip()
             text = text.removeprefix("```json").removeprefix("```").removesuffix("```")
             tokens = resp.usage.total_tokens if resp.usage else 0
