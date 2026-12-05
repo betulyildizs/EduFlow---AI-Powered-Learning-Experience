@@ -73,7 +73,7 @@ def judge_summary_batch(material: str, items: list) -> list:
     if JUDGE_MODE == "mock":
         return [{"faithful": random.randint(3, 5), "coverage": random.randint(2, 5),
                  "level_fit": random.randint(3, 5), "reason": "mock"} for _ in items]
-    out = _call_llm(SUMMARY_PROMPT.format(material=material[:15000],
+    out = _call_llm(SUMMARY_PROMPT.format(material=material[:60000],
                                           items=json.dumps(items, ensure_ascii=False, indent=1)))
     return as_list(out, "scores")
 
@@ -86,7 +86,7 @@ def judge_quiz(material: str, questions: list, level: str) -> list:
                 for _ in questions]
     qs = [{"question": q["question"], "options": q.get("options", ""), "answer": q["answer"]}
           for q in questions]
-    out = _call_llm(QUIZ_PROMPT.format(material=material[:15000], level=level,
+    out = _call_llm(QUIZ_PROMPT.format(material=material[:60000], level=level,
                                        questions=json.dumps(qs, ensure_ascii=False, indent=1)))
     return as_list(out, "scores")
 
