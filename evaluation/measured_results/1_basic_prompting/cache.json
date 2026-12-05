@@ -1,23 +1,23 @@
 {
  "summary|W2 Economic Systems.pptx|Beginner": {
-  "summary": "Here is a concise study summary of the course material, tailored for a beginner level:\n\n# Study Summary: The Evolution of Economic Systems\n\n### 1. The Foundational Problem of Economics\nEvery society faces limited resources (land, labor, tools) and must answer two universal questions:\n*   **What will be produced?** (e.g., food, defense weapons, or public temples)\n*   **How will it be shared?** (who gets the goods: rulers, landowners, or workers)\n\n### 2. How Societies Coordinate (Historical Taxonomy)\n*   **Tradition:** Customs and family lines dictate jobs to keep society stable.\n*   **Command:** A central authority (like Pharaohs or Soviet planners) gives all economic orders.\n*   **The Market:** Voluntary trade and price signals balance supply and demand freely.\n\n### 3. Ancient & Medieval Economic Thought\n*   **Ancient Greece:** Focus was on *Oikonomia* (wise household management and meeting genuine human needs) and civic virtue, rather than chasing financial profit (*Chrematistics*). Plato and Aristotle both warned that excess luxury and charging interest on loans were harmful.\n*   **Roman Law:** Provided the bedrock for markets through **Private Property Rights** and **Freedom of Contract**.\n*   **Medieval Order:** The Church banned interest (viewing time as belonging to God) and enforced the **Just Price** (covering costs plus an honest living). \n*   **Eastern Trade (700–1200 CE):** Islamic thinkers praised commerce as mutual aid, developing early financial tools like *Suftaja* (bills of exchange) and *Mudaraba* (partnerships).\n\n### 4. Early Modern Era & Mercantilism (1450–1750)\n*   **Mercantilism:** Kings measured national power by accumulated gold (Bullionism). Trade was viewed as a zero-sum battle, pushing nations to maximize exports, block imports, and maintain cheap labor.\n*   **The 1714 Catalyst (Mandeville):** The *Fable of the Bees* argued that private desires for luxury create jobs, while total austerity destroys businesses.\n*   **The Physiocrats:** Believed only agriculture produces a true surplus, and advocated for *Laissez-Faire* (letting the economy balance itself without state tampering).\n\n### 5. The Classical Revolution & Industrial Growth\n*   **Adam Smith (1776):** Defined wealth as total human labor and production. Introduced the **Invisible Hand**, where self-interest and competition guide the public good naturally through price signals without central planners.\n*   **J.B. Say's Law:** Argued that \"supply creates its own demand,\" meaning production generates enough income to buy all output, preventing permanent general overproduction.\n*   **The Malthusian Trap:** Warned that population grows geometrically while food grows arithmetically, trapping mankind in poverty—until the **Industrial Revolution** (\"Hockey Stick Breakout\") broke this ceiling using steam, coal, and machinery.\n\n### 6. Modern Critiques & Economic Crises\n*   **Karl Marx (19th Century):** Argued that capitalism exploits workers by extracting **Surplus Value** (profit from unpaid labor time).\n*   **Neoclassical Economics (1870s):** Shifted focus to **Marginal Utility** (subjective customer value) and self-balancing markets.\n*   **Keynes & The Great Depression (1929):** Showed that in a crisis (\"Paradox of Thrift\"), government must step in as a buyer of last resort through public spending to revive demand.\n\n### 7. Comparison of Modern Economic Systems\n*   **Capitalism:** Private ownership, decentralized prices, state acts as a referee protecting property.\n*   **Socialism:** Collectivized state ownership, central government planning.\n*   **Mixed System:** Private and public ownership, regulated open markets, state acts as a regulator and safety net.",
-  "latency": 5.228875249973498,
-  "api_s": 5.228418666054495,
-  "tokens": 3233,
+  "summary": "Here is a concise study summary tailored for a beginner level, based strictly on the provided course material.\n\n# Economic Systems: Study Summary\n\n## 1. The Foundational Problem\nEvery human society faces limited resources (land, labor, and tools) and must answer two universal questions:\n1. **What will be produced?** (e.g., food, weapons, or temples)\n2. **How will it be shared?** (who gets the final goods)\n\n## 2. Historical Ways Societies Coordinate\nSocieties historically use three methods to organize work and survival:\n* **Tradition:** Customs and jobs passed down through family lines.\n* **Command:** A central authority (like a Pharaoh or state planner) gives all orders.\n* **The Market:** Millions of independent buyers and sellers balance supply and demand through voluntary trade and prices.\n\n## 3. Ancient & Medieval Thought\n* **Ancient Greece:** Focused on *oikonomia* (wise household management and meeting genuine human needs) and civic virtue rather than chasing wealth. Aristotle rejected *chrematistics* (making money from money, such as charging interest).\n* **Roman Law:** Established foundational market bedrock through **private property rights** and **freedom of contract**.\n* **Medieval Order:** Guilds fixed prices, and the Church banned interest because time belongs to God. The **Just Price** doctrine viewed charging extra due to a buyer's desperation as theft.\n\n## 4. The Rise of Global Trade & Mercantilism\n* **Eastern Trade:** Islamic thinkers (like Al-Ghazali) viewed commerce as virtuous mutual aid. Financial tools like *suftaja* (bills of exchange) and *mudaraba* (partnerships) safely enabled long-distance trade.\n* **Mercantilism (1450–1750):** Kings measured national power by the gold and silver in their vaults (**bullionism**). This system viewed trade as a zero-sum game, pushing nations to maximize exports, block imports, and maintain cheap labor. \n\n## 5. The Enlightenment & Classical Economics\n* **The Physiocrats:** Argued that agriculture is the only true producer of wealth because it creates a biological surplus. They promoted **laissez-faire** (\"let goods pass and let people produce\").\n* **Adam Smith (1776):** Proved true wealth is human labor and production. Through the **Invisible Hand**, individual self-interest and competition combine via price signals to meet society's daily needs without central planners.\n* **Say's Law:** Maintained that \"supply creates its own demand,\" meaning general, permanent overproduction is impossible because production generates equal purchasing power.\n\n## 6. Escaping the Malthusian Trap\n* **The Malthusian Trap:** Warned that food grows arithmetically while population grows geometrically, trapping humans in poverty.\n* **The Breakout:** Mineral energy (steam, coal) and machinery allowed production to outpace population growth, raising GDP per capita dramatically after 1820.\n\n## 7. 19th and 20th-Century Shifts\n* **Karl Marx:** Argued that capitalism exploits workers by extracting **surplus value** (unpaid labor time beyond what covers a worker's daily wage).\n* **Neoclassical Economics (1870s):** Introduced **marginal utility**, arguing that subjective customer value (not labor hours) sets prices.\n* **Keynesian Economics (1929):** Triggered by the Great Depression, Keynes showed that during panic, private spending dies (the Paradox of Thrift), requiring governments to act as a **buyer of last resort** through deficit spending.\n\n## 8. Modern Economic Systems Taxonomy\n* **Capitalism:** Private ownership; decentralized price signals; state acts as a referee protecting property.\n* **Socialism:** Collectivized state ownership; central government decides; state is the total planner.\n* **Mixed System:** Both private and public ownership; regulated open markets; state acts as a regulator and safety net.",
+  "latency": 27.959535749978386,
+  "api_s": 6.067109750001691,
+  "tokens": 3237,
   "attempts": 1
  },
  "summary|W2 Economic Systems.pptx|Intermediate": {
-  "summary": "Here is a concise study summary tailored for an intermediate level, based directly on the provided course material.\n\n# Study Summary: The Birth of Economic Thought\n\n## Key Concepts\n\n### 1. The Foundational Problem\nEvery society faces two universal economic questions due to limited resources (land, labor, and tools):\n*   **What will be produced?** (e.g., food, weapons, temples)\n*   **How will it be shared?** (who receives the output)\n\n### 2. Historical Coordination Systems\nSocieties have historically coordinated production and distribution through three main methods:\n*   **Tradition:** Customs and family lines (inherited jobs).\n*   **Command:** Central authority orders (from Pharaohs to Soviet planners).\n*   **Market:** Voluntary trade and price signals balancing supply and demand.\n\n### 3. Ancient & Medieval Economic Thought\n*   **Ancient Greece:** Focused on civic virtue and *oikonomia* (wise household management) rather than accumulating wealth. Plato advocated for specialization to reduce waste. Aristotle distinguished natural *oikonomia* (meeting real needs) from harmful *chrematistics* (making money from money, condemning interest).\n*   **Roman Law:** Established private property rights and freedom of contract, laying the bedrock for markets.\n*   **Medieval Order:** Governed by feudal guilds (fixed prices) and Church control. Charging interest was banned as \"selling time,\" and goods were expected to sell at a *Justum Pretium* (Just Price).\n*   **Global Crossroads (700–1200 CE):** Islamic thinkers viewed trade as virtuous mutual aid and supported free prices. They introduced vital financial tools like *suftaja* (bills of exchange) and *mudaraba* (partnerships).\n\n### 4. Early Modern Era & Mercantilism (1450–1750)\n*   **Mercantilism:** Defined national power by accumulated bullion (gold and silver). It operated as a zero-sum game focused on maximizing exports, blocking imports via tariffs, and maintaining cheap labor.\n*   **Institutional Paths:** French Colbertism relied on strict state command and inspectors, whereas the 1688 English Revolution secured private property laws, fueling long-term investment.\n*   **Mandeville’s Fable of the Bees:** Argued that private vices (like vanity and demand for luxury) create public benefits and jobs.\n\n### 5. Enlightenment & Classical Economics\n*   **The Physiocrats:** Believed only agriculture yields a true biological surplus. They championed *laissez-faire, laissez-passer* (\"let goods pass and let people produce\").\n*   **Adam Smith (1776):** Defined wealth as human labor and production, not stored gold. He explained how the **Invisible Hand** coordinates public good through self-interest, competition, and price signals.\n*   **Say’s Law:** Argued that \"supply creates its own demand,\" making economy-wide permanent overproduction impossible.\n*   **The Malthusian Trap:** Warned that geometric population growth would always outpace arithmetic food growth, keeping humanity trapped in poverty until the **Hockey Stick Breakout** (driven by steam, coal, machinery, and the demographic transition).\n\n### 6. 19th and 20th-Century Critiques & Shifts\n*   **Karl Marx:** Argued that capitalism relies on labor alienation and the extraction of surplus value (unpaid labor time) from workers.\n*   **Neoclassical Marginal Utility (1870s):** Shifted value to subjective customer satisfaction (marginal utility) and assumed self-balancing markets.\n*   **Keynesian Economics (1929):** Triggered by the Great Depression, Keynes highlighted the \"paradox of thrift\" and argued that governments must act as buyers of last resort through deficit spending to revive demand.\n\n### 7. Comparative Economic Systems\n*   **Capitalism:** Private ownership, decentralized price signals, state acts as a referee.\n*   **Socialism:** Collectivized ownership, central government planning, state controls all output.\n*   **Mixed System:** Private and public ownership, regulated open markets, state acts as regulator and safety net.",
-  "latency": 5.0144552499987185,
-  "api_s": 5.0138023749459535,
+  "summary": "Here is a concise study summary tailored for an intermediate level, grounded strictly in the provided course material.\n\n# Economic Systems: The Birth of Economic Thought — Study Summary\n\n## 1. The Foundational Problem\nEvery society faces two universal economic questions due to limited resources (land, labor, tools):\n1. **What will be produced?** (e.g., food, defense weapons, or public temples).\n2. **How will it be shared?** (who receives the output: rulers, landowners, or workers).\n\nSocieties coordinate allocation through three primary methods: **Tradition** (family customs), **Command** (central authority), and **The Market** (voluntary trade and price signals).\n\n---\n\n## 2. Philosophical & Institutional Foundations\n* **Classical Antiquity (Greece):** Focused on *oikonomia* (wise household management and civic virtue) rather than accumulating wealth. Plato advocated for job specialization to reduce waste. Aristotle distinguished natural economy (*oikonomia*) from unnatural wealth-making (*chrematistics*), condemning interest on loans.\n* **Roman Law:** Established bedrock market institutions through **private property rights** and **freedom of contract**, encouraging long-term investment.\n* **Medieval Order:** Governed by feudal guilds, static social structures, and Church bans on interest and unfair pricing (*Justum Pretium*). \n* **Global Crossroads (700–1200 CE):** Islamic thinkers viewed commerce as virtuous mutual aid. Financial tools like *suftaja* (bills of exchange) and *mudaraba* (partnerships) enabled long-distance trade.\n\n---\n\n## 3. Early Modern Era & Mercantilism (1450–1750)\n* **Mercantilism:** Defined national power by gold reserves (bullionism). It utilized zero-sum trade logic to maximize exports, block imports, and maintain cheap labor. \n* **Colbertism vs. 1688 England:** French Colbertism relied on heavy state command and inspectors, whereas the English 1688 Revolution secured property laws and Parliament limits, paving the way for industrialization.\n* **Mandeville's Fable of the Bees:** Argued that private vices (desire for luxury and vanity) drive public economic benefits, while total austerity destroys business.\n\n---\n\n## 4. Enlightenment to Classical Economics\n* **The Physiocrats:** Argued that agriculture is the only true source of biological surplus, introducing *laissez-faire, laissez-passer* (\"let goods pass and let people produce\").\n* **Adam Smith (1776):** Shifted the definition of wealth to human labor and production. He explained how the **Invisible Hand** coordinates public good through self-interest, competition, and price signals.\n* **J.B. Say's Law:** Maintained that \"supply creates its own demand,\" making permanent economy-wide gluts impossible.\n* **The Malthusian Trap (1798):** Highlighted the pre-industrial trap where geometric population growth outpaced arithmetic food growth, keeping humanity in poverty until the \"Hockey Stick Breakout\" (steam, coal, machinery, and demographic transition).\n\n---\n\n## 5. 19th and 20th Century Paradigms\n* **Marxism:** Argued that workers are alienated and exploited because capitalists extract **surplus value** from unpaid labor hours.\n* **Neoclassical Economics (1870s):** Shifted value to subjective consumer demand (**marginal utility**, e.g., diamonds vs. water) and viewed markets as self-balancing.\n* **Keynesian Economics (1929 Great Depression):** Challenged self-balancing markets via the **Paradox of Thrift** (where hoarding cash freezes the economy). Keynes advocated for government deficit spending as a \"buyer of last resort.\"\n\n---\n\n## 6. Comparative Economic Systems\n* **Capitalism:** Private ownership, decentralized price signals, state as a property-protecting referee.\n* **Socialism:** Collectivized state ownership, central government planning bureaus, state as total output planner.\n* **Mixed System:** Both private and public ownership, regulated open markets, state as regulator and safety net.",
+  "latency": 6.875709624961019,
+  "api_s": 6.874900709022768,
   "tokens": 3276,
   "attempts": 1
  },
  "summary|W2 Economic Systems.pptx|Advanced": {
-  "summary": "Here is a concise study summary of the course material, tailored for an advanced level.\n\n# Study Summary: Economic Systems & The Birth of Economic Thought\n\n## 1. The Foundational Problem\nEvery society faces two universal economic questions due to limited resources (land, labor, and tools):\n1. **What will be produced?** (e.g., food, defense, public works)\n2. **How will it be shared?** (distribution among rulers, landowners, or workers)\n\n## 2. Historical Coordination Mechanisms\nSocieties coordinate survival and wealth through three primary methods:\n* **Tradition:** Customs and hereditary jobs passed down through family lines.\n* **Command:** Direct allocation by a central authority (e.g., Pharaohs, Soviet planning boards).\n* **The Market:** Voluntary trade and price signals balancing supply and demand.\n\n## 3. Classical Antiquity & Philosophical Foundations\n* **Ancient Greece:** Focused on civic virtue and community harmony rather than wealth accumulation. \n* **Oikonomia vs. Chrematistics (Aristotle):** *Oikonomia* represents natural household management and meeting genuine needs. *Chrematistics* (making money from money, such as charging interest) was viewed as unnatural and unproductive.\n* **Plato:** Advocated for specialization (everyone focusing on a single craft to reduce waste) and the rejection of luxury to prevent class conflict.\n\n## 4. Institutional Foundations & Medieval Order\n* **Roman Law:** Established private property rights and freedom of contract, laying the bedrock for secure long-term investment and trade.\n* **Medieval Guilds & Church:** Enforced strict price controls and static social orders. Charging interest (*usury*) was condemned because time belongs to God, and the \"Just Price\" (*Justum Pretium*) limited pricing strictly to material costs plus an honest living.\n* **Modern Interest Determinants:** Today, interest compensates for **time preference** (delaying consumption), **risk of default** (bankruptcy potential), and **inflation protection** (preserving purchasing power).\n\n## 5. Global Crossroads & Early Modern Era\n* **Islamic Golden Age (700–1200 CE):** Praised commerce as mutual aid, opposed artificial price caps (Al-Ghazali), and pioneered financial instruments like *Suftaja* (bills of exchange) and *Mudaraba* (partnerships).\n* **Mercantilism (1450–1750):** A zero-sum military game focused on **bullionism** (maximizing gold/silver via exports, blocking imports, and maintaining a cheap labor base). \n* **Institutional Paths:** French *Colbertism* relied on suffocating state command, whereas England's 1688 Revolution secured property laws that fueled industrialization.\n\n## 6. Enlightenment to Classical Economics\n* **Mandeville (1714):** Argued in *The Fable of the Bees* that private vices (vanity and the pursuit of luxury) drive public benefits and employment.\n* **Physiocrats:** Believed agriculture was the sole biological surplus producer (*laissez-faire, laissez-passer*).\n* **Adam Smith (1776):** Defined wealth as annual labor and production. Explained how self-interest and competition interact through the **Invisible Hand** (Self-Interest $\\rightarrow$ Competition $\\rightarrow$ Price Signals $\\rightarrow$ Public Good).\n* **Say’s Law:** \"Supply creates its own demand\"; general overproduction is impossible because production generates equal purchasing power via wages, rent, and profit.\n\n## 7. The Malthusian Trap & The Hockey Stick Breakout\n* **Malthusian Trap (1798):** Arithmetic food growth could not keep pace with geometric population booms, trapping humanity in subsistence living.\n* **Breakout:** Industrial machinery (steam and coal) and the demographic transition allowed GDP per capita to surge exponentially after 1820.\n\n## 8. 19th-to-20th-Century Critiques and Paradigms\n* **Marx:** Argued that workers are alienated and exploited through **surplus value extraction** (capitalists pocketing unpaid labor time).\n* **Neoclassical Marginal Utility (1870s):** Value is subjective (determined by the consumer's marginal satisfaction, not labor hours), and markets are self-balancing.\n* **Keynes & The Great Depression (1929):** Highlighted the *paradox of thrift* (hoarding cash freezes the economy) and proved that governments must act as buyers of last resort via deficit spending to stimulate demand.\n\n## 9. Comparative Systems Taxonomy\n* **Capitalism:** Private individuals own resources; decentralized price signals decide output; the state acts as a property-protecting referee.\n* **Socialism:** Collectivized state ownership; central government bureaus decide output; the state is the total planner.\n* **Mixed System:** Both private and public ownership; regulated open markets; the state acts as a regulator and safety net.",
-  "latency": 3.7814900419907644,
-  "api_s": 3.78105058404617,
-  "tokens": 3446,
+  "summary": "Here is a concise, advanced-level study summary based strictly on the provided course material.\n\n# Economic Systems: The Birth and Evolution of Economic Thought\n\n## Key Concepts\n\n### 1. The Foundational Problem and Historical Coordination\n*   **The Two Universal Questions:** Societies must determine *what* to produce (given limited land, labor, and tools) and *how* to share output among rulers, landowners, and workers.\n*   **Three Coordination Mechanisms:** \n    *   *Tradition:* Customs and family lines dictate jobs for stability.\n    *   *Command:* Central authorities issue all economic orders (e.g., Pharaohs, Soviet boards).\n    *   *The Market:* Independent buyers and sellers coordinate freely through voluntary trade and price signals.\n\n### 2. Classical Antiquity to Medieval Order\n*   **Ancient Greek Thought:** Prioritized civic virtue and community harmony over wealth accumulation. \n    *   *Plato:* Advocated for functional specialization and a rejection of luxury to prevent class conflict.\n    *   *Aristotle:* Distinguished between natural *oikonomia* (household management for genuine needs) and unnatural *chrematistics* (making money from money), condemning interest.\n*   **Roman Law:** Established foundational market institutions through secure **Private Property Rights** and **Freedom of Contract**.\n*   **Medieval Economy:** Dominated by strict guild protectionism, the ban on interest (viewed as selling time, which belongs to God), and the enforcement of the *Justum Pretium* (Just Price).\n\n### 3. Global Crossroads and Early Modern Era\n*   **Islamic Contributions (700–1200 CE):** Promoted commerce as mutual aid, supported free prices without artificial caps, and pioneered financial instruments like *Suftaja* (bills of exchange) and *Mudaraba* (partnerships).\n*   **Mercantilism (1450–1750):** A zero-sum, militarized system focused on *Bullionism* (maximizing gold/silver reserves), boosting exports, blocking imports, and maintaining a cheap labor base. \n    *   *Colbertism (France):* State command that stifled private innovation.\n    *   *1688 England:* Secure property laws that fueled industrialization.\n*   **Early Catalysts & Theories:**\n    *   *Mandeville (1714):* Argued that private vices (vanity, luxury demand) drive public employment and economic activity (\"The Fable of the Bees\").\n    *   *Physiocrats:* Viewed soil and agriculture as the sole creators of biological surpluses, championing *laissez-faire*.\n\n### 4. Classical Economics and the Industrial Breakout\n*   **Adam Smith (1776):** Defined wealth as annual labor and production rather than stored gold. Showed how self-interest aligns with public good via the **Invisible Hand** (Self-Interest $\\rightarrow$ Competition $\\rightarrow$ Price Signals $\\rightarrow$ Public Good).\n*   **Say’s Law:** Posited that \"supply creates its own demand,\" making economy-wide permanent gluts impossible because production generates equal purchasing power.\n*   **The Malthusian Trap:** The historical cycle where geometric population booms quickly outgrew arithmetic food growth, keeping humanity in subsistence poverty until the **Hockey Stick Breakout** (driven by mineral energy and the demographic transition).\n\n### 5. 19th and 20th-Century Paradigms\n*   **Marxist Critique:** Argued that worker alienation and the extraction of **surplus value** (unpaid labor time appropriated by capitalists) drive the capitalist system.\n*   **Neoclassical Economics (1870s):** Shifted focus to subjective *marginal utility* (customer value) and self-balancing markets where wages and prices adjust automatically.\n*   **Keynesian Economics (1929):** Emerged from the Great Depression, highlighting the *paradox of thrift* and arguing that government deficit spending must act as the \"buyer of last resort\" to revive consumer demand.\n\n### 6. Comparative Economic Systems\n*   **Capitalism:** Private ownership, decentralized price signals, state acts as a property referee.\n*   **Socialism:** Collectivized state ownership, central government planning bureaus.\n*   **Mixed System:** Both private and public elements, regulated open markets, state acts as regulator and safety net.",
+  "latency": 5.905445583979599,
+  "api_s": 5.904688207898289,
+  "tokens": 3323,
   "attempts": 1
  },
  "judge_summary|W2 Economic Systems.pptx": [
@@ -25,144 +25,145 @@
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary is highly accurate, covers all key sections of the text, and uses accessible language appropriate for a beginner."
+   "reason": "The summary is highly accurate, covers all key sections of the text, and uses accessible language perfectly suited for a beginner."
   },
   {
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary maintains high fidelity to the source, provides a comprehensive overview, and uses a structure and vocabulary well-suited for an intermediate student."
+   "reason": "The summary maintains high fidelity to the source, organizes the information logically for an intermediate student, and balances detail with conciseness."
   },
   {
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary is excellent, capturing the nuance of the material (such as the distinction between Oikonomia and Chrematistics) and using sophisticated formatting and terminology appropriate for an advanced level."
+   "reason": "The summary is excellent for an advanced student, utilizing precise terminology and a structured, analytical approach that synthesizes the material effectively."
   }
  ],
  "quiz|W2 Economic Systems.pptx|Beginner": {
   "quiz": [
    {
-    "id": "ec9074acc0014d9fa30cf21ad4c36c1c",
-    "prompt": "According to the historical taxonomy of economic systems, what mechanism coordinates the market?",
+    "id": "ba099804fd214eb9af4ede3ed0dcc65e",
+    "prompt": "According to the historical taxonomy in the course material, what are the three ways societies coordinate?",
     "options": [
-     "Customs passed down through family lines",
-     "A central authority giving all orders",
-     "Voluntary trade and price signals",
-     "Strict feudal guild protectionism"
+     "Tradition, Command, The Market",
+     "Capitalism, Socialism, Mixed System",
+     "Agriculture, Manufacturing, Services",
+     "Barter, Credit, Digital Currency"
     ],
     "topic": "Historical Taxonomy"
    },
    {
-    "id": "4942d94827e048dab6bfc442dd96686c",
-    "prompt": "What did Aristotle term the unnatural and harmful practice of making money from money through merchants?",
+    "id": "b90b7539c842430da7aea59a898ff48e",
+    "prompt": "How did Aristotle define 'Chrematistics' in his economic philosophy?",
     "options": [
-     "Oikonomia",
-     "Chrematistics",
-     "Bullionism",
-     "Laissez-Faire"
+     "Wise household management to meet genuine human needs",
+     "Making money from money through merchants, which he viewed as unnatural and harmful",
+     "The shared agricultural surplus of a community",
+     "The absolute legal right to own and sell private property"
     ],
     "topic": "Aristotelian Economics"
    },
    {
-    "id": "728a74a67a654c95b088797cb6bd2fa6",
-    "prompt": "In Roman law, which institutional foundation gave merchants confidence that agreements would be enforced across vast distances?",
+    "id": "6234fbdac10542768142bb5037d2af7e",
+    "prompt": "What institutional foundation of Roman law provided the absolute legal right to own, sell, and pass on property, protecting owners from random state seizures?",
     "options": [
      "Freedom of Contract",
-     "Strict Guild Protectionism",
-     "The Just Price",
-     "Suftaja"
+     "Suftaja (Bills of Exchange)",
+     "Private Property Rights",
+     "The Just Price (Justum Pretium)"
     ],
     "topic": "Institutional Foundations"
    },
    {
-    "id": "e534d21a08774fadada614558d24d96f",
+    "id": "0a65688052ad4b30b3166751e5b7dffe",
     "prompt": "According to the French Physiocrats, what was considered the only true producer of a biological surplus?",
     "options": [
-     "Manufacturing",
-     "Foreign commerce",
+     "Manufacturing and textile production",
      "Soil and agriculture",
-     "Royal monopoly reserves"
+     "Foreign trade and bullion accumulation",
+     "Merchant shipping and commerce"
     ],
     "topic": "French Enlightenment"
    },
    {
-    "id": "be29bc72527548768db7ef754e867591",
-    "prompt": "How does Adam Smith describe the foundational motivation used when dealing with a butcher or baker?",
+    "id": "f5422d95a8974e528757b40e51f852b5",
+    "prompt": "What did Adam Smith argue is the true measure of a nation's wealth, rather than stored gold or farmland?",
     "options": [
-     "Their civic virtue",
-     "Their self-interest",
-     "Their obedience to state central planners",
-     "Their altruistic benevolence"
+     "The strict enforcement of royal trade monopolies",
+     "The total population size under the Malthusian trap",
+     "The annual labor and production of all workers",
+     "The central planning boards of the state"
     ],
     "topic": "The 1776 Benchmark"
    }
   ],
   "answers": {
-   "ec9074acc0014d9fa30cf21ad4c36c1c": 0,
-   "4942d94827e048dab6bfc442dd96686c": 1,
-   "728a74a67a654c95b088797cb6bd2fa6": 2,
-   "e534d21a08774fadada614558d24d96f": 3,
-   "be29bc72527548768db7ef754e867591": 0
+   "ba099804fd214eb9af4ede3ed0dcc65e": 0,
+   "b90b7539c842430da7aea59a898ff48e": 1,
+   "6234fbdac10542768142bb5037d2af7e": 2,
+   "0a65688052ad4b30b3166751e5b7dffe": 3,
+   "f5422d95a8974e528757b40e51f852b5": 0
   },
   "feedback": {
-   "score": 20.0,
-   "correct": 1,
+   "score": 60.0,
+   "correct": 3,
    "total": 5,
    "details": [
     {
-     "id": "ec9074acc0014d9fa30cf21ad4c36c1c",
-     "prompt": "According to the historical taxonomy of economic systems, what mechanism coordinates the market?",
+     "id": "ba099804fd214eb9af4ede3ed0dcc65e",
+     "prompt": "According to the historical taxonomy in the course material, what are the three ways societies coordinate?",
      "topic": "Historical Taxonomy",
      "selected_index": 0,
-     "correct_index": 2,
-     "is_correct": false,
-     "explanation": "The material states that the market is coordinated by 'Voluntary trade and price signals' where millions of independent buyers and sellers balance supply and demand freely."
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "The text explicitly outlines 'Three Ways Societies Coordinate' as Tradition, Command, and The Market."
     },
     {
-     "id": "4942d94827e048dab6bfc442dd96686c",
-     "prompt": "What did Aristotle term the unnatural and harmful practice of making money from money through merchants?",
+     "id": "b90b7539c842430da7aea59a898ff48e",
+     "prompt": "How did Aristotle define 'Chrematistics' in his economic philosophy?",
      "topic": "Aristotelian Economics",
      "selected_index": 1,
      "correct_index": 1,
      "is_correct": true,
-     "explanation": "The material notes that Aristotle viewed 'Chrematistics' as unnatural and harmful, defining it as making money from money through merchants."
+     "explanation": "Aristotle defined Chrematistics as making money from money through merchants, considering it unnatural and harmful because money is an unproductive tool."
     },
     {
-     "id": "728a74a67a654c95b088797cb6bd2fa6",
-     "prompt": "In Roman law, which institutional foundation gave merchants confidence that agreements would be enforced across vast distances?",
+     "id": "6234fbdac10542768142bb5037d2af7e",
+     "prompt": "What institutional foundation of Roman law provided the absolute legal right to own, sell, and pass on property, protecting owners from random state seizures?",
      "topic": "Institutional Foundations",
      "selected_index": 2,
-     "correct_index": 0,
-     "is_correct": false,
-     "explanation": "The text states that 'Freedom of Contract' involves legally binding deals between independent citizens, giving merchants confidence that contracts would be enforced across vast distances."
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "The material states that Private Property Rights are the absolute legal right to own, sell, and pass on property, protecting owners from random state seizures."
     },
     {
-     "id": "e534d21a08774fadada614558d24d96f",
+     "id": "0a65688052ad4b30b3166751e5b7dffe",
      "prompt": "According to the French Physiocrats, what was considered the only true producer of a biological surplus?",
      "topic": "French Enlightenment",
      "selected_index": 3,
-     "correct_index": 2,
-     "is_correct": false,
-     "explanation": "The material states that for the Physiocrats, 'Soil as Only True Producer' meant only agriculture yields a biological surplus, while manufacturing was labeled 'sterile'."
-    },
-    {
-     "id": "be29bc72527548768db7ef754e867591",
-     "prompt": "How does Adam Smith describe the foundational motivation used when dealing with a butcher or baker?",
-     "topic": "The 1776 Benchmark",
-     "selected_index": 0,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "Adam Smith famously wrote, 'We address ourselves not to the butcher's benevolence, but to his self-interest.'"
+     "explanation": "The Physiocrats believed that 'Soil as Only True Producer' because only agriculture yields a biological surplus, while manufacturing was labeled 'sterile'."
+    },
+    {
+     "id": "f5422d95a8974e528757b40e51f852b5",
+     "prompt": "What did Adam Smith argue is the true measure of a nation's wealth, rather than stored gold or farmland?",
+     "topic": "The 1776 Benchmark",
+     "selected_index": 0,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "Adam Smith proved that wealth is not stored gold or just farmland, but rather the annual labor and production of all workers."
     }
    ],
-   "recommendation": "Review: French Enlightenment, Historical Taxonomy, Institutional Foundations, The 1776 Benchmark. Then retry.",
+   "recommendation": "Review: French Enlightenment, The 1776 Benchmark. Then retry.",
    "next_level": "Beginner"
   },
-  "quiz_latency": 6.187834709067829,
-  "quiz_api_s": 6.187395333079621,
-  "quiz_tokens": 3043,
-  "eval_latency": 3.491691313683987e-05,
+  "quiz_latency": 10.192330374964513,
+  "quiz_api_s": 10.191647540894337,
+  "quiz_tokens": 3100,
+  "quiz_llm_calls": 1,
+  "eval_latency": 8.233403787016869e-05,
   "attempts": 1,
   "errors": []
  },
@@ -172,160 +173,161 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question directly references the historical taxonomy section and is perfectly aligned with the text."
+   "reason": "The question directly references the historical taxonomy section of the text and is perfectly suited for a beginner level."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately identifies the term defined in the Aristotelian economics section."
+   "reason": "The question accurately reflects the distinction made in the text between Oikonomia and Chrematistics."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly links the Roman law institutional foundation to the concept of contract enforcement."
+   "reason": "The question is clearly derived from the section on Roman Law and provides unambiguous options."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately reflects the Physiocrats' view on agriculture as the source of surplus."
+   "reason": "The question correctly identifies the Physiocrats' view on agriculture as described in the text."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly identifies the core concept of Adam Smith's philosophy as presented in the text."
+   "reason": "The question accurately captures Adam Smith's core argument as presented in the course material."
   }
  ],
  "quiz|W2 Economic Systems.pptx|Intermediate": {
   "quiz": [
    {
-    "id": "0ce49598b4834a62ab861740c261ad15",
-    "prompt": "According to the historical taxonomy in the course material, which coordination method relies on customs passed down through family lines where children inherit their parents' jobs?",
+    "id": "35bd799e3f814428aea2dcb655d6c570",
+    "prompt": "According to the historical taxonomy in the course material, what are the three ways societies coordinate?",
     "options": [
-     "The Market",
-     "Command",
-     "Tradition",
-     "Colbertism"
+     "Tradition, Command, The Market",
+     "Capitalism, Socialism, Mixed System",
+     "Agriculture, Industry, Technology",
+     "Guilds, Monopolies, Free Trade"
     ],
     "topic": "Historical Taxonomy"
    },
    {
-    "id": "3bccbff88386429497e4c1b05b0b493d",
-    "prompt": "What did Aristotle term the unnatural and harmful practice of making money from money through merchants, where he opposed charging interest?",
+    "id": "20c9cc8294824171a96b6654779a36b8",
+    "prompt": "How did Aristotle define 'Chrematistics' in his economic thought?",
     "options": [
-     "Oikonomia",
-     "Chrematistics",
-     "Bullionism",
-     "Suftaja"
+     "Wise household management meeting human needs",
+     "Making money from money through merchants, which is unnatural and harmful",
+     "The absolute legal right to own and sell property",
+     "The practice of charging a just price for materials"
     ],
     "topic": "Aristotelian Economics"
    },
    {
-    "id": "1165feab833741b1b14550461ad89cdc",
-    "prompt": "Which financial tool from Eastern trade enabled safe, cashless money transfers over thousands of miles without carrying gold, according to the institutional transmission section?",
+    "id": "5475a24e47124613a4a8f839e3788cb4",
+    "prompt": "What institutional foundation of Roman Law gave merchants confidence that agreements would be enforced across vast distances?",
     "options": [
-     "Mudaraba",
-     "Suftaja",
-     "Bullion",
-     "Tariff"
+     "Strict Guild Protectionism",
+     "The Just Price (Justum Pretium)",
+     "Freedom of Contract",
+     "Suftaja (Bills of Exchange)"
     ],
-    "topic": "Global Crossroads and Financial Tools"
+    "topic": "Institutional Foundations"
    },
    {
-    "id": "ff5cabe01c404425a58c10beebdc8b33",
-    "prompt": "According to the French Physiocrats, which sector was considered the only true producer of a biological surplus?",
+    "id": "767d94a9d7b34c73a42da960c763431f",
+    "prompt": "According to the Physiocrats of the French Enlightenment, what is considered the only true producer of a biological surplus?",
     "options": [
-     "Manufacturing",
-     "Merchant trade",
-     "Agriculture",
-     "Banking"
+     "Manufacturing and shape-changing",
+     "Mercantilist royal monopolies",
+     "Soil and agriculture",
+     "Financial interest on loans"
     ],
     "topic": "French Enlightenment"
    },
    {
-    "id": "9da1f58c3fe942e5b7e3979c3d6aa404",
-    "prompt": "In Karl Marx's critique, where does profit come from within the capitalist system?",
+    "id": "40e0d683a29a4f08863f1aee1e9adb2e",
+    "prompt": "What did J.B. Say's Law state regarding aggregate production and demand?",
     "options": [
-     "Subjective consumer value and marginal utility",
-     "Unpaid labor time extracted from workers",
-     "Decentralized price signals in free markets",
-     "Natural agricultural surpluses"
+     "Demand creates its own supply through central planning.",
+     "Supply creates its own demand because production generates income equal to its output value.",
+     "Economy-wide unsold surpluses and permanent crises are unavoidable.",
+     "The Malthusian trap forces population to outgrow food production."
     ],
-    "topic": "19th-Century Critique"
+    "topic": "J.B. Say's Law"
    }
   ],
   "answers": {
-   "0ce49598b4834a62ab861740c261ad15": 0,
-   "3bccbff88386429497e4c1b05b0b493d": 1,
-   "1165feab833741b1b14550461ad89cdc": 2,
-   "ff5cabe01c404425a58c10beebdc8b33": 3,
-   "9da1f58c3fe942e5b7e3979c3d6aa404": 0
+   "35bd799e3f814428aea2dcb655d6c570": 0,
+   "20c9cc8294824171a96b6654779a36b8": 1,
+   "5475a24e47124613a4a8f839e3788cb4": 2,
+   "767d94a9d7b34c73a42da960c763431f": 3,
+   "40e0d683a29a4f08863f1aee1e9adb2e": 0
   },
   "feedback": {
-   "score": 20.0,
-   "correct": 1,
+   "score": 60.0,
+   "correct": 3,
    "total": 5,
    "details": [
     {
-     "id": "0ce49598b4834a62ab861740c261ad15",
-     "prompt": "According to the historical taxonomy in the course material, which coordination method relies on customs passed down through family lines where children inherit their parents' jobs?",
+     "id": "35bd799e3f814428aea2dcb655d6c570",
+     "prompt": "According to the historical taxonomy in the course material, what are the three ways societies coordinate?",
      "topic": "Historical Taxonomy",
      "selected_index": 0,
-     "correct_index": 2,
-     "is_correct": false,
-     "explanation": "The text explicitly defines Tradition as customs passed down through family lines, where children inherit their parents' jobs to keep society stable for centuries."
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "The text lists three ways societies coordinate under Historical Taxonomy: Tradition, Command, and The Market."
     },
     {
-     "id": "3bccbff88386429497e4c1b05b0b493d",
-     "prompt": "What did Aristotle term the unnatural and harmful practice of making money from money through merchants, where he opposed charging interest?",
+     "id": "20c9cc8294824171a96b6654779a36b8",
+     "prompt": "How did Aristotle define 'Chrematistics' in his economic thought?",
      "topic": "Aristotelian Economics",
      "selected_index": 1,
      "correct_index": 1,
      "is_correct": true,
-     "explanation": "The material notes that Aristotle distinguished natural household management (Oikonomia) from unnatural money-making from money through merchants, which he called Chrematistics."
+     "explanation": "Aristotle distinguished natural oikonomia from chrematistics, which he defined as making money from money through merchants, viewing it as unnatural and harmful."
     },
     {
-     "id": "1165feab833741b1b14550461ad89cdc",
-     "prompt": "Which financial tool from Eastern trade enabled safe, cashless money transfers over thousands of miles without carrying gold, according to the institutional transmission section?",
-     "topic": "Global Crossroads and Financial Tools",
+     "id": "5475a24e47124613a4a8f839e3788cb4",
+     "prompt": "What institutional foundation of Roman Law gave merchants confidence that agreements would be enforced across vast distances?",
+     "topic": "Institutional Foundations",
      "selected_index": 2,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "The text states that Suftaja refers to bills of exchange, which were paper credit enabling safe, cashless money transfers over thousands of miles."
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "Roman Law provided 'Freedom of Contract,' defined as legally binding deals between independent citizens that gave merchants confidence across vast distances."
     },
     {
-     "id": "ff5cabe01c404425a58c10beebdc8b33",
-     "prompt": "According to the French Physiocrats, which sector was considered the only true producer of a biological surplus?",
+     "id": "767d94a9d7b34c73a42da960c763431f",
+     "prompt": "According to the Physiocrats of the French Enlightenment, what is considered the only true producer of a biological surplus?",
      "topic": "French Enlightenment",
      "selected_index": 3,
      "correct_index": 2,
      "is_correct": false,
-     "explanation": "The material states that the Physiocrats viewed soil as the only true producer because only agriculture yields a biological surplus, whereas manufacturing was deemed 'sterile' shape-changing."
+     "explanation": "The Physiocrats argued that soil is the only true producer because planting one grain seed yields a biological surplus of new grains, whereas manufacturing is 'sterile'."
     },
     {
-     "id": "9da1f58c3fe942e5b7e3979c3d6aa404",
-     "prompt": "In Karl Marx's critique, where does profit come from within the capitalist system?",
-     "topic": "19th-Century Critique",
+     "id": "40e0d683a29a4f08863f1aee1e9adb2e",
+     "prompt": "What did J.B. Say's Law state regarding aggregate production and demand?",
+     "topic": "J.B. Say's Law",
      "selected_index": 0,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "The text explains Marx's surplus value extraction concept, noting that profit comes from unpaid labor time (e.g., a laborer covers daily wages in 5 hours but works 12, with the capitalist pocketing the remainder)."
+     "explanation": "Say's Law states that 'Supply Creates Its Own Demand' because production distributes wages, rent, and profit, injecting an identical amount of spending power into the economy."
     }
    ],
-   "recommendation": "Review: 19th-Century Critique, French Enlightenment, Global Crossroads and Financial Tools, Historical Taxonomy. Then retry.",
-   "next_level": "Beginner"
+   "recommendation": "Review: French Enlightenment, J.B. Say's Law. Then retry.",
+   "next_level": "Intermediate"
   },
-  "quiz_latency": 5.131954417098314,
-  "quiz_api_s": 5.131345833069645,
-  "quiz_tokens": 3082,
-  "eval_latency": 3.912497777491808e-05,
+  "quiz_latency": 5.941266542067751,
+  "quiz_api_s": 5.940568458056077,
+  "quiz_tokens": 3112,
+  "quiz_llm_calls": 1,
+  "eval_latency": 9.27499495446682e-05,
   "attempts": 1,
   "errors": []
  },
@@ -335,160 +337,161 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question directly references the provided text and is straightforward for an intermediate level."
+   "reason": "The question directly references the historical taxonomy section of the text and provides clear, distinct options."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately tests a specific term defined in the Aristotelian economics section."
+   "reason": "The question accurately reflects the distinction made in the text between Oikonomia and Chrematistics."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly identifies a specific institutional tool mentioned in the text."
+   "reason": "The question correctly identifies the Roman Law foundation mentioned in the text."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately reflects the Physiocrats' view on production as described in the text."
+   "reason": "The question accurately captures the Physiocrats' view on agriculture as the source of surplus."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly captures the core of Marx's critique as presented in the course material."
+   "reason": "The question correctly summarizes Say's Law as presented in the course material."
   }
  ],
  "quiz|W2 Economic Systems.pptx|Advanced": {
   "quiz": [
    {
-    "id": "28013d9c96dd48269e01f3eb0296dc0e",
-    "prompt": "According to Aristotelian economics, what distinguishes 'natural economy' (oikonomia) from 'unnatural' chrematistics?",
+    "id": "a9ed0cf5f64e4c64b61755a5b5d3bb3b",
+    "prompt": "According to Aristotle, how did he distinguish between 'oikonomia' and 'chrematistics'?",
     "options": [
-     "Oikonomia produces goods to meet genuine human needs with healthy limits, whereas chrematistics is making money from money through merchants.",
-     "Oikonomia relies exclusively on state-enforced price caps, whereas chrematistics depends entirely on feudal custom.",
-     "Oikonomia focuses on accumulating gold bullion for state defense, whereas chrematistics focuses on agricultural land output.",
-     "Oikonomia involves international maritime trade, whereas chrematistics is restricted to local barter systems."
+     "Oikonomia is the natural management of a household to meet genuine needs, whereas chrematistics is the unnatural making of money from money through merchants.",
+     "Oikonomia relies on central state planning, while chrematistics relies strictly on voluntary market pricing.",
+     "Oikonomia focuses purely on maximizing agricultural surpluses, whereas chrematistics focuses on industrial manufacturing.",
+     "Oikonomia is the medieval practice of charging interest, while chrematistics is the ancient Greek prohibition on wealth accumulation."
     ],
     "topic": "Aristotelian Economics"
    },
    {
-    "id": "a8a75af18b0d4e97b6cd6aebc431f5c9",
-    "prompt": "What primary rationale did medieval church doctrine use to condemn the charging of interest on loans?",
+    "id": "3862b5ceac1545bc92367d19e3b9332e",
+    "prompt": "What institutional foundation of markets was established by Roman Law to protect owners from random state seizures and encourage long-term investment?",
     "options": [
-     "Time belongs exclusively to God, so charging interest was considered selling the passage of hours which no human can own.",
-     "Interest rates inherently violated the Malthusian trap by accelerating population growth exponentially.",
-     "Lenders failed to register their contracts with Roman law property registries, making the loans legally void.",
-     "Charging interest reduced the marginal utility of silver bullion below the threshold required for bullionism."
+     "The ban on interest",
+     "Private property rights",
+     "Strict guild protectionism",
+     "Mandeville's Fable of the Bees"
     ],
-    "topic": "Medieval Order"
+    "topic": "Institutional Foundations"
    },
    {
-    "id": "eeeec889b55c4665b82c8df716573cf4",
-    "prompt": "How did the Physiocrats view manufacturing compared to agriculture within their economic framework?",
+    "id": "28461cdfea5745479071b8c4dc766bf6",
+    "prompt": "What was the strategic logic behind the mercantilist policy of maintaining a 'Cheap Labor Base'?",
     "options": [
-     "Manufacturing was considered the only genuine source of bullion and state power.",
-     "Manufacturing was labeled 'sterile' shape-changing, whereas only agriculture yields a biological surplus.",
-     "Manufacturing was the primary driver of the demographic transition out of the Malthusian trap.",
-     "Manufacturing and agriculture contributed equally to the circulation of blood in the economic body."
+     "To maximize domestic consumer spending power and expand internal markets.",
+     "To encourage workers to transition into agricultural production and increase food growth.",
+     "To keep production wages low and exports competitive against foreign rivals.",
+     "To ensure that the Malthusian population ceiling would never be reached."
+    ],
+    "topic": "Mercantilism"
+   },
+   {
+    "id": "9a6ad260e466406ba2e132cd9141fcdf",
+    "prompt": "How did the French Physiocrats view manufacturing compared to agriculture?",
+    "options": [
+     "Manufacturing was considered the only true source of a biological surplus.",
+     "Manufacturing was viewed as 'sterile' shape-changing, whereas only agriculture yielded a true biological surplus.",
+     "Manufacturing and agriculture were seen as equally productive contributors to national bullion.",
+     "Manufacturing was heavily promoted through command-based Colbertism to replace farming."
     ],
     "topic": "French Enlightenment"
    },
    {
-    "id": "f5a3677ac6884440a656135b252ab95c",
-    "prompt": "What was a central mechanism of French Colbertism during the era of mercantilism?",
+    "id": "32f3fadb7a6242948dd9d01118665acb",
+    "prompt": "According to Marx's theory of surplus value, where does capitalist profit originate?",
     "options": [
-     "Decentralized price signals operating through voluntary merchant contracts across open markets",
-     "State bureaucrats dictating fabric colors, weave counts, and factory sizes using an army of inspectors",
-     "Parliament stripping the crown of power to confiscate land or invent taxes",
-     "The complete abolition of tariffs to maximize the flow of foreign goods and bullion"
-    ],
-    "topic": "Comparative Institutions"
-   },
-   {
-    "id": "3deb43fc9f2d4ebfb72fa731772b2634",
-    "prompt": "According to Karl Marx's theory of surplus value, where does capitalist profit originate?",
-    "options": [
-     "From the natural biological surplus generated exclusively by agricultural soil and seed yields",
-     "From subjective consumer marginal utility and rare diamond valuations",
-     "From unpaid labor time, where a laborer covers wages in a few hours but works significantly longer",
-     "From government deficit spending and public infrastructure projects designed to jump-start demand"
+     "From subjective marginal utility determined by the consumer",
+     "From the natural biological surplus of agricultural soil",
+     "From unpaid labor time extracted beyond the hours required to cover daily wages",
+     "From voluntary trade and price signals in competitive markets"
     ],
     "topic": "19th-Century Critique"
    }
   ],
   "answers": {
-   "28013d9c96dd48269e01f3eb0296dc0e": 0,
-   "a8a75af18b0d4e97b6cd6aebc431f5c9": 1,
-   "eeeec889b55c4665b82c8df716573cf4": 2,
-   "f5a3677ac6884440a656135b252ab95c": 3,
-   "3deb43fc9f2d4ebfb72fa731772b2634": 0
+   "a9ed0cf5f64e4c64b61755a5b5d3bb3b": 0,
+   "3862b5ceac1545bc92367d19e3b9332e": 1,
+   "28461cdfea5745479071b8c4dc766bf6": 2,
+   "9a6ad260e466406ba2e132cd9141fcdf": 3,
+   "32f3fadb7a6242948dd9d01118665acb": 0
   },
   "feedback": {
-   "score": 20.0,
-   "correct": 1,
+   "score": 60.0,
+   "correct": 3,
    "total": 5,
    "details": [
     {
-     "id": "28013d9c96dd48269e01f3eb0296dc0e",
-     "prompt": "According to Aristotelian economics, what distinguishes 'natural economy' (oikonomia) from 'unnatural' chrematistics?",
+     "id": "a9ed0cf5f64e4c64b61755a5b5d3bb3b",
+     "prompt": "According to Aristotle, how did he distinguish between 'oikonomia' and 'chrematistics'?",
      "topic": "Aristotelian Economics",
      "selected_index": 0,
      "correct_index": 0,
      "is_correct": true,
-     "explanation": "The text states that Oikonomia is producing goods to meet genuine human needs with natural and healthy limits, while chrematistics is making money from money through merchants."
+     "explanation": "Aristotle defined oikonomia as natural household management producing goods for genuine human needs, while chrematistics is unnatural money-making from money."
     },
     {
-     "id": "a8a75af18b0d4e97b6cd6aebc431f5c9",
-     "prompt": "What primary rationale did medieval church doctrine use to condemn the charging of interest on loans?",
-     "topic": "Medieval Order",
+     "id": "3862b5ceac1545bc92367d19e3b9332e",
+     "prompt": "What institutional foundation of markets was established by Roman Law to protect owners from random state seizures and encourage long-term investment?",
+     "topic": "Institutional Foundations",
      "selected_index": 1,
-     "correct_index": 0,
-     "is_correct": false,
-     "explanation": "The material notes that charging interest was condemned because time belongs exclusively to God, making it equivalent to selling the passage of hours no human can own."
-    },
-    {
-     "id": "eeeec889b55c4665b82c8df716573cf4",
-     "prompt": "How did the Physiocrats view manufacturing compared to agriculture within their economic framework?",
-     "topic": "French Enlightenment",
-     "selected_index": 2,
      "correct_index": 1,
-     "is_correct": false,
-     "explanation": "The Physiocrats believed that only agriculture yields a biological surplus, explicitly referring to manufacturing as 'sterile' shape-changing."
+     "is_correct": true,
+     "explanation": "Roman Law established private property rights, giving owners the absolute legal right to own, sell, and pass on property, which protected them from random state seizures."
     },
     {
-     "id": "f5a3677ac6884440a656135b252ab95c",
-     "prompt": "What was a central mechanism of French Colbertism during the era of mercantilism?",
-     "topic": "Comparative Institutions",
+     "id": "28461cdfea5745479071b8c4dc766bf6",
+     "prompt": "What was the strategic logic behind the mercantilist policy of maintaining a 'Cheap Labor Base'?",
+     "topic": "Mercantilism",
+     "selected_index": 2,
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "Mercantilism maintained a large, poor working population to keep production wages low, making exports competitive in international zero-sum trade battles."
+    },
+    {
+     "id": "9a6ad260e466406ba2e132cd9141fcdf",
+     "prompt": "How did the French Physiocrats view manufacturing compared to agriculture?",
+     "topic": "French Enlightenment",
      "selected_index": 3,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "Under French Colbertism (Command), state bureaucrats dictated fabric colors, weave counts, and factory sizes, and armies of state inspectors supervised production."
+     "explanation": "The Physiocrats believed that soil was the only true producer of a biological surplus, dismissing manufacturing as sterile shape-changing."
     },
     {
-     "id": "3deb43fc9f2d4ebfb72fa731772b2634",
-     "prompt": "According to Karl Marx's theory of surplus value, where does capitalist profit originate?",
+     "id": "32f3fadb7a6242948dd9d01118665acb",
+     "prompt": "According to Marx's theory of surplus value, where does capitalist profit originate?",
      "topic": "19th-Century Critique",
      "selected_index": 0,
      "correct_index": 2,
      "is_correct": false,
-     "explanation": "Marx argued that surplus value extraction occurs because profit comes from unpaid labor time (e.g., a laborer covers daily wages in 5 hours but works 12, with the capitalist pocketing the remainder)."
+     "explanation": "Marx argued that profit comes from unpaid labor time; for example, a worker covers daily wages in 5 hours but works 12, with the capitalist pocketing the remainder."
     }
    ],
-   "recommendation": "Review: 19th-Century Critique, Comparative Institutions, French Enlightenment, Medieval Order. Then retry.",
-   "next_level": "Intermediate"
+   "recommendation": "Review: 19th-Century Critique, French Enlightenment. Then retry.",
+   "next_level": "Advanced"
   },
-  "quiz_latency": 8.492782040964812,
-  "quiz_api_s": 8.491995415999554,
-  "quiz_tokens": 3315,
-  "eval_latency": 4.583306144922972e-05,
+  "quiz_latency": 7.244995250017382,
+  "quiz_api_s": 7.244320750003681,
+  "quiz_tokens": 3229,
+  "quiz_llm_calls": 1,
+  "eval_latency": 2.7082976885139942e-05,
   "attempts": 1,
   "errors": []
  },
@@ -498,56 +501,56 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately reflects the distinction between oikonomia and chrematistics as defined in the text."
+   "reason": "The question accurately reflects the distinction made in the text regarding Aristotelian economics."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "The question is straightforward and directly supported by the section on Roman Law."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly identifies the theological reasoning behind the medieval ban on interest."
+   "reason": "The question correctly identifies the strategic logic of mercantilism as described in the text."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly captures the Physiocratic view of manufacturing as 'sterile' versus the biological surplus of agriculture."
+   "reason": "The question captures the specific terminology used by the Physiocrats as presented in the material."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately contrasts Colbertism with market-based systems using specific examples from the text."
-  },
-  {
-   "grounded": 5,
-   "answer_correct": 5,
-   "clarity": 5,
-   "difficulty_match": 5,
-   "reason": "The question correctly identifies Marx's concept of surplus value as described in the provided material."
+   "reason": "The question accurately tests the understanding of Marx's theory of surplus value as defined in the excerpt."
   }
  ],
  "summary|W3-Microeconomics_ Demand, Supply 1.pptx|Beginner": {
-  "summary": "Here is a concise study summary of the core concepts, tailored for a beginner level:\n\n### Study Summary: Demand, Supply, Market Balance, and Firm Scale\n\n#### 1. Consumer Demand\n* **Effective Demand:** Wanting an item is not enough; demand only exists when you have both the **willingness** to buy and the **ability to pay**.\n* **The Law of Demand:** As an item's price goes down, buyers purchase more of it. As the price goes up, they buy less (an inverse relationship).\n* **Why Prices Change Buying Habits:**\n  * *Income Effect:* Cheaper goods leave you with more real purchasing power.\n  * *Substitution Effect:* Buyers switch from expensive items to cheaper alternatives.\n* **Shifting the Demand Curve:** Factors like consumer income, modern trends, and the prices of related goods (substitutes and complements) can shift the *entire* demand line left or right.\n\n#### 2. Price Elasticity (Sensitivity)\n* **Price Elasticity of Demand (PED):** Measures how strongly customers react when a company changes its prices (like a stretching rubber band).\n* **Elastic vs. Inelastic:**\n  * *Elastic (High Sensitivity):* Customers have many alternatives, so a small price hike causes sales to drop sharply (e.g., rival cafes).\n  * *Inelastic (Low Sensitivity):* Vital goods with few alternatives; price changes barely affect purchases (e.g., life-saving insulin or tap water).\n\n#### 3. Producer Supply\n* **The Law of Supply:** Driven by the profit motive, businesses supply *more* units when market prices rise, and *fewer* units when prices fall.\n* **Shifting the Supply Curve:** Changes in input costs (like wages or electricity), new technology, or the number of market rivals can shift the entire supply line.\n\n#### 4. Market Balance (Equilibrium)\n* **Equilibrium (Point E):** The exact point where **Quantity Demanded = Quantity Supplied**. Shelves are neither empty nor overflowing.\n* **Market Imbalances:**\n  * *Surplus (Price too high):* Excess inventory forces sellers to offer discounts.\n  * *Shortage (Price too low):* High buyer competition drives prices back up.\n\n#### 5. Firm Scale and Efficiency\n* **Short Run vs. Long Run:** In the short run, some inputs are fixed (like store space), leading to diminishing returns if you add too much labor. In the long run, *all* inputs can expand.\n* **Economies of Scale:** As a company expands its production scale, its average unit costs drop due to specialization, automation, and bulk purchasing discounts. \n* **Diseconomies of Scale:** If a firm grows *too* big, bureaucratic red tape and coordination drag can cause unit costs to rise again.",
-  "latency": 5.42047749995254,
-  "api_s": 5.420242459047586,
-  "tokens": 3437,
+  "summary": "Here is a concise study summary of the course material, tailored for a beginner student.\n\n---\n\n# Study Summary: Demand, Supply, Market Balance, and Firm Scale\n\n### 1. Consumer Demand\n* **Effective Demand:** Wanting a product is not enough; you must also have the *ability to pay* (purchasing power).\n* **The Law of Demand:** As a product's price goes down, buyers purchase more of it. As the price rises, they buy less (an inverse relationship).\n* **Why We Buy More When Prices Fall:**\n  * *Income Effect:* Lower prices leave you with extra cash, increasing your real purchasing power.\n  * *Substitution Effect:* Buyers switch from expensive items to cheaper alternatives.\n* **Shifting the Demand Curve:** Factors like changes in consumer income, local trends, or the prices of related goods (substitutes and complements) can shift the entire demand line.\n\n### 2. Price Elasticity (Sensitivity)\n* **Elasticity:** Measures how strongly consumers react when a price changes (like a stretching rubber band).\n  * **Elastic (High Sensitivity):** A small price change causes a massive change in sales because easy alternatives exist (e.g., swapping between rival cafes).\n  * **Inelastic (Low Sensitivity):** Price changes barely affect purchases because the item is essential and hard to replace (e.g., tap water or insulin).\n\n### 3. Producer Supply\n* **The Law of Supply:** Driven by the profit motive, businesses supply more units as the market price rises, and reduce output when prices fall (a direct relationship).\n* **Shifting the Supply Curve:** Changes in input costs (like wages or rent), new technology, or the number of competitors shift the entire supply line.\n\n### 4. Market Balance (Equilibrium)\n* **Equilibrium (Point E):** The exact point where *Quantity Demanded* equals *Quantity Supplied*. The market is in harmony, with no empty shelves or wasted stock.\n* **Imbalances:**\n  * *Surplus (Price too high):* Excess inventory forces sellers to offer discounts, pulling the price down.\n  * *Shortage (Price too low):* High demand and low supply cause buyers to compete, bidding the price back upward.\n\n### 5. Firm Scale and Efficiency\n* **Short Run vs. Long Run:** In the *short run*, at least one input is fixed (like store space), leading to crowding and diminishing returns. In the *long run*, all inputs can be expanded.\n* **Economies of Scale (Falling Unit Costs):** As a company expands its production scale, average costs drop due to worker specialization, heavy automation, and bulk purchasing discounts. \n* **Diseconomies of Scale:** If a company grows *too* big, bureaucracy, communication loss, and coordination drag can cause unit costs to rise again.",
+  "latency": 5.567104917019606,
+  "api_s": 5.566868958063424,
+  "tokens": 3442,
   "attempts": 1
  },
  "summary|W3-Microeconomics_ Demand, Supply 1.pptx|Intermediate": {
-  "summary": "Here is a concise study summary of the core concepts, adapted for an intermediate-level student.\n\n---\n\n# Study Summary: Demand, Supply, Market Balance, and Firm Scale\n\n### 1. Consumer Demand\n*   **Effective Demand:** Economic demand requires both *willingness* (desire) and *ability to pay* (purchasing power). \n*   **The Law of Demand:** An inverse relationship exists between price and quantity demanded: as prices fall, buyers purchase more (and vice versa).\n*   **Why Demand Slopes Downward:**\n    *   *Income Effect:* Lower prices increase your real purchasing power, leaving you with extra cash.\n    *   *Substitution Effect:* Consumers replace relatively more expensive items with cheaper alternatives.\n*   **Shifting the Demand Curve:** Factors other than price—such as consumer income, modern trends, and the prices of related goods (substitutes and complements)—shift the entire demand curve left or right.\n\n### 2. Price Elasticity (Sensitivity)\n*   **Price Elasticity of Demand (PED):** Measures how strongly consumers react when prices change (the ratio of percentage change in quantity to percentage change in price).\n*   **Elastic vs. Inelastic:** \n    *   *Elastic:* High sensitivity; easy alternatives exist (e.g., switching between rival cafes), causing sales to drop sharply when prices rise.\n    *   *Inelastic:* Low sensitivity; vital goods with no close substitutes (e.g., life-saving insulin, tap water), where price jumps cause tiny changes in consumption.\n*   **Exceptions:** *Veblen Goods* (luxuries where high prices signal prestige) and *Giffen Goods* (essential survival staples consumed more intensely when prices rise).\n\n### 3. Producer Supply\n*   **The Law of Supply:** Driven by the profit motive, a direct relationship exists between price and supply: as market prices rise, businesses supply more units.\n*   **Shifting the Supply Curve:** Changes in input costs (wages, rent), technological breakthroughs (automation), or the number of market rivals shift the entire supply line.\n\n### 4. Market Balance (Equilibrium)\n*   **Equilibrium (Point E):** The price point where *Quantity Demanded = Quantity Supplied*. Shelves are balanced with no unsold stock or long lines.\n*   **Market Imbalances:**\n    *   *Surplus (Price too high):* Excess inventory forces sellers to offer discounts, pulling prices down.\n    *   *Shortage (Price too low):* High competition among buyers bids prices back upward.\n*   **Market Shocks:** Demand surges (e.g., heatwaves driving up AC sales) and supply freezes (e.g., weather destroying crop yields) shift curves and alter market prices.\n\n### 5. Firm Scale & Production Horizons\n*   **Short Run vs. Long Run:** In the short run, at least one input is fixed, leading to *diminishing returns* if variable labor is over-added. In the long run, all factors can be modified.\n*   **Three Phases of Long-Run Average Cost (AC):**\n    1.  *Economies of Scale:* Unit costs drop as the firm expands through specialization, automation, and bulk purchasing.\n    2.  *Minimum Efficient Scale (MES):* The optimal dip where the firm achieves peak production cost efficiency.\n    3.  *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape and coordination drag.\n*   **Internal vs. External Economies:** Internal cost reductions happen inside a single company (e.g., bulk volume discounts), while external economies occur when an entire industry clusters geographically (e.g., Silicon Valley).",
-  "latency": 6.339537624968216,
-  "api_s": 6.3388408329337835,
-  "tokens": 3621,
+  "summary": "Here is a concise study summary of the lecture material, tailored for an intermediate student level:\n\n# Study Summary: Demand, Supply, Market Balance, and Firm Scale\n\n## Key Concepts\n\n### 1. Consumer Demand & Elasticity\n*   **Effective Demand:** True economic demand requires both *willingness* to buy and the *ability to pay* (purchasing power).\n*   **The Law of Demand:** An inverse relationship exists between price and quantity demanded. As prices fall, buyers purchase more, driven by two forces:\n    *   *The Income Effect:* Lower prices increase real purchasing power.\n    *   *The Substitution Effect:* Buyers swap expensive items for cheaper alternatives.\n*   **Shifts vs. Movement:** Changes in price cause movement *along* the demand curve. Changes in external factors (income, tastes, or prices of related goods like *substitutes* and *complements*) shift the *entire* curve.\n*   **Price Elasticity of Demand (PED):** Measures how sensitive buyers are to price changes (the ratio of percentage change in quantity to percentage change in price). \n    *   *Elastic:* High sensitivity (easy to find alternatives).\n    *   *Inelastic:* Low sensitivity (vital goods like insulin or water).\n*   **Exceptions:** *Veblen goods* (luxury items bought for prestige where high prices increase demand) and *Giffen goods* (essential survival staples).\n\n### 2. Producer Supply\n*   **The Law of Supply:** A direct relationship exists between price and supply. Higher market prices incentivize businesses to produce and supply more units.\n*   **Shifts in Supply:** Changes in input costs, technology, or the number of rival firms shift the entire supply curve (e.g., automation reduces costs and shifts supply to the right).\n\n### 3. Market Balance (Equilibrium)\n*   **Equilibrium (Point E):** Occurs where Quantity Demanded equals Quantity Supplied. \n*   **Imbalances:**\n    *   *Surplus (Price too high):* Inventory exceeds demand; sellers lower prices.\n    *   *Shortage (Price too low):* Demand exceeds supply; buyers bid prices upward.\n*   **Market Shocks:** External events (like heatwaves shifting demand or freezes shrinking supply) alter the equilibrium price and quantity.\n\n### 4. Firm Scale & Production Horizons\n*   **Short Run vs. Long Run:** In the short run, at least one input is fixed, leading to *diminishing returns* as variable inputs (like labor) are added. In the long run, all factors can be scaled.\n*   **Long-Run Average Cost (LRAC) Phases:**\n    1.  *Economies of Scale:* Unit costs drop due to specialization, automation, and bulk purchasing.\n    2.  *Minimum Efficient Scale (MES):* The optimal plant size where unit costs are minimized.\n    3.  *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape and communication breakdowns.\n*   **Economies Types:** *Internal economies* stem from a single firm's scale decisions, while *external economies* arise when an entire industry clusters in one geographic region.",
+  "latency": 5.42676499998197,
+  "api_s": 5.426288167014718,
+  "tokens": 3512,
   "attempts": 1
  },
  "summary|W3-Microeconomics_ Demand, Supply 1.pptx|Advanced": {
-  "summary": "Here is your advanced study summary based strictly on the provided course material.\n\n# Principles of Economics: Study Summary (Advanced Level)\n\n## 1. Consumer Demand & Price Elasticity\n*   **Effective Demand:** Desire alone is insufficient; demand requires both willingness to buy and the financial ability to pay.\n*   **Law of Demand:** An inverse relationship exists between price and quantity demanded. \n*   **Drivers of Demand Change:** \n    *   *Income Effect:* Lower prices expand real purchasing power.\n    *   *Substitution Effect:* Consumers naturally switch from relatively expensive alternatives to cheaper options.\n*   **Curve Shifts vs. Movements:** A change in price results in a *movement along* the demand curve. Non-price factors—such as consumer income, tastes, and the prices of related goods (substitutes and complements)—*shift the entire curve*.\n*   **Price Elasticity of Demand (PED):** Measures consumer sensitivity to price changes (the ratio of percentage change in quantity demanded to percentage change in price). Goods with easy alternatives are *elastic*, while vital goods (e.g., insulin) are *inelastic*.\n*   **Exceptions:** *Veblen goods* (high prices signal luxury and prestige) and *Giffen goods* (extreme survival staples where higher prices force increased consumption due to budget constraints).\n\n## 2. Producer Supply & Market Equilibrium\n*   **Law of Supply:** A direct relationship exists where higher market prices incentivize businesses to supply more units.\n*   **Curve Shifts:** Changes in input costs, technology, or the number of market rivals shift the entire supply curve.\n*   **Market Equilibrium (Point E):** Occurs where quantity demanded equals quantity supplied.\n    *   *Surplus:* Price set too high, leading to unsold stock and price corrections via discounts.\n    *   *Shortage:* Price set too low, leading to long lines and buyers bidding prices upward.\n*   **Market Shocks:** Demand surges (e.g., heatwaves driving up AC sales) shift demand right (higher price/volume), while supply freezes (e.g., agricultural supply contractions) contract supply left and spike prices.\n\n## 3. Firm Scale & Long-Run Production Costs\n*   **Production Horizons:** \n    *   *Short Run:* At least one input is fixed, leading to *diminishing returns* as variable inputs (like labor) are added.\n    *   *Long Run:* All production factors are variable, allowing firms to choose an optimal operational scale.\n*   **Long-Run Average Cost (LRAC) Phases:**\n    1.  *Economies of Scale:* Unit costs drop due to specialization, automation, and bulk purchasing.\n    2.  *Minimum Efficient Scale (MES):* The optimal dip representing peak production efficiency and lowest unit cost.\n    3.  *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape, communication loss, and coordination drag.\n*   **Scale Economies Classification:** \n    *   *Internal Economies:* Cost reductions achieved strictly inside the firm through strategic management and purchasing scale.\n    *   *External Economies:* Cost advantages gained when an entire industry clusters in a single geographic region (shared infrastructure and talent pools).",
-  "latency": 10.329354875022545,
-  "api_s": 10.328930832911283,
-  "tokens": 3518,
+  "summary": "Here is a concise, advanced-level study summary based on the provided material:\n\n# Principles of Economics: Study Summary\n\n## Key Concepts\n\n### 1. Consumer Demand & Elasticity\n* **Effective Demand:** Requires both the willingness to buy *and* the ability to pay (purchasing power). Desire alone does not constitute economic demand.\n* **Law of Demand:** An inverse relationship exists between price and quantity demanded. Driven by the **Income Effect** (changes in real purchasing power) and the **Substitution Effect** (replacing relative goods).\n* **Demand Shifts vs. Movements:** A change in price causes a *movement along* the demand curve. Non-price factors (income, tastes, and prices of related goods like **substitutes** and **complements**) shift the *entire* curve.\n* **Price Elasticity of Demand (PED):** Measures consumer sensitivity to price changes. \n  * *Elastic:* High sensitivity, easy substitutes (e.g., cafe coffee).\n  * *Inelastic:* Low sensitivity, vital goods with no substitutes (e.g., insulin).\n* **Exceptions:** *Veblen Goods* (high price signals prestige) and *Giffen Goods* (inferior survival staples consumed more as prices rise).\n\n### 2. Producer Supply & Market Equilibrium\n* **Law of Supply:** A direct relationship where higher market prices incentivize higher output, creating an upward-sloping supply curve. \n* **Supply Shifts:** Driven by input costs, new technology, and the number of market rivals.\n* **Market Equilibrium (Point E):** The price where Quantity Demanded equals Quantity Supplied.\n  * *Surplus (Price too high):* Excess inventory forces sellers to discount prices.\n  * *Shortage (Price too low):* High competition among buyers drives prices upward.\n* **Market Shocks:** Demand surges raise price and volume; supply freezes (like agricultural crop failures) restrict supply and spike prices.\n\n### 3. Firm Scale and Production Costs\n* **Production Horizons:** \n  * *Short Run:* At least one input is fixed, leading to *diminishing returns* as variable inputs (e.g., labor) are added.\n  * *Long Run:* All factors of production are flexible.\n* **Long-Run Average Cost (LRAC) Phases:**\n  * *Economies of Scale:* Unit costs drop due to specialization, automation, and bulk purchasing.\n  * *Minimum Efficient Scale (MES):* The optimal plant size achieving the lowest unit cost.\n  * *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape, communication loss, and coordination drag.\n* **Economies Classification:** *Internal economies* stem from a single firm's expansion and management decisions; *external economies* arise from geographic industry clustering (e.g., Silicon Valley).",
+  "latency": 4.1243695000885054,
+  "api_s": 4.123926041997038,
+  "tokens": 3435,
   "attempts": 1
  },
  "judge_summary|W3-Microeconomics_ Demand, Supply 1.pptx": [
@@ -555,144 +558,145 @@
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary is highly accurate, covers all core themes, and uses accessible language perfectly suited for a beginner."
+   "reason": "The summary is highly accurate, covers all core themes, and uses accessible language and clear bullet points perfect for a beginner."
   },
   {
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary maintains high fidelity to the text while incorporating slightly more technical terminology appropriate for an intermediate student."
+   "reason": "The summary maintains high fidelity to the text while introducing more technical terminology (e.g., LRAC, MES) appropriate for an intermediate student."
   },
   {
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary is concise, professional, and synthesizes the material effectively for an advanced learner without adding external information."
+   "reason": "The summary is concise and professional, effectively synthesizing the lecture into a high-level overview suitable for an advanced student."
   }
  ],
  "quiz|W3-Microeconomics_ Demand, Supply 1.pptx|Beginner": {
   "quiz": [
    {
-    "id": "96655fbd6b6540b89ae795c2005f6335",
-    "prompt": "According to the course material, what two factors must come together at the same time for effective demand to exist?",
+    "id": "d8fd1073b62341258b7fb79f2884d6a1",
+    "prompt": "According to the course material, what two factors must come together simultaneously for 'effective demand' to exist?",
     "options": [
      "A simple daily desire and the ability to pay",
-     "A high market price and a production surplus",
      "Willingness to buy and ability to pay",
-     "Consumer income and producer technology"
+     "Low market prices and high consumer income",
+     "High product quality and aggressive advertising"
     ],
     "topic": "Consumer Demand"
    },
    {
-    "id": "b1178ed190ed4c18a58b767e20e751a0",
-    "prompt": "What does the Law of Demand state about the inverse relationship between price and quantity bought?",
+    "id": "c2608bae67204b149a7f90f205df583b",
+    "prompt": "What economic concept explains why a decrease in the price of apples leaves extra cash in your pocket, effectively expanding your purchasing power?",
     "options": [
-     "When price goes down, quantity bought goes down.",
-     "When price goes up, buyers buy more.",
-     "When price goes down, quantity bought goes up.",
-     "When price stays the same, quantity bought fluctuates."
+     "The Substitution Effect",
+     "The Income Effect",
+     "Price Elasticity of Demand",
+     "Economies of Scale"
     ],
-    "topic": "Consumer Demand"
+    "topic": "Consumer Psychology"
    },
    {
-    "id": "9e0db60df17548a3bf2946197812b74c",
-    "prompt": "Which of the following describes 'Complements' according to the interconnected markets section?",
+    "id": "73f34716d4a34af4a9c5dde6e98434c4",
+    "prompt": "If the price of coffee doubles and morning commuters switch to drinking tea, how are coffee and tea classified in economics?",
     "options": [
-     "Goods that can replace each other in daily life, such as tea and coffee",
-     "Goods used together, such as cars and gasoline",
-     "Goods whose demand falls when consumer income increases",
-     "Goods whose high prices signal exclusivity and elite social status"
+     "Complements",
+     "Giffen Goods",
+     "Substitutes",
+     "Veblen Goods"
     ],
     "topic": "Interconnected Markets"
    },
    {
-    "id": "ad920cdc3ea74d2ab25127bb553cce42",
-    "prompt": "What occurs at Point E (Market Equilibrium)?",
+    "id": "aaf4b30ee5474873b2870e7f2c75fbcb",
+    "prompt": "What occurs in a marketplace when the price of a product is set too high above Equilibrium Point E?",
     "options": [
-     "Quantity Demanded is greater than Quantity Supplied, creating a shortage.",
-     "Quantity Demanded is less than Quantity Supplied, creating a surplus.",
-     "Quantity Demanded equals Quantity Supplied, and shelves are neither empty nor overflowing.",
-     "Producers set the price as high as possible regardless of buyer plans."
+     "A shortage",
+     "A surplus",
+     "An increase in demand",
+     "Diminishing returns"
     ],
     "topic": "Market Balance"
    },
    {
-    "id": "eb41921f52244ae7923f4b38a47ba307",
-    "prompt": "Which of the following is listed as a reason for Economies of Scale causing unit manufacturing costs to drop?",
+    "id": "b998c161979b4f5a82274f61156e399f",
+    "prompt": "Which of the following is listed as a reason why unit manufacturing costs drop during the 'Economies of Scale' phase?",
     "options": [
-     "Bureaucratic red tape and multi-layer approvals",
-     "Specialization, automation, and bulk purchasing",
-     "Fixed short-run production inputs and crowded baristas",
-     "High market prices and Giffen goods behavior"
+     "Bureaucratic red tape multiplies",
+     "Multi-layer approvals cause delays",
+     "Bulk purchasing provides volume discounts on input prices",
+     "Management overhead raises costs"
     ],
     "topic": "Firm Scale & Efficiency"
    }
   ],
   "answers": {
-   "96655fbd6b6540b89ae795c2005f6335": 0,
-   "b1178ed190ed4c18a58b767e20e751a0": 1,
-   "9e0db60df17548a3bf2946197812b74c": 2,
-   "ad920cdc3ea74d2ab25127bb553cce42": 3,
-   "eb41921f52244ae7923f4b38a47ba307": 0
+   "d8fd1073b62341258b7fb79f2884d6a1": 0,
+   "c2608bae67204b149a7f90f205df583b": 1,
+   "73f34716d4a34af4a9c5dde6e98434c4": 2,
+   "aaf4b30ee5474873b2870e7f2c75fbcb": 3,
+   "b998c161979b4f5a82274f61156e399f": 0
   },
   "feedback": {
-   "score": 0.0,
-   "correct": 0,
+   "score": 40.0,
+   "correct": 2,
    "total": 5,
    "details": [
     {
-     "id": "96655fbd6b6540b89ae795c2005f6335",
-     "prompt": "According to the course material, what two factors must come together at the same time for effective demand to exist?",
+     "id": "d8fd1073b62341258b7fb79f2884d6a1",
+     "prompt": "According to the course material, what two factors must come together simultaneously for 'effective demand' to exist?",
      "topic": "Consumer Demand",
      "selected_index": 0,
-     "correct_index": 2,
+     "correct_index": 1,
      "is_correct": false,
-     "explanation": "The text explicitly states that 'Demand exists only when two factors come together at the same time: • Willingness: You genuinely want to own the product. • Ability to Pay: You have the purchasing power right now.'"
+     "explanation": "The material states that effective demand exists only when willingness (you genuinely want to own the product) and ability to pay (you have purchasing power right now) come together at the same time."
     },
     {
-     "id": "b1178ed190ed4c18a58b767e20e751a0",
-     "prompt": "What does the Law of Demand state about the inverse relationship between price and quantity bought?",
-     "topic": "Consumer Demand",
+     "id": "c2608bae67204b149a7f90f205df583b",
+     "prompt": "What economic concept explains why a decrease in the price of apples leaves extra cash in your pocket, effectively expanding your purchasing power?",
+     "topic": "Consumer Psychology",
      "selected_index": 1,
-     "correct_index": 2,
-     "is_correct": false,
-     "explanation": "The material defines the inverse relationship under the Law of Demand: 'When price goes down, quantity bought goes up. When price rises, buyers buy less.'"
+     "correct_index": 1,
+     "is_correct": true,
+     "explanation": "The text notes under 'Consumer Psychology' that the Income Effect occurs when your salary stays the same, but lower prices leave extra cash in your pocket, expanding your real purchasing power."
     },
     {
-     "id": "9e0db60df17548a3bf2946197812b74c",
-     "prompt": "Which of the following describes 'Complements' according to the interconnected markets section?",
+     "id": "73f34716d4a34af4a9c5dde6e98434c4",
+     "prompt": "If the price of coffee doubles and morning commuters switch to drinking tea, how are coffee and tea classified in economics?",
      "topic": "Interconnected Markets",
      "selected_index": 2,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "The lecture material defines Complements as 'Goods used together, such as cars and gasoline, or printers and ink cartridges.'"
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "The material defines substitutes as goods that can replace each other in daily life, explicitly giving tea and coffee as an example where a price increase in one leads buyers to switch to the other."
     },
     {
-     "id": "ad920cdc3ea74d2ab25127bb553cce42",
-     "prompt": "What occurs at Point E (Market Equilibrium)?",
+     "id": "aaf4b30ee5474873b2870e7f2c75fbcb",
+     "prompt": "What occurs in a marketplace when the price of a product is set too high above Equilibrium Point E?",
      "topic": "Market Balance",
      "selected_index": 3,
-     "correct_index": 2,
-     "is_correct": false,
-     "explanation": "Point E is defined as perfect harmony where 'Quantity Demanded = Quantity Supplied' and 'Shelves are neither empty nor overflowing with unsold stock.'"
-    },
-    {
-     "id": "eb41921f52244ae7923f4b38a47ba307",
-     "prompt": "Which of the following is listed as a reason for Economies of Scale causing unit manufacturing costs to drop?",
-     "topic": "Firm Scale & Efficiency",
-     "selected_index": 0,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "Under Economies of Scale, the material lists: 'Specialization: Focused tasks increase worker speed. Automation: Large machines lower per-unit cost. Bulk Purchasing: Volume discounts reduce input prices.'"
+     "explanation": "The text explains under 'Market Imbalance' that when a price is set too high, sellers deliver full warehouse boxes, but shoppers refuse to pay expensive prices, resulting in a surplus."
+    },
+    {
+     "id": "b998c161979b4f5a82274f61156e399f",
+     "prompt": "Which of the following is listed as a reason why unit manufacturing costs drop during the 'Economies of Scale' phase?",
+     "topic": "Firm Scale & Efficiency",
+     "selected_index": 0,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "The material lists bulk purchasing (volume discounts reduce input prices), specialization, and automation under the falling stage of Economies of Scale."
     }
    ],
-   "recommendation": "Review: Consumer Demand, Firm Scale & Efficiency, Interconnected Markets, Market Balance. Then retry.",
+   "recommendation": "Review: Consumer Demand, Firm Scale & Efficiency, Market Balance. Then retry.",
    "next_level": "Beginner"
   },
-  "quiz_latency": 2.3804132090881467,
-  "quiz_api_s": 2.3798902499256656,
-  "quiz_tokens": 3634,
-  "eval_latency": 4.3958076275885105e-05,
+  "quiz_latency": 2.658069707918912,
+  "quiz_api_s": 2.657506041927263,
+  "quiz_tokens": 3568,
+  "quiz_llm_calls": 1,
+  "eval_latency": 5.233404226601124e-05,
   "attempts": 1,
   "errors": []
  },
@@ -702,101 +706,101 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question directly references the definition of effective demand provided in Part 1."
+   "reason": "The question directly references the definition of effective demand provided in Part 1 of the lecture."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately reflects the core principle of the Law of Demand as stated in the text."
+   "reason": "The question accurately identifies the Income Effect as described in the Consumer Psychology section."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly identifies the definition of complements provided in the Interconnected Markets section."
+   "reason": "The question uses the exact example provided in the lecture to test the concept of substitutes."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question clearly defines the concept of Market Equilibrium as described in Part 4."
+   "reason": "The question correctly identifies the market outcome of a price set above equilibrium as defined in the Market Imbalance section."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately lists the factors of Economies of Scale as outlined in the Firm Scale & Efficiency section."
+   "reason": "The question correctly distinguishes between economies of scale and diseconomies of scale based on the provided list."
   }
  ],
  "quiz|W3-Microeconomics_ Demand, Supply 1.pptx|Intermediate": {
   "quiz": [
    {
-    "id": "69fe9dd46d444defbce4c8a79e974ca8",
-    "prompt": "According to the lecture material, what two specific factors must come together simultaneously for economic demand to exist?",
+    "id": "cddeb43126c14fc6af767efe9e9fedf0",
+    "prompt": "According to the lecture material, what two factors must come together simultaneously for effective demand to exist?",
     "options": [
-     "A Simple Daily Desire and Ability to Pay",
-     "Production Capacity and Government Approval",
-     "Market Surplus and Price Discounts",
-     "Bulk Purchasing and Veblen Status"
+     "A simple daily desire and the ability to pay",
+     "Willingness and ability to pay",
+     "Market price and quantity supplied",
+     "Consumer income and product trends"
     ],
     "topic": "Consumer Demand"
    },
    {
-    "id": "fdb6faad48884571a41e011245e66942",
-    "prompt": "Which of the following describes why the demand curve slopes downward?",
+    "id": "7e4574b3f0ba44dd875b3cd3012283af",
+    "prompt": "What happens to a demand curve when medical researchers publish a study proving that eating two apples a day stops seasonal illnesses, assuming the price of apples has not changed?",
     "options": [
-     "The Income Effect and the Substitution Effect",
-     "Economies of Scale and Diminishing Returns",
-     "Parkinson's Law and the Minimum Efficient Scale",
-     "King's Law and Market Imbalance"
+     "It causes a movement downward along the existing curve.",
+     "It causes a movement upward along the existing curve.",
+     "It shifts the entire demand curve outward to the right.",
+     "It shifts the entire demand curve inward to the left."
     ],
-    "topic": "Consumer Psychology"
+    "topic": "Shifting the Demand Curve"
    },
    {
-    "id": "544c3fc9096e4990ac410f749674a640",
-    "prompt": "What happens in a market when the price is set too high above equilibrium?",
+    "id": "4e3ee8c081174cad9c53ea5a7fc537dc",
+    "prompt": "Which of the following describes a Giffen Good according to the text?",
     "options": [
-     "A shortage occurs, and buyers compete to bid prices upward.",
-     "A surplus occurs, and sellers offer discounts to clear warehouse inventory.",
-     "The entire demand line shifts permanently to the left.",
-     "Diminishing returns cause unit manufacturing costs to rise."
+     "Luxury timepieces and designer handbags whose high prices signal exclusivity.",
+     "Life-saving insulin, tap water, or basic cooking salt.",
+     "Basic potatoes or plain rice during extreme poverty where rising staple prices force families to buy more of them to avoid starvation.",
+     "Instant noodles and multi-stop buses that people abandon as they earn more money."
     ],
-    "topic": "Market Balance"
+    "topic": "Curious Exceptions"
    },
    {
-    "id": "e7556edaf4974104b28df2088fbb1f07",
-    "prompt": "What economic phenomenon occurs in the short run when adding variable labor behind a fixed store space leads to overcrowded conditions and each additional worker adds fewer cups?",
+    "id": "8e39d1de77c14203a4a63f063c80d7c8",
+    "prompt": "What market condition occurs when the price is set too high above Equilibrium Point E?",
     "options": [
-     "External Economies of Scale",
-     "Diminishing Returns",
-     "The Veblen Effect",
-     "Bulk Purchasing Discounts"
+     "A shortage, because producers cannot profitably make enough products.",
+     "A surplus, because sellers deliver full warehouse boxes but shoppers refuse to pay expensive prices.",
+     "Perfect harmony, where quantity demanded equals quantity supplied.",
+     "A market shock, driven by an immediate surge in consumer demand."
     ],
-    "topic": "Production Horizons"
+    "topic": "Market Imbalance"
    },
    {
-    "id": "668e4cb30d0a4a2d8eee11c744f3db23",
-    "prompt": "Which of the following is cited as a reason for Economies of Scale causing unit manufacturing costs to drop as a firm expands?",
+    "id": "347d550fb36f4fd39a5940c38ab56947",
+    "prompt": "During the falling stage of long-run average cost, what factors contribute to Economies of Scale?",
     "options": [
-     "Bureaucratic red tape multiplying across layers of management",
-     "Communication loss and multi-layer approval delays",
-     "Specialization, automation, and bulk purchasing discounts",
-     "Severe winter freezes destroying crop harvests"
+     "Bureaucratic red tape, multi-layer approvals, and coordination drag.",
+     "Fixed production inputs, crowded workspaces, and diminishing returns.",
+     "Specialization, automation, and bulk purchasing.",
+     "Severe winter freezes, agricultural price spikes, and supply freezes."
     ],
     "topic": "Firm Scale & Efficiency"
    }
   ],
   "answers": {
-   "69fe9dd46d444defbce4c8a79e974ca8": 0,
-   "fdb6faad48884571a41e011245e66942": 1,
-   "544c3fc9096e4990ac410f749674a640": 2,
-   "e7556edaf4974104b28df2088fbb1f07": 3,
-   "668e4cb30d0a4a2d8eee11c744f3db23": 0
+   "cddeb43126c14fc6af767efe9e9fedf0": 0,
+   "7e4574b3f0ba44dd875b3cd3012283af": 1,
+   "4e3ee8c081174cad9c53ea5a7fc537dc": 2,
+   "8e39d1de77c14203a4a63f063c80d7c8": 3,
+   "347d550fb36f4fd39a5940c38ab56947": 0
   },
   "feedback": {
    "score": 20.0,
@@ -804,58 +808,59 @@
    "total": 5,
    "details": [
     {
-     "id": "69fe9dd46d444defbce4c8a79e974ca8",
-     "prompt": "According to the lecture material, what two specific factors must come together simultaneously for economic demand to exist?",
+     "id": "cddeb43126c14fc6af767efe9e9fedf0",
+     "prompt": "According to the lecture material, what two factors must come together simultaneously for effective demand to exist?",
      "topic": "Consumer Demand",
      "selected_index": 0,
-     "correct_index": 0,
-     "is_correct": true,
-     "explanation": "The text states that demand exists only when two factors come together: a simple daily desire (willingness) and the ability to pay (purchasing power right now)."
-    },
-    {
-     "id": "fdb6faad48884571a41e011245e66942",
-     "prompt": "Which of the following describes why the demand curve slopes downward?",
-     "topic": "Consumer Psychology",
-     "selected_index": 1,
-     "correct_index": 0,
-     "is_correct": false,
-     "explanation": "The lecture explains that we buy more when prices fall due to the Income Effect (real purchasing power expands) and the Substitution Effect (replacing expensive alternatives with cheaper ones)."
-    },
-    {
-     "id": "544c3fc9096e4990ac410f749674a640",
-     "prompt": "What happens in a market when the price is set too high above equilibrium?",
-     "topic": "Market Balance",
-     "selected_index": 2,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "The text notes that when the price is set too high, a surplus occurs because sellers deliver full warehouse boxes but shoppers refuse to pay expensive prices, leading sellers to offer discounts."
+     "explanation": "The text states that demand exists only when two factors come together: willingness (you genuinely want to own the product) and ability to pay (you have the purchasing power right now)."
     },
     {
-     "id": "e7556edaf4974104b28df2088fbb1f07",
-     "prompt": "What economic phenomenon occurs in the short run when adding variable labor behind a fixed store space leads to overcrowded conditions and each additional worker adds fewer cups?",
-     "topic": "Production Horizons",
+     "id": "7e4574b3f0ba44dd875b3cd3012283af",
+     "prompt": "What happens to a demand curve when medical researchers publish a study proving that eating two apples a day stops seasonal illnesses, assuming the price of apples has not changed?",
+     "topic": "Shifting the Demand Curve",
+     "selected_index": 1,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "The text explains that health awareness and consumer tastes change buyers' desire for apples at every price point, shifting the entire curve outward to the right when the price did not change first."
+    },
+    {
+     "id": "4e3ee8c081174cad9c53ea5a7fc537dc",
+     "prompt": "Which of the following describes a Giffen Good according to the text?",
+     "topic": "Curious Exceptions",
+     "selected_index": 2,
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "The material defines Giffen Goods as basic potatoes or plain rice during extreme poverty, where families spend all remaining money buying more basic staples if their prices rise to avoid starvation."
+    },
+    {
+     "id": "8e39d1de77c14203a4a63f063c80d7c8",
+     "prompt": "What market condition occurs when the price is set too high above Equilibrium Point E?",
+     "topic": "Market Imbalance",
      "selected_index": 3,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "The material explains that in the short run where inputs like floor space are fixed, adding too many baristas causes them to bump into each other, resulting in diminishing returns where each additional barista adds fewer cups."
+     "explanation": "The material states that when the price is set too high, a surplus occurs because sellers deliver full warehouse boxes, but shoppers refuse to pay expensive prices."
     },
     {
-     "id": "668e4cb30d0a4a2d8eee11c744f3db23",
-     "prompt": "Which of the following is cited as a reason for Economies of Scale causing unit manufacturing costs to drop as a firm expands?",
+     "id": "347d550fb36f4fd39a5940c38ab56947",
+     "prompt": "During the falling stage of long-run average cost, what factors contribute to Economies of Scale?",
      "topic": "Firm Scale & Efficiency",
      "selected_index": 0,
      "correct_index": 2,
      "is_correct": false,
-     "explanation": "The lecture details that the falling stage of unit cost (Economies of Scale) is driven by specialization (focused tasks), automation (large machines), and bulk purchasing (volume discounts)."
+     "explanation": "The text lists specialization (focused tasks increase worker speed), automation (large machines lower per-unit cost), and bulk purchasing (volume discounts reduce input prices) as the drivers of economies of scale."
     }
    ],
-   "recommendation": "Review: Consumer Psychology, Firm Scale & Efficiency, Market Balance, Production Horizons. Then retry.",
+   "recommendation": "Review: Consumer Demand, Firm Scale & Efficiency, Market Imbalance, Shifting the Demand Curve. Then retry.",
    "next_level": "Beginner"
   },
-  "quiz_latency": 9.47059675003402,
-  "quiz_api_s": 9.470103250001557,
-  "quiz_tokens": 3610,
-  "eval_latency": 2.950010821223259e-05,
+  "quiz_latency": 4.706678834045306,
+  "quiz_api_s": 4.706049875007011,
+  "quiz_tokens": 3680,
+  "quiz_llm_calls": 1,
+  "eval_latency": 4.5915949158370495e-05,
   "attempts": 1,
   "errors": []
  },
@@ -864,161 +869,162 @@
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
-   "difficulty_match": 5,
-   "reason": "The question directly references the 'Consumer Mindset' section and is perfectly aligned with the text."
+   "difficulty_match": 4,
+   "reason": "The question directly references the definition of effective demand provided in Part 1."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 4,
+   "reason": "The question uses the exact scenario provided in the lecture material to test understanding of curve shifts."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately identifies the two psychological drivers of the downward-sloping demand curve mentioned in the text."
+   "reason": "The question accurately distinguishes between Veblen and Giffen goods as defined in the text."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
-   "difficulty_match": 5,
-   "reason": "The question correctly tests the understanding of market imbalance and the correction mechanism described in the lecture."
+   "difficulty_match": 4,
+   "reason": "The question clearly tests the concept of market imbalance and the resulting surplus."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
-   "difficulty_match": 5,
-   "reason": "The question clearly describes the scenario provided in the 'Short Run' section of the lecture."
-  },
-  {
-   "grounded": 5,
-   "answer_correct": 5,
-   "clarity": 5,
-   "difficulty_match": 5,
-   "reason": "The question accurately lists the factors of economies of scale as defined in the 'Firm Scale & Efficiency' section."
+   "difficulty_match": 4,
+   "reason": "The question correctly identifies the drivers of economies of scale as listed in the lecture."
   }
  ],
  "quiz|W3-Microeconomics_ Demand, Supply 1.pptx|Advanced": {
   "quiz": [
    {
-    "id": "468cda1a152f4045bc630cc28e198d2c",
-    "prompt": "According to the course material, effective demand requires two specific factors to come together at the same time. What are they?",
+    "id": "18fabbf60444412a8efd60b4bd489643",
+    "prompt": "According to the course material, effective demand requires which two simultaneous factors?",
     "options": [
-     "A simple daily desire and the advice of peers",
-     "Willingness to buy and ability to pay (purchasing power)",
-     "High market prices and strict government regulations",
-     "Abundant product supply and low production input costs"
+     "Willingness and ability to pay",
+     "Production technology and input costs",
+     "Surplus inventory and fixed pricing",
+     "High market prestige and low supply"
     ],
     "topic": "Consumer Demand"
    },
    {
-    "id": "3825a11de8b243b4bb2e2f5d9963d1b0",
-    "prompt": "When analyzing consumer psychology, what do the Income Effect and the Substitution Effect explain regarding price drops?",
+    "id": "4d2410aaedc44fc49dcdc91ca2440cad",
+    "prompt": "What are the two primary reasons explained in consumer psychology for why buyers purchase more when prices fall?",
     "options": [
-     "Why buyers purchase more items when prices fall",
-     "Why total market supply shifts outward to the right",
-     "Why businesses experience diminishing returns in the short run",
-     "Why luxury items become Veblen goods"
+     "The Inflation Effect and The Deflation Effect",
+     "The Income Effect and The Substitution Effect",
+     "The Shortage Effect and The Surplus Effect",
+     "The Veblen Effect and The Giffen Effect"
     ],
     "topic": "Consumer Psychology"
    },
    {
-    "id": "970ddc6c666f4e579e7b8abfa374f0ad",
-    "prompt": "How does a Price Elasticity of Demand (PED) ratio structure its numerator and denominator?",
+    "id": "bde4263d20564a729dbfee738dad531b",
+    "prompt": "How does a Veblen good behave in contrast to the standard Law of Demand?",
     "options": [
-     "Denominator is consumer reaction; numerator is the price trigger",
-     "Denominator is the price trigger; numerator is the customer reaction",
-     "Denominator is total market supply; numerator is market equilibrium",
-     "Denominator is average cost; numerator is total revenue"
-    ],
-    "topic": "Price Elasticity"
-   },
-   {
-    "id": "27e8abfdde894225b86be5bc64a7110b",
-    "prompt": "What defines a Veblen Good according to the curious exceptions in the course material?",
-    "options": [
-     "Staple foods like plain rice or potatoes bought during extreme poverty to avoid starvation",
-     "Goods with perfectly elastic demand where a 1% price increase drops sales entirely",
-     "Luxury timepieces and designer handbags whose high prices signal exclusivity and elite social status",
-     "Products that only experience external economies of scale in an industrial cluster"
+     "An 80% discount increases demand among all income groups.",
+     "High price tags signal exclusivity and elite social status, attracting buyers.",
+     "Families buy more of them during extreme poverty to avoid starvation.",
+     "Demand falls sharply when consumer income increases."
     ],
     "topic": "Curious Exceptions"
    },
    {
-    "id": "5f1c1f5b0b6c4aadbaa16246ae97abc4",
-    "prompt": "Which of the following describes the causes of economies of scale during the falling stage of long-run average cost?",
+    "id": "4b74369162204e7e8a75f8e2bc28836f",
+    "prompt": "What occurs in a market when the price is set too high above equilibrium?",
     "options": [
-     "Bureaucratic red tape, multi-layer approvals, and coordination drag",
-     "Fixed store floor space and a fixed number of espresso machines",
-     "Specialization, automation, and bulk purchasing volume discounts",
-     "Severe winter freezes and agricultural price spikes"
+     "A shortage, where long lines form and buyers bid prices upward",
+     "A surplus, where sellers deliver full warehouse boxes that shoppers refuse to buy at expensive prices",
+     "An immediate shift of the demand curve to the right",
+     "An automatic decrease in production input costs"
     ],
-    "topic": "Economies of Scale"
+    "topic": "Market Imbalance"
+   },
+   {
+    "id": "1a23127979b64324800a4448e44499af",
+    "prompt": "Which of the following describes a reason for 'Diseconomies of Scale' as a firm expands?",
+    "options": [
+     "Volume discounts on input purchases",
+     "Specialization making workers faster",
+     "Bureaucratic red tape, multi-layer approvals, and coordination drag",
+     "Automation lowering per-unit costs"
+    ],
+    "topic": "Firm Scale & Efficiency"
    }
   ],
   "answers": {
-   "468cda1a152f4045bc630cc28e198d2c": 0,
-   "3825a11de8b243b4bb2e2f5d9963d1b0": 1,
-   "970ddc6c666f4e579e7b8abfa374f0ad": 2,
-   "27e8abfdde894225b86be5bc64a7110b": 3,
-   "5f1c1f5b0b6c4aadbaa16246ae97abc4": 0
+   "18fabbf60444412a8efd60b4bd489643": 0,
+   "4d2410aaedc44fc49dcdc91ca2440cad": 1,
+   "bde4263d20564a729dbfee738dad531b": 2,
+   "4b74369162204e7e8a75f8e2bc28836f": 3,
+   "1a23127979b64324800a4448e44499af": 0
   },
   "feedback": {
-   "score": 0.0,
-   "correct": 0,
+   "score": 40.0,
+   "correct": 2,
    "total": 5,
    "details": [
     {
-     "id": "468cda1a152f4045bc630cc28e198d2c",
-     "prompt": "According to the course material, effective demand requires two specific factors to come together at the same time. What are they?",
+     "id": "18fabbf60444412a8efd60b4bd489643",
+     "prompt": "According to the course material, effective demand requires which two simultaneous factors?",
      "topic": "Consumer Demand",
      "selected_index": 0,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "The text states that demand exists only when two factors come together: Willingness (genuinely wanting to own the product) and Ability to Pay (having purchasing power right now)."
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "Demand exists only when two factors come together: willingness (you genuinely want to own the product) and ability to pay (you have the purchasing power right now)."
     },
     {
-     "id": "3825a11de8b243b4bb2e2f5d9963d1b0",
-     "prompt": "When analyzing consumer psychology, what do the Income Effect and the Substitution Effect explain regarding price drops?",
+     "id": "4d2410aaedc44fc49dcdc91ca2440cad",
+     "prompt": "What are the two primary reasons explained in consumer psychology for why buyers purchase more when prices fall?",
      "topic": "Consumer Psychology",
      "selected_index": 1,
-     "correct_index": 0,
-     "is_correct": false,
-     "explanation": "The section 'Consumer Psychology' explains under 'Why We Buy More When Prices Fall' that the Income Effect and Substitution Effect are the reasons why buyers purchase more units when prices drop."
+     "correct_index": 1,
+     "is_correct": true,
+     "explanation": "The text identifies the two reasons as the Income Effect (real purchasing power expands) and the Substitution Effect (buyers replace expensive alternatives with cheaper ones)."
     },
     {
-     "id": "970ddc6c666f4e579e7b8abfa374f0ad",
-     "prompt": "How does a Price Elasticity of Demand (PED) ratio structure its numerator and denominator?",
-     "topic": "Price Elasticity",
+     "id": "bde4263d20564a729dbfee738dad531b",
+     "prompt": "How does a Veblen good behave in contrast to the standard Law of Demand?",
+     "topic": "Curious Exceptions",
      "selected_index": 2,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "The material notes under 'The Reaction Meter: The PED Ratio' that the denominator is the price trigger (percentage change in price) and the numerator is the human reaction (percentage change in quantity bought)."
+     "explanation": "Veblen goods (such as luxury timepieces and designer handbags) feature high price tags that signal exclusivity and elite social status, whereas an 80% discount would destroy this perceived prestige."
     },
     {
-     "id": "27e8abfdde894225b86be5bc64a7110b",
-     "prompt": "What defines a Veblen Good according to the curious exceptions in the course material?",
-     "topic": "Curious Exceptions",
+     "id": "4b74369162204e7e8a75f8e2bc28836f",
+     "prompt": "What occurs in a market when the price is set too high above equilibrium?",
+     "topic": "Market Imbalance",
      "selected_index": 3,
-     "correct_index": 2,
+     "correct_index": 1,
      "is_correct": false,
-     "explanation": "The text defines Veblen Goods (Prestige) as luxury timepieces and designer handbags where high price tags signal exclusivity and elite social status, and discounts would destroy perceived prestige."
+     "explanation": "When a price is set too high, it results in a surplus where sellers deliver full warehouse boxes, but shoppers refuse to pay expensive prices, forcing sellers to offer discounts."
     },
     {
-     "id": "5f1c1f5b0b6c4aadbaa16246ae97abc4",
-     "prompt": "Which of the following describes the causes of economies of scale during the falling stage of long-run average cost?",
-     "topic": "Economies of Scale",
+     "id": "1a23127979b64324800a4448e44499af",
+     "prompt": "Which of the following describes a reason for 'Diseconomies of Scale' as a firm expands?",
+     "topic": "Firm Scale & Efficiency",
      "selected_index": 0,
      "correct_index": 2,
      "is_correct": false,
-     "explanation": "The falling stage of long-run average cost lists Economies of Scale driven by Specialization (increased worker speed), Automation (large machines lowering per-unit cost), and Bulk Purchasing (volume discounts reducing input prices)."
+     "explanation": "Diseconomies of scale are driven by factors such as Parkinson's Law (bureaucratic red tape multiplying), communication loss, and coordination drag from management overhead."
     }
    ],
-   "recommendation": "Review: Consumer Demand, Consumer Psychology, Curious Exceptions, Economies of Scale, Price Elasticity. Then retry.",
+   "recommendation": "Review: Curious Exceptions, Firm Scale & Efficiency, Market Imbalance. Then retry.",
    "next_level": "Intermediate"
   },
-  "quiz_latency": 3.112308874959126,
-  "quiz_api_s": 3.1117252920521423,
-  "quiz_tokens": 3690,
-  "eval_latency": 3.720808308571577e-05,
+  "quiz_latency": 5.899366957950406,
+  "quiz_api_s": 5.8988018749514595,
+  "quiz_tokens": 3616,
+  "quiz_llm_calls": 1,
+  "eval_latency": 2.12501036003232e-05,
   "attempts": 1,
   "errors": []
  },
@@ -1028,56 +1034,56 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 4,
-   "reason": "The question accurately reflects the core definition of effective demand provided in the text."
+   "reason": "The question is directly grounded in the text and clear. It is slightly foundational for an 'advanced' level but accurately reflects the core definitions provided."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 4,
-   "reason": "The question correctly links the psychological concepts to the observed behavior of increased quantity demanded."
+   "reason": "Accurately tests the conceptual understanding of consumer psychology as presented in the lecture notes."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "This tests the technical understanding of the PED formula structure as explicitly defined in the lecture."
+   "reason": "Excellent question that tests the understanding of 'curious exceptions' mentioned in the text, which is appropriate for an advanced level."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question effectively distinguishes between Veblen and Giffen goods, which is a nuanced part of the text."
+   "reason": "Correctly identifies the market imbalance mechanism described in the text."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
-   "difficulty_match": 4,
-   "reason": "The question correctly identifies the drivers of economies of scale and contrasts them with diseconomies."
+   "difficulty_match": 5,
+   "reason": "Accurately tests the distinction between economies and diseconomies of scale as defined in the lecture."
   }
  ],
  "summary|W4-How Markets Work and Market Structures.pptx|Beginner": {
-  "summary": "Here is a concise study summary of the course material, tailored for a beginner level:\n\n### Study Summary: How Markets Work & The Four Market Structures\n\n#### **Key Concepts**\n\n*   **Market Equilibrium ($Q_s = Q_d$):** The natural balance where the quantity sellers want to produce equals the quantity buyers want to purchase. There is no surplus or shortage, and the \"Invisible Hand\" automatically fixes imbalances without state intervention.\n*   **Static vs. Dynamic Analysis:** Static analysis looks only at beginning and ending states, while dynamic analysis studies price and quantity movements over time.\n*   **Barriers to Entry:** Obstacles that make it hard to enter a market. Low barriers (like a local coffee shop) lead to fierce competition and low profits; high barriers (like a commercial airline) allow firms to set prices.\n*   **The Four Market Structures:**\n    1.  **Perfect Competition:** Countless sellers, identical products, perfect information, and zero entry barriers. Firms are \"price takers\" with zero pricing power (e.g., commodity exchanges).\n    2.  **Monopoly:** A single seller with no close substitutes and impassable entry barriers. The firm is a \"price maker\" (e.g., utility infrastructure or patented drugs). Price discrimination is often used (personalized, volume-based, or group-based).\n    3.  **Oligopoly & Duopoly:** A few giant firms dominate the market. They face interdependent choices (game theory), meaning price-cutting usually fails because rivals will match it, leading firms to compete on branding instead. Firms may form cartels (like OPEC+) to control prices.\n    4.  **Monopolistic Competition:** Many sellers offering differentiated products using branding, status, and features to command higher prices (e.g., Starbucks or sneakers).\n*   **Monopsony:** A market structure where there is a single powerful buyer facing many sellers (e.g., a single processing plant buying from many farmers), giving the buyer the power to dictate low prices.",
-  "latency": 1.9568428330821916,
-  "api_s": 1.9566443340154365,
-  "tokens": 2984,
+  "summary": "Here is a concise study summary of the course material, tailored for a beginner level:\n\n### **Study Summary: How Markets Work & The Four Market Structures**\n\n#### **Key Concepts & Foundations**\n* **Economic Market:** Any physical or digital place where buyers and sellers exchange money for goods and services (e.g., street bazaars, Amazon, the App Store).\n* **Market Equilibrium ($Q_s = Q_d$):** The natural balance point where supply equals demand. There is no surplus (unsold stock) and no shortage (empty shelves), maximizing social welfare automatically through the \"Invisible Hand.\"\n* **Static vs. Dynamic Analysis:** Static analysis looks only at the beginning and final states, while dynamic analysis studies how prices and quantities change over time.\n\n---\n\n#### **The Four Market Structures**\nMarkets are categorized based on how many sellers exist, the type of product, and how much control they have over pricing.\n\n1. **Perfect Competition**\n   * **Characteristics:** Countless buyers and sellers, identical products, perfect information, and free entry/exit.\n   * **Key Feature:** Firms are \"price takers\" with zero pricing power and zero advertising (since products are identical, like wheat). \n   * **Short-Run & Long-Run:** Firms stay open during short-term losses if prices cover variable costs ($P \\ge AVC$). In the long run, free entry drives economic profits down to zero.\n\n2. **Monopoly**\n   * **Characteristics:** A single seller controls the entire market with zero close substitutes. \n   * **Key Feature:** The firm is a \"price maker\" with extreme entry barriers (natural, legal/patents, or technological). \n   * **Pricing Strategies:** Monopolies use price discrimination (charging different prices based on person, quantity, or group) and face a downward-sloping demand curve where Marginal Revenue is less than Price ($MR < P$).\n   * *Note on Buyers:* A **Monopsony** occurs when there is only *one buyer* facing many sellers (e.g., a single processing plant buying from many farmers).\n\n3. **Oligopoly**\n   * **Characteristics:** A few giant firms dominate the market (can be pure/identical, like steel, or differentiated, like smartphones and gaming consoles).\n   * **Key Feature:** Game theory dictates that firms watch each other closely. Because price cuts are quickly matched and price hikes lose customers, prices tend to freeze, and competition shifts to advertising and branding. \n   * **Cartels:** Firms sometimes form secret or public agreements (like OPEC+) to limit production and fix prices.\n\n4. **Monopolistic Competition**\n   * **Characteristics:** Many sellers offering differentiated products using heavy branding, status, and loyalty (e.g., Starbucks, branded sneakers, shampoos).\n   * **Key Feature:** Low entry barriers combined with high advertising to create a \"moat\" around the product, allowing moderate pricing power.\n\n---\n\n#### **Quick Comparison Table**\n| Market Structure | Sellers | Product Type | Price Control | Advertising | Entry Barriers |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Perfect Comp.** | Countless | Identical | Zero (Price Taker) | Zero | None |\n| **Oligopoly** | Few Giants | Same / Distinct | Mutual Watch | High | Very High |\n| **Monop. Comp.** | Many | Differentiated | Moderate | Very High | Low |\n| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable |\n\n* **Final Takeaway:** Consumers benefit most from **Perfect Competition** (lowest prices), while business founders aim for **Monopolies** or **Monopolistic Competition** to gain pricing power and profits.",
+  "latency": 3.675594958011061,
+  "api_s": 3.6753704170696437,
+  "tokens": 3364,
   "attempts": 1
  },
  "summary|W4-How Markets Work and Market Structures.pptx|Intermediate": {
-  "summary": "Here is a concise study summary of the course material, tailored for an intermediate level.\n\n---\n\n# Study Summary: How Markets Work & The Four Market Structures\n\n## Key Concepts\n\n### 1. Market Fundamentals & Mechanics\n* **Equilibrium ($P_e$):** The natural balance where supply equals demand ($Q_s = Q_d$), resulting in zero surplus, zero shortage, and maximum social welfare.\n* **Surplus vs. Shortage:** If $P > P_e$, unsold stock causes competitive price drops (surplus). If $P < P_e$, empty shelves trigger consumer bidding wars, raising prices (shortage). The **Invisible Hand** restores equilibrium automatically.\n* **Economic Methodology:** *Static analysis* compares only beginning and final states, while *dynamic analysis* tracks step-by-step movements over time.\n* **Barriers to Entry:** Capital requirements, legal rules, and technology dictate competition and profitability (e.g., low barriers in a local coffee shop vs. extreme barriers in a commercial airline).\n\n---\n\n### 2. The Four Market Structures\n\n| Market Structure | Number of Sellers | Product Type | Price Control | Advertising | Entry Barriers | Real-World Examples |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **Perfect Competition** | Countless | Identical | Zero (Price Taker) | Zero | None | Commodity/Currency Exchanges (CBOT) |\n| **Oligopoly** | Few Giants | Same or Distinct | Mutual Watch | High (Branding) | Very High | Commercial aviation, Mobile OS (iOS/Android), Oil (OPEC+) |\n| **Monopolistic Competition** | Many | Differentiated | Moderate (Loyalty) | Very High | Low | High-street coffee (Starbucks), Shampoos, Sneakers |\n| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable | Utility grids, Patented drugs (Ozempic) |\n\n---\n\n### 3. Deep Dive into Market Behaviors\n\n* **Perfect Competition & Shutdown Rules:** Firms are price takers with no need for advertising. In the short run, a firm stays open at a loss if price covers average variable costs ($P \\ge AVC$); otherwise, it shuts down immediately ($P < AVC$). In the long run, free entry drives economic profit to zero.\n* **Monopoly Power & Pricing:** A single supplier acts as a *price maker*. Because of downward-sloping demand, lowering prices reduces revenue on earlier units, meaning **Marginal Revenue is less than Price ($MR < P$)**. Monopolies form via natural infrastructure, legal patents, or tech moats, and use **Price Discrimination** (1st, 2nd, and 3rd Degree) to maximize revenue.\n* **Monopsony & Complex Power:** A *monopsony* occurs when there is only a single buyer who dictates terms (e.g., agricultural processing plants). A *bilateral monopoly* features a single seller facing a single buyer, where price is determined strictly by bargaining power.\n* **Oligopoly & Game Theory:** Dominated by a few large firms. Due to strategic interdependence (cutting prices triggers matching cuts, while raising prices loses market share), prices tend to freeze, shifting competition toward advertising and branding. Firms may also attempt illegal collusive cartels (e.g., OPEC+).\n* **Monopolistic Competition:** Features many firms selling differentiated products. Companies use branding, ambiance, and product variations (like Starbucks or luxury sneakers) to build customer loyalty and command higher prices despite low entry barriers. \n\n---\n**Final Takeaway:** Consumers benefit most from **Perfect Competition** (lowest prices, max output), while business founders aim for **Monopoly** or **Monopolistic Competition** to gain pricing power and sustainable profits.",
-  "latency": 5.055822083028033,
-  "api_s": 5.055315833073109,
-  "tokens": 3374,
+  "summary": "Here is a concise study summary of the course material, adapted for an intermediate student:\n\n# Study Summary: How Markets Work & The Four Market Structures\n\n## Key Concepts\n\n### 1. Market Fundamentals & Mechanics\n*   **Market Equilibrium ($Q_s = Q_d$):** The natural balance point where supply equals demand, leaving zero surplus and zero shortage, thereby maximizing social welfare.\n*   **Price Adjustment (The Invisible Hand):** When a surplus ($P > P_e$) occurs, excess inventory forces prices down. When a shortage ($P < P_e$) occurs, bidding wars push prices back up automatically.\n*   **Economic Analysis:** \n    *   *Static Analysis:* Examines only the beginning and final states (e.g., price moving from $10 to $15).\n    *   *Dynamic Analysis:* Studies step-by-step movements over time (e.g., how harvest delays alter daily bids).\n*   **Barriers to Entry:** Capital requirements and regulations that dictate how difficult it is to enter an industry (e.g., minimal capital for a local coffee shop vs. tens of millions for a commercial airline).\n\n### 2. The Four Market Structures\n\n| Market Structure | Number of Sellers | Product Type | Price Control | Advertising | Entry Barriers | Real-World Example |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **Perfect Competition** | Countless | Identical | Zero (Price Taker) | Zero | None | Grain/Commodity Exchanges |\n| **Oligopoly** | Few Giants | Same or Distinct | Mutual Watch | High (Branding) | Very High | Aviation (Boeing/Airbus), Telco |\n| **Monopolistic Comp.** | Many | Differentiated | Moderate (Loyalty) | Very High | Low | Starbucks, Branded Sneakers |\n| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable | City Water Authorities, Patents |\n\n#### A. Perfect Competition\n*   **Pillars:** Countless buyers/sellers, identical products, perfect information, and free entry/exit. \n*   **The Shutdown Rule (Short-Run):** A firm stays open at a loss if price covers average variable costs ($P \\ge AVC$). If $P < AVC$, operations must halt immediately.\n*   **Long-Run Equilibrium:** High initial profits attract new entrants, flooding the market until economic profits fall to zero.\n\n#### B. Monopoly & Monopsony\n*   **Monopoly:** A single \"price maker\" with zero close substitutes and extreme barriers to entry (Natural, Legal/Patents, or Technology). \n*   **Pricing Rule:** Because demand slopes downward, a monopolist must lower prices to sell more, meaning **Marginal Revenue is less than Price ($MR < P$)**.\n*   **Price Discrimination:** Charging different prices based on personalized willingness to pay (1st degree), quantity/usage tiers (2nd degree), or group/region (3rd degree).\n*   **Monopsony:** A market with a single buyer (e.g., Walmart or a single processing plant) who holds the power to dictate low prices to suppliers.\n\n#### C. Oligopoly & Game Theory\n*   **Oligopoly:** A market dominated by a few giants (Pure like cement, or Differentiated like gaming consoles).\n*   **Sweezy Result:** Because rivals match price cuts instantly but ignore price increases, prices tend to freeze, shifting competition toward advertising and branding.\n*   **Cartels:** Secret or public collusion (e.g., OPEC+) to artificially cap production and mimic a monopoly.\n\n#### D. Monopolistic Competition\n*   **High-Street Branding:** Many firms sell slightly differentiated products. Companies use branding, status, and design (like Starbucks or designer sneakers) to create loyalty and command a price markup despite low entry barriers. \n\n### Final Takeaway\nConsumers thrive under **Perfect Competition** (lowest prices, max output), while business founders aim for **Monopoly** or **Monopolistic Competition** to gain pricing power and sustainable profits.",
+  "latency": 6.21995329100173,
+  "api_s": 6.219162167049944,
+  "tokens": 3439,
   "attempts": 1
  },
  "summary|W4-How Markets Work and Market Structures.pptx|Advanced": {
-  "summary": "Here is a concise study summary of the course material, adapted for an advanced academic level.\n\n# Study Summary: Market Structures & Dynamics\n\n## Key Concepts\n\n### 1. Market Mechanics & Equilibrium\n* **Market Equilibrium ($Q_s = Q_d$):** The price point ($P_e$) where supply equals demand, leaving zero surplus and zero shortage, thereby maximizing social welfare.\n* **Self-Correction (The Invisible Hand):** Surpluses ($P > P_e$) drive competitive price cuts; shortages ($P < P_e$) trigger consumer bidding wars, restoring equilibrium automatically.\n* **Static vs. Dynamic Analysis:** Static analysis reviews only beginning and end states, whereas dynamic analysis studies sequential movements over time (e.g., harvest delays or seasonal shifts).\n\n### 2. Market Structure 1: Perfect Competition\n* **Characteristics:** Countless buyers and sellers, identical products, perfect information, and free entry/exit. \n* **Price Takers:** Individual firms possess zero market power and cannot alter market prices.\n* **Short-Run Shutdown Rule:** Firms stay open at a loss as long as price covers average variable costs ($P \\ge AVC$); they shut down immediately if $P < AVC$.\n* **Long-Run Equilibrium:** Temporary economic profits attract new market entrants, flooding supply and driving economic profit down to zero.\n\n### 3. Market Structure 2: Monopoly\n* **Characteristics:** A single seller of a unique good or service with zero close substitutes and impassable entry barriers (Natural, Legal/Patents, or Technological).\n* **Price Maker Dynamics:** Faces a downward-sloping demand curve. Because price cuts reduce revenue across all previous units, **Marginal Revenue is less than Price ($MR < P$)**.\n* **Price Discrimination:** Implemented across three degrees—personalized pricing (1st), quantity tiers (2nd), and group/regional segmentation (3rd).\n* **Related Concepts:** \n  * *Monopsony:* A single buyer holding dominant pricing leverage over suppliers (e.g., Walmart, ÇAYKUR).\n  * *Bilateral Monopoly:* A single seller facing a single buyer, where pricing is determined by raw bargaining power.\n\n### 4. Market Structure 3: Oligopoly & Duopoly\n* **Characteristics:** Dominated by a few large firms offering either pure (identical) or differentiated products, backed by very high barriers to entry.\n* **Game Theory & Pricing (Sweezy Model):** Firms hesitate to change prices independently; raising prices causes loss of market share, while cutting prices triggers retaliatory matching. Consequently, prices freeze, and competition shifts to advertising and branding.\n* **Collusion & Cartels:** Formal agreements or quotas (e.g., OPEC+) designed to restrict supply and mimic unified monopoly behavior.\n\n### 5. Market Structure 4: Monopolistic Competition\n* **Characteristics:** Many firms with low entry barriers offering heavily differentiated products through branding, ambiance, or status (e.g., high-street coffee, footwear).\n* **Differentiation:** Firms maintain moderate price control and brand loyalty despite underlying product similarity, heavily relying on advertising.\n\n---\n\n### Quick-Reference Comparison Matrix\n\n| Market Structure | Number of Sellers | Product Type | Price Control | Advertising | Entry Barriers |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Perfect Competition** | Countless | Identical | Zero (Price Taker) | Zero | None |\n| **Oligopoly** | Few Giants | Same or Distinct | Mutual Watch | High | Very High |\n| **Monopolistic Comp.** | Many | Differentiated | Moderate (Loyalty) | Very High | Low |\n| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable |",
-  "latency": 7.69819095893763,
-  "api_s": 7.697757875081152,
-  "tokens": 3362,
+  "summary": "# Study Summary: Market Structures & Economic Mechanics\n\n## 1. Market Fundamentals & Equilibrium\n* **Economic Markets:** Physical meeting places (e.g., street bazaars) or digital global platforms (e.g., Amazon, App Store) where buyers and sellers exchange value.\n* **Market Equilibrium ($Q_s = Q_d$):** The natural balance point where supply equals demand, leaving zero surplus or shortage and maximizing social welfare without government force.\n* **Price Adjustment (The Invisible Hand):**\n  * **Surplus ($P > P_e$):** Excess supply causes warehouses to fill and competitive discounts push prices down.\n  * **Shortage ($P < P_e$):** Excess demand causes empty shelves and consumer bidding wars, pushing prices up.\n* **Economic Analysis:** **Static analysis** examines only beginning and final states, while **dynamic analysis** studies step-by-step movements over time.\n\n---\n\n## 2. Market Structure 1: Perfect Competition\n* **Core Characteristics:** Countless buyers and sellers, identical products, perfect information, and free entry and exit.\n* **Price Takers:** Individual firms lack the volume to influence market prices (e.g., commodity exchanges for wheat or currency).\n* **Advertising:** None, as products are standardized and firms can sell all their stock at market price without marketing.\n* **Shutdown Decision:** Firms stay open at a loss in the short run if the price covers average variable costs ($P \\ge AVC$). In the long run, economic profits fall to zero due to free market entry.\n\n---\n\n## 3. Market Structure 2: Monopoly\n* **Core Characteristics:** A single seller controlling the entire supply of a unique good with zero close substitutes. Firms act as \"Price Makers\" with impassable barriers to entry.\n* **Formation Types:** Natural (infrastructure grids), Legal (patents), and Technological (extreme technical moats like ASML).\n* **Revenue Rule:** Because the demand curve slopes downward, the monopolist must lower prices to sell more units, meaning **Marginal Revenue is less than Price ($MR < P$)**.\n* **Price Discrimination:** Can be 1st Degree (personalized pricing), 2nd Degree (quantity and usage tiers), or 3rd Degree (group and regional discounts).\n* **Monopsony:** A market with a single dominant buyer facing many sellers (e.g., a single processing plant for local farmers), giving the buyer wage/price leverage.\n\n---\n\n## 4. Market Structure 3: Oligopoly\n* **Core Characteristics:** A market dominated by a few giant firms selling either pure (identical) or differentiated products. Barriers to entry are very high.\n* **Game Theory & Pricing:** Firms watch each other closely. Raising prices alone causes a massive loss of market share, while cutting prices triggers competitor retaliation, leading to sticky prices and heavy non-price competition (advertising and branding).\n* **Cartels:** Firms or sovereign states (like OPEC+) may collude on production quotas to mimic a unified monopoly.\n\n---\n\n## 5. Market Structure 4: Monopolistic Competition\n* **Core Characteristics:** Many firms selling differentiated products with low entry barriers and moderate pricing power driven by brand loyalty (e.g., Starbucks, high-street fashion, branded shampoos).\n* **Differentiation:** Relies heavily on branding, ambiance, or perceived status to split otherwise similar products into distinct market categories.\n\n---\n\n## Summary Comparison Matrix\n\n| Market Structure | Number of Sellers | Product Type | Price Control | Advertising | Entry Barriers |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Perfect Competition** | Countless | Identical | Zero (Price Taker) | Zero | None |\n| **Oligopoly** | Few Giants | Same / Distinct | Mutual Watch | High (Branding) | Very High |\n| **Monopolistic Competition** | Many | Differentiated | Moderate (Loyalty) | Very High | Low |\n| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable |",
+  "latency": 5.748631833004765,
+  "api_s": 5.74813104106579,
+  "tokens": 3424,
   "attempts": 1
  },
  "judge_summary|W4-How Markets Work and Market Structures.pptx": [
@@ -1085,144 +1091,145 @@
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary is highly accurate, covers all essential blocks, and uses accessible language perfect for a beginner."
+   "reason": "The summary is highly accurate, covers all key blocks, and uses accessible language appropriate for a beginner."
   },
   {
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "Excellent use of a comparison table and technical terminology (MR < P, AVC) appropriate for an intermediate student."
+   "reason": "The summary maintains professional terminology while providing clear, structured explanations suitable for an intermediate student."
   },
   {
    "faithful": 5,
    "coverage": 5,
    "level_fit": 5,
-   "reason": "The summary is concise, academically structured, and correctly identifies the theoretical models (Sweezy, MR < P) expected at an advanced level."
+   "reason": "The summary is concise, technically precise, and effectively synthesizes the core economic concepts for an advanced audience."
   }
  ],
  "quiz|W4-How Markets Work and Market Structures.pptx|Beginner": {
   "quiz": [
    {
-    "id": "d7072b46e6434fa5bb5c3af49350b95f",
-    "prompt": "What defines the market equilibrium point according to core market mechanics?",
+    "id": "c487e19a7838418d962b3e51e279e8f1",
+    "prompt": "What occurs when the market price exceeds the equilibrium price (P > Pe)?",
     "options": [
-     "Supply exceeds demand (Qs > Qd)",
-     "Supply exactly equals demand (Qs = Qd)",
-     "Demand outstrips supply (Qd > Qs)",
-     "Government sets the exact price point"
+     "Market Surplus",
+     "Market Shortage",
+     "Zero Surplus",
+     "Demand Outstrips Supply"
     ],
-    "topic": "Core Market Mechanics"
+    "topic": "Market Equilibrium"
    },
    {
-    "id": "86b82a9a3b094f119db8fa7009408def",
-    "prompt": "In Perfect Competition, why is advertising considered a waste of money?",
+    "id": "f7686a05bc6e4ca1aa4757a8ab1f6f0c",
+    "prompt": "Which economic analysis studies price and quantity movements over weeks, months, or farming seasons?",
     "options": [
-     "Because governments ban advertising for commodity products",
-     "Because products are identical and firms can already sell 100% of their stock at the market price",
-     "Because there are too many buyers and sellers to reach an audience",
-     "Because advertising instantly lowers the market clearing price"
+     "Static Analysis",
+     "Dynamic Analysis",
+     "Final Snapshot",
+     "Zero-Sum Analysis"
     ],
-    "topic": "Market Dynamics"
+    "topic": "Economic Methodology"
    },
    {
-    "id": "f879cd89bdff4800a52ef2d076833404",
-    "prompt": "What characterizes a natural monopoly?",
+    "id": "c65a363b012d4eab8df4cd43e416289f",
+    "prompt": "What is the primary reason why firms in Perfect Competition spend zero dollars on advertising?",
     "options": [
-     "Firms that hold exclusive patents on life-saving pharmaceuticals",
-     "Infrastructure grids like city gas pipes or railway networks where laying a competing track is financial waste",
-     "A single buyer controlling thousands of agricultural tea farmers",
-     "State-owned agricultural agencies buying raw leaves"
+     "Advertising is illegal for commodity producers.",
+     "They face heavy government regulation on marketing.",
+     "The product is standard and they can already sell 100% of their stock at the market price without marketing.",
+     "They have absolute pricing power to set high rates."
     ],
-    "topic": "Monopoly Types"
+    "topic": "Perfect Competition"
    },
    {
-    "id": "53adef2e948f4bffa8f15a1e9033d136",
-    "prompt": "What defines a monopsony?",
+    "id": "8d707cf557744bc4829a7413611caadc",
+    "prompt": "In a monopoly, what is the relationship between Marginal Revenue (MR) and Price (P)?",
     "options": [
-     "A market structure with countless buyers and identical products",
-     "When a single company controls the entire supply of a good",
-     "When a single buyer holds the power over multiple suppliers",
-     "A bilateral clash between one seller and one buyer"
+     "MR equals P",
+     "MR is greater than P",
+     "MR is less than P",
+     "MR is zero"
     ],
-    "topic": "Buyer Power"
+    "topic": "Monopoly"
    },
    {
-    "id": "5d0481c78ac8453394b9e5016ace71b4",
-    "prompt": "According to the comparative market summary, what level of price control and advertising does an Oligopoly feature?",
+    "id": "2189553d568e4e8bb8ea41342db8333c",
+    "prompt": "What term describes a market structure where a single buyer holds all the power, such as ÇAYKUR facing thousands of tea farmers?",
     "options": [
-     "Zero price control and zero advertising",
-     "Mutual watch pricing and high advertising/branding",
-     "Moderate loyalty pricing and low barriers to entry",
-     "Impassable barriers and PR only"
+     "Monopoly",
+     "Oligopoly",
+     "Monopsony",
+     "Perfect Competition"
     ],
-    "topic": "Market Structures Comparison"
+    "topic": "Market Structures"
    }
   ],
   "answers": {
-   "d7072b46e6434fa5bb5c3af49350b95f": 0,
-   "86b82a9a3b094f119db8fa7009408def": 1,
-   "f879cd89bdff4800a52ef2d076833404": 2,
-   "53adef2e948f4bffa8f15a1e9033d136": 3,
-   "5d0481c78ac8453394b9e5016ace71b4": 0
+   "c487e19a7838418d962b3e51e279e8f1": 0,
+   "f7686a05bc6e4ca1aa4757a8ab1f6f0c": 1,
+   "c65a363b012d4eab8df4cd43e416289f": 2,
+   "8d707cf557744bc4829a7413611caadc": 3,
+   "2189553d568e4e8bb8ea41342db8333c": 0
   },
   "feedback": {
-   "score": 20.0,
-   "correct": 1,
+   "score": 60.0,
+   "correct": 3,
    "total": 5,
    "details": [
     {
-     "id": "d7072b46e6434fa5bb5c3af49350b95f",
-     "prompt": "What defines the market equilibrium point according to core market mechanics?",
-     "topic": "Core Market Mechanics",
+     "id": "c487e19a7838418d962b3e51e279e8f1",
+     "prompt": "What occurs when the market price exceeds the equilibrium price (P > Pe)?",
+     "topic": "Market Equilibrium",
      "selected_index": 0,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "Market equilibrium occurs at the exact price point where the quantity sellers want to produce equals the quantity buyers want to purchase (Qs = Qd), resulting in zero surplus and zero shortage."
+     "correct_index": 0,
+     "is_correct": true,
+     "explanation": "According to the material, when P > Pe, supply exceeds demand, resulting in a Market Surplus where warehouses fill with unsold stock."
     },
     {
-     "id": "86b82a9a3b094f119db8fa7009408def",
-     "prompt": "In Perfect Competition, why is advertising considered a waste of money?",
-     "topic": "Market Dynamics",
+     "id": "f7686a05bc6e4ca1aa4757a8ab1f6f0c",
+     "prompt": "Which economic analysis studies price and quantity movements over weeks, months, or farming seasons?",
+     "topic": "Economic Methodology",
      "selected_index": 1,
      "correct_index": 1,
      "is_correct": true,
-     "explanation": "Billboards for standard commodities like wheat are wasted money because the product is standardized and sellers can already sell all of their stock at the market price without spending on marketing."
+     "explanation": "The text defines Dynamic Analysis as the step-by-step path that studies price and quantity movements over time, such as harvest delays or farming seasons."
     },
     {
-     "id": "f879cd89bdff4800a52ef2d076833404",
-     "prompt": "What characterizes a natural monopoly?",
-     "topic": "Monopoly Types",
+     "id": "c65a363b012d4eab8df4cd43e416289f",
+     "prompt": "What is the primary reason why firms in Perfect Competition spend zero dollars on advertising?",
+     "topic": "Perfect Competition",
      "selected_index": 2,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "Natural monopolies form around infrastructure grids like city gas pipes or railway networks, where laying a second competing track or network represents pure financial waste."
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "The material notes that bill boards for wheat are wasted money because the product is standard, and farmers can already sell all of their stock at the market price."
     },
     {
-     "id": "53adef2e948f4bffa8f15a1e9033d136",
-     "prompt": "What defines a monopsony?",
-     "topic": "Buyer Power",
+     "id": "8d707cf557744bc4829a7413611caadc",
+     "prompt": "In a monopoly, what is the relationship between Marginal Revenue (MR) and Price (P)?",
+     "topic": "Monopoly",
      "selected_index": 3,
      "correct_index": 2,
      "is_correct": false,
-     "explanation": "A monopsony occurs when there is only one buyer, giving the single buyer the power to dictate low purchase prices to suppliers, such as a single processing plant facing thousands of tea farmers."
+     "explanation": "The text states the Monopoly Rule: Marginal Revenue < Price (MR < P) because lowering the price to sell an additional unit reduces revenue across all earlier units too."
     },
     {
-     "id": "5d0481c78ac8453394b9e5016ace71b4",
-     "prompt": "According to the comparative market summary, what level of price control and advertising does an Oligopoly feature?",
-     "topic": "Market Structures Comparison",
+     "id": "2189553d568e4e8bb8ea41342db8333c",
+     "prompt": "What term describes a market structure where a single buyer holds all the power, such as ÇAYKUR facing thousands of tea farmers?",
+     "topic": "Market Structures",
      "selected_index": 0,
-     "correct_index": 1,
+     "correct_index": 2,
      "is_correct": false,
-     "explanation": "The summary table for market structures shows that an Oligopoly features a few giants, same or distinct products, mutual watch price control, high advertising (branding), and very high entry barriers."
+     "explanation": "The material defines Monopsony as the market condition when there is only one buyer, giving the single buyer the power to dictate low purchase prices."
     }
    ],
-   "recommendation": "Review: Buyer Power, Core Market Mechanics, Market Structures Comparison, Monopoly Types. Then retry.",
+   "recommendation": "Review: Market Structures, Monopoly. Then retry.",
    "next_level": "Beginner"
   },
-  "quiz_latency": 5.438923583016731,
-  "quiz_api_s": 5.438317458028905,
-  "quiz_tokens": 3324,
-  "eval_latency": 4.8708985559642315e-05,
+  "quiz_latency": 4.502851959085092,
+  "quiz_api_s": 4.502149749896489,
+  "quiz_tokens": 3244,
+  "quiz_llm_calls": 1,
+  "eval_latency": 4.895904567092657e-05,
   "attempts": 1,
   "errors": []
  },
@@ -1232,160 +1239,161 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question directly references the definition of market equilibrium provided in Block 2."
+   "reason": "The question directly references the definitions provided in Block 3 of the text."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately reflects the explanation of why advertising is unnecessary in Perfect Competition (Block 10)."
+   "reason": "The question accurately reflects the definitions of economic methodology in Block 4."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly identifies the example of a natural monopoly provided in Block 15."
+   "reason": "The question is well-supported by the explanation in Block 10 regarding advertising in Perfect Competition."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question clearly defines the concept of monopsony as explained in Block 18."
+   "reason": "The question correctly identifies the 'Monopoly Rule' stated in Block 16."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question relies on the summary table in Block 25, which is a clear and accurate source for this information."
+   "reason": "The question correctly applies the definition of Monopsony provided in Block 18."
   }
  ],
  "quiz|W4-How Markets Work and Market Structures.pptx|Intermediate": {
   "quiz": [
    {
-    "id": "845d150e72904f30b699513cb236a76c",
-    "prompt": "What defines a market condition of Perfect Competition regarding individual buyers and sellers?",
+    "id": "623ae6af98a44fb0868c0d24034ef5e9",
+    "prompt": "What defines the market equilibrium point according to core market mechanics?",
     "options": [
-     "They can individually dictate market prices.",
-     "They are price takers with zero volume to shift market prices.",
-     "They negotiate prices directly with the government.",
-     "They form cartels to control output."
+     "Quantity supplied exceeds quantity demanded, creating warehouses full of stock",
+     "Quantity supplied equals quantity demanded, with zero surplus or shortage",
+     "Quantity demanded exceeds quantity supplied, triggering consumer bidding wars",
+     "Government intervention sets prices to maximize social welfare"
     ],
-    "topic": "Market Fundamentals & Extremes"
+    "topic": "Core Market Mechanics"
    },
    {
-    "id": "8350b95a28684827a36e364a681c145a",
-    "prompt": "When is a firm under Perfect Competition advised to stay open even if operating at a short-run loss?",
+    "id": "cc8cce40fb314030a308fb325bcc7b8f",
+    "prompt": "In Perfect Competition, why is advertising for a standardized product like wheat considered a waste of money?",
     "options": [
-     "When P < AVC (Price is less than Average Variable Cost)",
-     "When fixed costs are zero",
-     "When P >= AVC (Price covers variable costs, leaving a surplus toward rent)",
-     "When market surplus equals zero"
+     "Because governments ban agricultural advertising completely",
+     "Because the product is standard and the farmer can already sell 100% of their stock at the market price without spending on marketing",
+     "Because consumers only buy wheat through digital apps like Amazon",
+     "Because farmers are price makers who control the market price"
     ],
-    "topic": "Real-World Industry Power"
+    "topic": "Market Dynamics"
    },
    {
-    "id": "f872a8135b9c479789ef5c19d40c8dd7",
-    "prompt": "What is the defining characteristic of a Monopsony?",
+    "id": "d9c8ab6c5a2940b69a418e72162a729f",
+    "prompt": "Under what short-run condition should a firm in a perfectly competitive market make an immediate shutdown decision?",
     "options": [
-     "A single seller controlling the entire market supply",
-     "A single buyer holding the market power over multiple suppliers",
-     "Two firms dominating a global industry",
-     "Countless buyers and sellers trading identical products"
+     "P ≥ AVC (Price covers seed, fuel, and wages)",
+     "P = Pe (Price equals equilibrium price)",
+     "P < AVC (Price cannot even pay for daily labor and fuel)",
+     "Fixed costs exceed variable costs"
     ],
-    "topic": "Real-World Industry Power"
+    "topic": "Short-Run Cost Analysis"
    },
    {
-    "id": "4fb5b40dae0d4d178ef46eebb9401465",
-    "prompt": "Why do companies in a pure oligopoly tend to experience frozen prices rather than engaging in continuous price wars?",
+    "id": "a46574c4ee0e4d81ac831c5169748084",
+    "prompt": "What structural characteristic defines a Monopsony?",
     "options": [
-     "Because price cuts are instantly matched by rivals, resulting in lower revenue for everyone without gaining volume.",
-     "Because governments legally fix prices for all oligopolies.",
-     "Because products are completely different from one another.",
-     "Because demand is totally inelastic."
+     "A single company controls the entire supply of a good with zero close substitutes",
+     "Thousands of tea farmers face only one single processing plant that dictates low purchase prices",
+     "A small number of giant firms dominate the market",
+     "Countless buyers and sellers trade identical products"
     ],
-    "topic": "Real-World Industry Power"
+    "topic": "Buyer Power"
    },
    {
-    "id": "3126b1a4a3614373bc445f7d2bfb7fc5",
-    "prompt": "How does Monopolistic Competition differ from Perfect Competition according to the structural summary?",
+    "id": "2bde14a6b33a4f399362ffa85cf4d29f",
+    "prompt": "According to the comparative market structure summary, which market structure features 'Few Giants' as sellers and 'Very High' entry barriers?",
     "options": [
-     "Monopolistic competition features only a single seller and impassable barriers.",
-     "Monopolistic competition has many sellers with differentiated products and very high advertising.",
-     "Monopolistic competition deals exclusively with identical raw commodities.",
-     "Monopolistic competition has zero advertising and countless sellers."
+     "Perfect Competition",
+     "Monopolistic Competition",
+     "Monopoly",
+     "Oligopoly"
     ],
-    "topic": "Real-World Industry Power"
+    "topic": "The Big Picture"
    }
   ],
   "answers": {
-   "845d150e72904f30b699513cb236a76c": 0,
-   "8350b95a28684827a36e364a681c145a": 1,
-   "f872a8135b9c479789ef5c19d40c8dd7": 2,
-   "4fb5b40dae0d4d178ef46eebb9401465": 3,
-   "3126b1a4a3614373bc445f7d2bfb7fc5": 0
+   "623ae6af98a44fb0868c0d24034ef5e9": 0,
+   "cc8cce40fb314030a308fb325bcc7b8f": 1,
+   "d9c8ab6c5a2940b69a418e72162a729f": 2,
+   "a46574c4ee0e4d81ac831c5169748084": 3,
+   "2bde14a6b33a4f399362ffa85cf4d29f": 0
   },
   "feedback": {
-   "score": 0.0,
-   "correct": 0,
+   "score": 40.0,
+   "correct": 2,
    "total": 5,
    "details": [
     {
-     "id": "845d150e72904f30b699513cb236a76c",
-     "prompt": "What defines a market condition of Perfect Competition regarding individual buyers and sellers?",
-     "topic": "Market Fundamentals & Extremes",
+     "id": "623ae6af98a44fb0868c0d24034ef5e9",
+     "prompt": "What defines the market equilibrium point according to core market mechanics?",
+     "topic": "Core Market Mechanics",
      "selected_index": 0,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "In Perfect Competition, no individual buyer or seller possesses enough volume to shift market prices by even one cent, making them price takers only."
+     "explanation": "Market equilibrium is the exact price point where the quantity sellers want to produce equals the quantity buyers want to purchase (Qs = Qd), resulting in zero surplus and zero shortage."
     },
     {
-     "id": "8350b95a28684827a36e364a681c145a",
-     "prompt": "When is a firm under Perfect Competition advised to stay open even if operating at a short-run loss?",
-     "topic": "Real-World Industry Power",
+     "id": "cc8cce40fb314030a308fb325bcc7b8f",
+     "prompt": "In Perfect Competition, why is advertising for a standardized product like wheat considered a waste of money?",
+     "topic": "Market Dynamics",
      "selected_index": 1,
-     "correct_index": 2,
-     "is_correct": false,
-     "explanation": "Zone 1 states that a firm should stay open at a loss if P >= AVC, because operating loses less money than shutting down entirely and still paying fixed costs."
+     "correct_index": 1,
+     "is_correct": true,
+     "explanation": "The text states that if a grain farmer buys an ad saying 'Our wheat is yellower,' they waste every dollar because the product is standard and they can already sell 100% of their stock at the market price."
     },
     {
-     "id": "f872a8135b9c479789ef5c19d40c8dd7",
-     "prompt": "What is the defining characteristic of a Monopsony?",
-     "topic": "Real-World Industry Power",
+     "id": "d9c8ab6c5a2940b69a418e72162a729f",
+     "prompt": "Under what short-run condition should a firm in a perfectly competitive market make an immediate shutdown decision?",
+     "topic": "Short-Run Cost Analysis",
      "selected_index": 2,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "A Monopsony occurs when there is only one buyer, giving the single buyer power to dictate low purchase prices to suppliers."
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "Zone 2 specifies immediate shutdown when P < AVC, meaning the price cannot even pay for daily labor and fuel, so operating adds fresh variable losses."
     },
     {
-     "id": "4fb5b40dae0d4d178ef46eebb9401465",
-     "prompt": "Why do companies in a pure oligopoly tend to experience frozen prices rather than engaging in continuous price wars?",
-     "topic": "Real-World Industry Power",
+     "id": "a46574c4ee0e4d81ac831c5169748084",
+     "prompt": "What structural characteristic defines a Monopsony?",
+     "topic": "Buyer Power",
      "selected_index": 3,
-     "correct_index": 0,
-     "is_correct": false,
-     "explanation": "If a firm cuts prices aggressively in an oligopoly, rivals match the cut within minutes so nobody gains volume and all firms simply earn less revenue."
-    },
-    {
-     "id": "3126b1a4a3614373bc445f7d2bfb7fc5",
-     "prompt": "How does Monopolistic Competition differ from Perfect Competition according to the structural summary?",
-     "topic": "Real-World Industry Power",
-     "selected_index": 0,
      "correct_index": 1,
      "is_correct": false,
-     "explanation": "Monopolistic Competition involves many sellers, differentiated products, moderate price control via loyalty, very high advertising, and low entry barriers."
+     "explanation": "A monopsony occurs when there is only one buyer holding the power, such as thousands of tea farmers facing a single processing plant (like ÇAYKUR) that dictates low purchase prices."
+    },
+    {
+     "id": "2bde14a6b33a4f399362ffa85cf4d29f",
+     "prompt": "According to the comparative market structure summary, which market structure features 'Few Giants' as sellers and 'Very High' entry barriers?",
+     "topic": "The Big Picture",
+     "selected_index": 0,
+     "correct_index": 3,
+     "is_correct": false,
+     "explanation": "The comparison table lists Oligopoly as having 'Few Giants' as sellers, 'Same / Distinct' products, and 'Very High' entry barriers."
     }
    ],
-   "recommendation": "Review: Market Fundamentals & Extremes, Real-World Industry Power. Then retry.",
+   "recommendation": "Review: Buyer Power, Core Market Mechanics, The Big Picture. Then retry.",
    "next_level": "Beginner"
   },
-  "quiz_latency": 9.413798916968517,
-  "quiz_api_s": 9.413285041926429,
-  "quiz_tokens": 3327,
-  "eval_latency": 4.537496715784073e-05,
+  "quiz_latency": 4.346414624946192,
+  "quiz_api_s": 4.345311167067848,
+  "quiz_tokens": 3357,
+  "quiz_llm_calls": 1,
+  "eval_latency": 4.8874993808567524e-05,
   "attempts": 1,
   "errors": []
  },
@@ -1395,160 +1403,161 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question directly reflects the core definition of Perfect Competition provided in the text."
+   "reason": "The question directly reflects the definition of market equilibrium provided in Block 2."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question accurately tests the short-run cost analysis logic presented in Block 11."
+   "reason": "The question accurately tests the concept of advertising in perfect competition as explained in Block 10."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question correctly identifies the definition of Monopsony as described in Block 18."
+   "reason": "The question correctly identifies the shutdown rule from Block 11."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question captures the strategic reasoning behind price rigidity in oligopolies explained in Block 22."
+   "reason": "The question uses the specific example provided in the text to define Monopsony in Block 18."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "The question effectively uses the summary table in Block 25 to distinguish between market structures."
+   "reason": "The question directly references the summary table provided in Block 25."
   }
  ],
  "quiz|W4-How Markets Work and Market Structures.pptx|Advanced": {
   "quiz": [
    {
-    "id": "5248ba20156f458ead1683ae8551dae4",
-    "prompt": "What defines a market equilibrium where Qs equals Qd according to the provided material?",
+    "id": "9f6c257cbe76437b9a73bb12b6ab580a",
+    "prompt": "According to the material, what specific condition defines market equilibrium?",
     "options": [
-     "There is a persistent surplus of unsold inventory in warehouses.",
-     "Zero surplus, zero shortage, and trade maximizes social welfare without government force.",
-     "Consumers experience a shortage and engage in bidding wars.",
-     "Firms artificially set prices using high barriers to entry."
+     "Supply exceeds demand ($Qs > Qd$)",
+     "Demand outstrips supply ($Qd > Qs$)",
+     "Supply exactly equals demand ($Qs = Qd$)",
+     "Price is greater than equilibrium price ($P > Pe$)"
     ],
-    "topic": "Core Market Mechanics"
+    "topic": "Market Equilibrium"
    },
    {
-    "id": "16f423e4f7824c3da1742ebae62cca22",
-    "prompt": "According to the short-run cost analysis, when should a firm in Perfect Competition execute an immediate shutdown?",
+    "id": "c3a08a0e29fd478b8295c67536782015",
+    "prompt": "In Perfect Competition, why is advertising considered a waste of money?",
     "options": [
-     "When P < AVC, because operating cannot even cover daily labor and fuel and adds fresh variable losses.",
-     "When fixed costs like land rent and factory leases must be paid.",
-     "When P ≥ AVC, because operating loses less than shutting down.",
-     "When the firm wants to transition into a monopoly structure."
+     "Because advertising is illegal for commodity producers",
+     "Because the product is standard and firms can already sell 100% of their stock at the market price without spending on marketing",
+     "Because consumers possess perfect information and refuse to look at billboards",
+     "Because price-takers are not allowed to earn any revenue to spend on ads"
+    ],
+    "topic": "Perfect Competition"
+   },
+   {
+    "id": "8e6d3d04c6fd4e6da87e462244cb2b3a",
+    "prompt": "Under what short-run condition should a firm in Perfect Competition execute an immediate shutdown?",
+    "options": [
+     "$P \\geq AVC$",
+     "Fixed costs drop to zero",
+     "$P < AVC$",
+     "$Qs > Qd$"
     ],
     "topic": "Short-Run Cost Analysis"
    },
    {
-    "id": "2b680e15b5dd4a83961136458bae5ca2",
-    "prompt": "Why do wheat farmers in Perfect Competition spend zero dollars on advertising?",
+    "id": "e0a56841df8c4100abc9af069c56be0d",
+    "prompt": "Which of the following best describes the structural characteristic of a Bilateral Monopoly?",
     "options": [
-     "Because advertising is legally banned for grain products.",
-     "Because their products are identical and they can already sell 100% of their stock at the market price without marketing.",
-     "Because they hold monopoly pricing power.",
-     "Because they face extreme regulatory barriers to entry."
+     "One single seller faces one single buyer",
+     "One firm is both the sole buyer of raw materials and sole seller of finished products",
+     "Few giant firms dominate a differentiated market",
+     "Countless sellers offer identical products with zero entry barriers"
     ],
-    "topic": "Market Dynamics"
+    "topic": "Market Structures"
    },
    {
-    "id": "575e24fc113f4d4cab34ca8fa9b1837d",
-    "prompt": "What characterizes the 'Sweezy Result' in an oligopoly market?",
+    "id": "7331a91b7f194098981349b9d1be6374",
+    "prompt": "What is the defining pricing rule for a monopolist facing a downward-sloping demand curve?",
     "options": [
-     "Firms constantly undercut each other in an unrestricted price war until one remains.",
-     "Prices freeze because raising prices leads to lost market share and price cuts are immediately matched by rivals, shifting competition to ads and features.",
-     "Firms freely enter and exit the market with zero financial penalties.",
-     "A single buyer dictates the purchase price of all manufactured goods."
+     "Marginal Revenue equals Price ($MR = P$)",
+     "Marginal Revenue is greater than Price ($MR > P$)",
+     "Marginal Revenue is less than Price ($MR < P$)",
+     "Marginal Revenue is zero ($MR = 0$)"
     ],
-    "topic": "Game Theory & Pricing"
-   },
-   {
-    "id": "d4e4482e99cc48f38a65bc464cf4cadb",
-    "prompt": "Which of the following correctly describes a Bilateral Monopoly?",
-    "options": [
-     "One firm is the sole buyer of raw agricultural materials and also the sole seller of finished products.",
-     "A market structure where countless buyers and sellers trade identical products.",
-     "A situation where one single seller faces one single buyer, making traditional pricing math stop and relying on raw bargaining power.",
-     "Multiple dominant firms cooperating openly through an official cartel quota."
-    ],
-    "topic": "Complex Market Power"
+    "topic": "Monopoly"
    }
   ],
   "answers": {
-   "5248ba20156f458ead1683ae8551dae4": 0,
-   "16f423e4f7824c3da1742ebae62cca22": 1,
-   "2b680e15b5dd4a83961136458bae5ca2": 2,
-   "575e24fc113f4d4cab34ca8fa9b1837d": 3,
-   "d4e4482e99cc48f38a65bc464cf4cadb": 0
+   "9f6c257cbe76437b9a73bb12b6ab580a": 0,
+   "c3a08a0e29fd478b8295c67536782015": 1,
+   "8e6d3d04c6fd4e6da87e462244cb2b3a": 2,
+   "e0a56841df8c4100abc9af069c56be0d": 3,
+   "7331a91b7f194098981349b9d1be6374": 0
   },
   "feedback": {
-   "score": 0.0,
-   "correct": 0,
+   "score": 40.0,
+   "correct": 2,
    "total": 5,
    "details": [
     {
-     "id": "5248ba20156f458ead1683ae8551dae4",
-     "prompt": "What defines a market equilibrium where Qs equals Qd according to the provided material?",
-     "topic": "Core Market Mechanics",
-     "selected_index": 0,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "The text states that market equilibrium is the exact price point where supply equals demand, resulting in zero surplus, zero shortage, and maximizing social welfare without government force."
-    },
-    {
-     "id": "16f423e4f7824c3da1742ebae62cca22",
-     "prompt": "According to the short-run cost analysis, when should a firm in Perfect Competition execute an immediate shutdown?",
-     "topic": "Short-Run Cost Analysis",
-     "selected_index": 1,
-     "correct_index": 0,
-     "is_correct": false,
-     "explanation": "The material specifies that Zone 2 (Immediate Shutdown) occurs when P < AVC, meaning the price cannot pay for daily labor and fuel, and operating adds fresh variable losses to rent."
-    },
-    {
-     "id": "2b680e15b5dd4a83961136458bae5ca2",
-     "prompt": "Why do wheat farmers in Perfect Competition spend zero dollars on advertising?",
-     "topic": "Market Dynamics",
-     "selected_index": 2,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "The text notes that billboards for wheat are a waste of money because the product is standard and farmers can already sell 100% of their stock at the market price without spending on marketing."
-    },
-    {
-     "id": "575e24fc113f4d4cab34ca8fa9b1837d",
-     "prompt": "What characterizes the 'Sweezy Result' in an oligopoly market?",
-     "topic": "Game Theory & Pricing",
-     "selected_index": 3,
-     "correct_index": 1,
-     "is_correct": false,
-     "explanation": "The material explains that if you raise prices alone you lose share, and if you cut prices rivals match within minutes; consequently, the Sweezy Result causes prices to freeze and competition to shift to ads, gift points, and network coverage."
-    },
-    {
-     "id": "d4e4482e99cc48f38a65bc464cf4cadb",
-     "prompt": "Which of the following correctly describes a Bilateral Monopoly?",
-     "topic": "Complex Market Power",
+     "id": "9f6c257cbe76437b9a73bb12b6ab580a",
+     "prompt": "According to the material, what specific condition defines market equilibrium?",
+     "topic": "Market Equilibrium",
      "selected_index": 0,
      "correct_index": 2,
      "is_correct": false,
-     "explanation": "The text defines a Bilateral Monopoly as a 'clash of giants' where one single seller faces one single buyer, halting traditional pricing math and determining prices by raw bargaining power."
+     "explanation": "The text states that Equilibrium is the exact price point where the quantity sellers want to produce equals the quantity buyers want to purchase ($Qs = Qd$)."
+    },
+    {
+     "id": "c3a08a0e29fd478b8295c67536782015",
+     "prompt": "In Perfect Competition, why is advertising considered a waste of money?",
+     "topic": "Perfect Competition",
+     "selected_index": 1,
+     "correct_index": 1,
+     "is_correct": true,
+     "explanation": "The material notes that billboards for wheat are wasted money because the product is standard, and farmers can already sell 100% of their stock at the market price without spending on marketing."
+    },
+    {
+     "id": "8e6d3d04c6fd4e6da87e462244cb2b3a",
+     "prompt": "Under what short-run condition should a firm in Perfect Competition execute an immediate shutdown?",
+     "topic": "Short-Run Cost Analysis",
+     "selected_index": 2,
+     "correct_index": 2,
+     "is_correct": true,
+     "explanation": "The text details 'Zone 2: Immediate Shutdown ($P < AVC$)' where the price cannot even pay for daily labor and fuel, and operating adds fresh variable losses to rent."
+    },
+    {
+     "id": "e0a56841df8c4100abc9af069c56be0d",
+     "prompt": "Which of the following best describes the structural characteristic of a Bilateral Monopoly?",
+     "topic": "Market Structures",
+     "selected_index": 3,
+     "correct_index": 0,
+     "is_correct": false,
+     "explanation": "The material defines a Bilateral Monopoly as a 'Clash of Giants' where one single seller faces one single buyer, and traditional pricing math stops in favor of raw bargaining power."
+    },
+    {
+     "id": "7331a91b7f194098981349b9d1be6374",
+     "prompt": "What is the defining pricing rule for a monopolist facing a downward-sloping demand curve?",
+     "topic": "Monopoly",
+     "selected_index": 0,
+     "correct_index": 2,
+     "is_correct": false,
+     "explanation": "The material states under 'Economic Restraint' that the Monopoly Rule is Marginal Revenue < Price ($MR < P$) because lowering the price to sell an additional unit reduces revenue across all earlier units too."
     }
    ],
-   "recommendation": "Review: Complex Market Power, Core Market Mechanics, Game Theory & Pricing, Market Dynamics, Short-Run Cost Analysis. Then retry.",
+   "recommendation": "Review: Market Equilibrium, Market Structures, Monopoly. Then retry.",
    "next_level": "Intermediate"
   },
-  "quiz_latency": 6.176845207926817,
-  "quiz_api_s": 6.176067958003841,
-  "quiz_tokens": 3441,
-  "eval_latency": 3.2540992833673954e-05,
+  "quiz_latency": 2.499707957962528,
+  "quiz_api_s": 2.498873042059131,
+  "quiz_tokens": 3365,
+  "quiz_llm_calls": 1,
+  "eval_latency": 3.1250063329935074e-05,
   "attempts": 1,
   "errors": []
  },
@@ -1558,270 +1567,270 @@
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 4,
-   "reason": "The question accurately reflects the core mechanics of market equilibrium as defined in the text."
+   "reason": "The question is directly supported by the text and is clear, though it is a foundational concept rather than advanced."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "Correctly identifies the specific economic threshold for the shutdown decision provided in the text."
-  },
-  {
-   "grounded": 5,
-   "answer_correct": 5,
-   "clarity": 5,
-   "difficulty_match": 4,
-   "reason": "Clearly explains the logic behind the lack of advertising in perfect competition based on the provided material."
+   "reason": "Accurately reflects the economic logic provided in the text regarding Perfect Competition."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "Demonstrates an advanced understanding of oligopolistic price rigidity and game theory as described in the text."
+   "reason": "Correctly identifies the shutdown rule as specified in the short-run cost analysis section."
   },
   {
    "grounded": 5,
    "answer_correct": 5,
    "clarity": 5,
    "difficulty_match": 5,
-   "reason": "Correctly distinguishes between complex market power structures mentioned in the material."
+   "reason": "Clearly distinguishes between complex market power structures defined in the text."
+  },
+  {
+   "grounded": 5,
+   "answer_correct": 5,
+   "clarity": 5,
+   "difficulty_match": 5,
+   "reason": "Tests the specific mathematical relationship between MR and Price for a monopolist as stated in the material."
   }
  ],
  "judge_fb|0|10": [
   {
    "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback confirms the correct answer and reinforces the terminology used in the course."
+  },
+  {
+   "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback correctly identifies the error and provides the specific definition from the course material to clarify the concept."
+   "reason": "The feedback confirms the correct answer and adds a brief, helpful explanation of why Aristotle held that view."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback confirms the correct answer and provides a concise summary of the concept's definition."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback clearly identifies the error, provides the correct answer, and explains the reasoning behind the Physiocrats' perspective."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback corrects the student's misconception and explains the core of Adam Smith's argument regarding wealth."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 4,
-   "reason": "The feedback confirms the correct answer and reinforces the definition, though it is brief."
+   "reason": "The feedback confirms the correct answer and reinforces the course taxonomy."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback clearly explains the correct concept and why it was the intended answer, distinguishing it from the student's incorrect choice."
+   "reason": "The feedback confirms the correct answer and adds helpful context by contrasting it with 'oikonomia'."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback provides the correct answer and adds helpful context regarding the Physiocrats' view on manufacturing."
+   "reason": "The feedback confirms the correct answer and explains the functional importance of the concept in a historical context."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback uses a direct, famous quote from the source material to effectively correct the student's misconception."
+   "reason": "The feedback corrects the student's error and provides a clear, logical explanation for why the Physiocrats viewed soil as the only producer."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback clearly defines the term 'Tradition' and explains why it fits the description provided in the question."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback reinforces the correct answer and provides additional context by contrasting it with 'Oikonomia'."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback identifies the correct term and explains its function as a credit instrument, correcting the student's confusion with physical bullion."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback provides the correct answer and explains the reasoning behind the Physiocrats' classification of sectors."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback provides a clear, illustrative example of Marx's theory of surplus value, which directly addresses the student's incorrect answer."
+   "reason": "The feedback corrects the student's fundamental misunderstanding of Say's Law and explains the mechanism behind it."
   }
  ],
  "judge_fb|10|10": [
   {
    "feedback_correct": 5,
-   "feedback_helpful": 2,
-   "reason": "The feedback is factually correct but redundant, as it simply repeats the student's correct answer back to them without confirming they were right."
+   "feedback_helpful": 3,
+   "reason": "The feedback is accurate but redundant, as it simply restates the correct answer which the student already provided perfectly."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate and adds helpful context to the student's correct answer."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate and provides a helpful elaboration on the student's correct answer."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback clearly identifies the error and provides the correct conceptual explanation."
+   "reason": "The feedback correctly identifies the student's error and provides the necessary correction with a clear explanation."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback corrects the student's misconception by contrasting their answer with the specific terminology used in the course material."
+   "reason": "The feedback effectively corrects the student's confusion between Marxian theory and Marginalist theory with a clear example."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback provides the correct historical context and explains the mechanism of Colbertism effectively."
+   "reason": "The feedback clarifies the specific terminology required ('willingness' vs 'desire') to ensure the student understands the economic definition."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate and reinforces the student's correct answer with a clear explanation."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate and confirms the student's correct answer by referencing the course material."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback provides a clear, illustrative example to explain the concept of surplus value, which helps correct the student's confusion with Physiocratic theory."
+   "reason": "The feedback correctly identifies the student's error and explains the concept of a surplus in a way that is easy to visualize."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback uses the exact definitions from the course material to clarify the distinction between 'desire' and 'willingness'."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback clearly states the Law of Demand and explains the inverse relationship, directly addressing the student's incorrect statement."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback provides a clear definition and relevant examples to correct the student's confusion with inferior goods."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback explains the concept of equilibrium effectively, contrasting it with the student's incorrect assumption about producer pricing power."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback provides a structured list of the correct factors, which directly contradicts the student's incorrect answer."
+   "reason": "The feedback clearly corrects the student's misconception and lists the actual factors contributing to economies of scale."
   }
  ],
  "judge_fb|20|10": [
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback confirms the correct answer and provides a clear, concise explanation of the two required factors."
+   "reason": "The tutor correctly identifies the missing nuance in the student's answer and provides a clear, concise explanation of the two required factors."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback clearly explains the concepts of Income and Substitution effects to correct the student's misconception."
+   "reason": "The tutor clearly distinguishes between a movement along the curve and a shift of the curve, explaining the underlying economic logic."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate and reinforces the correct answer, though it essentially restates the definition provided in the correct answer."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback explains the mechanism of a surplus and why sellers react with discounts, directly addressing the student's incorrect answer."
+   "reason": "The tutor corrects the student's misconception about market shocks and provides the correct economic outcome for high pricing."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback uses a relatable example (baristas) to explain the concept of diminishing returns effectively."
+   "reason": "The tutor effectively corrects the student by defining the actual drivers of economies of scale, contrasting them with the student's incorrect focus on diseconomies."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 4,
+   "reason": "The feedback is accurate and helpful for reinforcement, even though the student already provided the correct answer."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback provides the correct list of factors and explains why they lead to economies of scale."
+   "reason": "The tutor provides a helpful elaboration on the two concepts, adding value beyond just confirming the correct answer."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback correctly identifies the two components of demand and clarifies the student's error regarding peer advice."
+   "reason": "The tutor correctly identifies the student's confusion with Giffen goods and provides a clear distinction for Veblen goods."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback points the student to the correct section of the material and explains the purpose of the two effects."
+   "reason": "The tutor addresses the incorrect answer and explains the market mechanism of a surplus clearly."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback clearly defines the numerator and denominator of the PED ratio, correcting the student's confusion."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback provides a clear definition of Veblen goods and explains the psychological aspect of high pricing."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback correctly identifies the drivers of economies of scale and contrasts them with the student's incorrect focus on bureaucratic issues."
+   "reason": "The tutor correctly identifies that the student confused economies of scale with diseconomies and provides the correct terminology and examples."
   }
  ],
  "judge_fb|30|10": [
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback clearly corrects the student's misconception and explains the equilibrium condition."
+   "reason": "The feedback confirms the correct answer and provides a clear, intuitive explanation of the underlying mechanism."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback reinforces the student's correct answer with a concrete, relatable example."
+   "reason": "The feedback reinforces the definition and provides relevant examples to help the student contextualize the concept."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback directly addresses the student's error by providing the correct definition and a clear example."
+   "reason": "The feedback uses a concrete, relatable example to explain the economic logic behind the answer."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback corrects the student's confusion between a bilateral monopoly and a monopsony."
+   "reason": "The feedback effectively corrects the student's error by explaining the specific economic reasoning (revenue loss on previous units) for why MR < P."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback provides a comprehensive correction by listing the actual characteristics of an oligopoly."
+   "reason": "The feedback clearly distinguishes between the student's incorrect term (Monopoly) and the correct term (Monopsony) using a real-world example."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback explains the 'price taker' concept well, directly addressing why the student's answer was incorrect."
+   "reason": "The feedback directly addresses the student's misconception by contrasting their answer with the definition of equilibrium."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback explains the logic behind the P >= AVC rule, which is more helpful than just stating the formula."
+   "reason": "The feedback provides a clear, illustrative example that reinforces the student's correct understanding."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback clearly distinguishes a monopsony from an oligopoly, correcting the student's error."
+   "reason": "The feedback provides a concise explanation of the economic rationale behind the shutdown rule."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback explains the strategic interaction (game theory aspect) behind price rigidity in oligopolies."
+   "reason": "The feedback corrects the student's confusion by clearly defining the structural characteristics of a monopsony."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback provides a clear comparison, correcting the student's confusion with a monopoly."
+   "reason": "The feedback provides the correct classification and references the specific characteristics that define an oligopoly."
   }
  ],
  "judge_fb|40|5": [
   {
    "feedback_correct": 5,
    "feedback_helpful": 5,
-   "reason": "The feedback directly corrects the student's misconception by restating the definition provided in the material."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback clearly distinguishes between fixed costs and variable costs, explaining why the student's answer was incorrect."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback effectively addresses the student's error regarding market structure and explains the logic behind the lack of advertising."
-  },
-  {
-   "feedback_correct": 5,
-   "feedback_helpful": 5,
-   "reason": "The feedback provides a clear explanation of the Sweezy Result and corrects the student's confusion with monopsony."
+   "reason": "The feedback clearly corrects the student's misconception by restating the definition of equilibrium and providing the correct mathematical notation."
   },
   {
    "feedback_correct": 5,
    "feedback_helpful": 4,
-   "reason": "The feedback is accurate and identifies the core concept, though it could have explicitly pointed out that the student described a vertical integration scenario rather than a bilateral monopoly."
+   "reason": "The feedback confirms the student's correct answer and adds a helpful, illustrative example from the material to reinforce the concept."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback confirms the correct answer and provides the economic reasoning behind the shutdown rule, which helps deepen understanding."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback directly addresses the student's incorrect answer by providing the correct definition and using descriptive language to distinguish it from the student's description of perfect competition."
+  },
+  {
+   "feedback_correct": 5,
+   "feedback_helpful": 5,
+   "reason": "The feedback corrects the student's error and explains the underlying economic logic (the revenue effect on earlier units) for why MR < P."
   }
  ]
 }

@@ -1,9 +1,9 @@
 """
-Ortak LLM çağrı fonksiyonu (judge ve baseline_tutor ikisi de bunu kullanır).
+Shared LLM call used by the judge.
 
-- .env / env.txt dosyasını okur
-- Free tier için her model ayrı ayrı yavaşlatılır (dakikada 5 istek -> 13 sn arayla)
-- 429 / 503 hatalarında bekleyip tekrar dener, günlük kota dolarsa hemen durur
+- reads .env / env.txt
+- free-tier rate limiting per model (default: at most one request every 13 s)
+- retries on HTTP 429 / 503, stops immediately when the daily quota is exhausted
 """
 import json
 import os
@@ -26,7 +26,7 @@ LAST_API_SECONDS = [None]  # duration of the last successful request (no throttl
 
 
 def call_json(prompt: str, model: str, temperature: float = 0) -> tuple[dict, int]:
-    """LLM'e prompt gönderir, JSON cevabı ve kullanılan token sayısını döndürür."""
+    """Sends the prompt and returns (parsed JSON answer, total tokens)."""
     from openai import (OpenAI, RateLimitError, InternalServerError,
                         APIConnectionError, APITimeoutError)
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"],
@@ -50,26 +50,25 @@ def call_json(prompt: str, model: str, temperature: float = 0) -> tuple[dict, in
             tokens = resp.usage.total_tokens if resp.usage else 0
             return json.loads(text), tokens
         except (RateLimitError, InternalServerError, APIConnectionError, APITimeoutError) as e:
-            code = getattr(e, "status_code", "baglanti")
+            code = getattr(e, "status_code", "connection error")
             if "per day" in str(getattr(e, "body", "")):
                 raise RuntimeError(
-                    f"GÜNLÜK KOTA DOLDU ({model}). Yarın tekrar dene ya da .env içinde "
-                    "bu modeli başka bir modelle değiştir.") from None
+                    f"Daily quota exhausted for {model}. Try again tomorrow or set another "
+                    "model in .env.") from None
             pause = 20 * (attempt + 1)
-            print(f"   Hata {code} ({model}) – {pause} sn bekleyip tekrar deniyorum "
-                  f"({attempt + 1}/6)...")
+            print(f"   HTTP {code} ({model}) – retrying in {pause} s ({attempt + 1}/6)")
             time.sleep(pause)
-    raise RuntimeError(f"{model} 6 denemede de cevap vermedi. Model yoğun olabilir: "
-                       ".env içinde başka bir modelle değiştir.")
+    raise RuntimeError(f"{model} did not answer after 6 attempts (model busy?). "
+                       "Set another model in .env.")
 
 
 def as_list(out, key: str) -> list:
-    """Model bazen {"key": [...]} yerine direkt [...] döndürür: ikisini de kabul et."""
+    """Accepts both {"key": [...]} and a bare [...] answer from the model."""
     if isinstance(out, list):
         return out
     if key in out:
         return out[key]
-    for v in out.values():          # anahtar farklı yazılmışsa ilk listeyi al
+    for v in out.values():          # key spelled differently: take the first list
         if isinstance(v, list):
             return v
-    return [out]                     # tek bir nesne döndüyse
+    return [out]                     # a single object was returned

@@ -3,3 +3,5 @@ matplotlib
 openai
 pypdf
 python-pptx
+openpyxl
+python-dotenv

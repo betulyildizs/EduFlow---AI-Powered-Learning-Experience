@@ -1,332 +1,372 @@
 material,level,summary,latency_s,api_s,tokens,extract_s,faithful,coverage,level_fit,reason
-W2 Economic Systems.pptx,Beginner,"Here is a concise study summary of the course material, tailored for a beginner level:
+W2 Economic Systems.pptx,Beginner,"Here is a concise study summary tailored for a beginner level, based strictly on the provided course material.
 
-# Study Summary: The Evolution of Economic Systems
+# Economic Systems: Study Summary
 
-### 1. The Foundational Problem of Economics
-Every society faces limited resources (land, labor, tools) and must answer two universal questions:
-*   **What will be produced?** (e.g., food, defense weapons, or public temples)
-*   **How will it be shared?** (who gets the goods: rulers, landowners, or workers)
+## 1. The Foundational Problem
+Every human society faces limited resources (land, labor, and tools) and must answer two universal questions:
+1. **What will be produced?** (e.g., food, weapons, or temples)
+2. **How will it be shared?** (who gets the final goods)
 
-### 2. How Societies Coordinate (Historical Taxonomy)
-*   **Tradition:** Customs and family lines dictate jobs to keep society stable.
-*   **Command:** A central authority (like Pharaohs or Soviet planners) gives all economic orders.
-*   **The Market:** Voluntary trade and price signals balance supply and demand freely.
+## 2. Historical Ways Societies Coordinate
+Societies historically use three methods to organize work and survival:
+* **Tradition:** Customs and jobs passed down through family lines.
+* **Command:** A central authority (like a Pharaoh or state planner) gives all orders.
+* **The Market:** Millions of independent buyers and sellers balance supply and demand through voluntary trade and prices.
 
-### 3. Ancient & Medieval Economic Thought
-*   **Ancient Greece:** Focus was on *Oikonomia* (wise household management and meeting genuine human needs) and civic virtue, rather than chasing financial profit (*Chrematistics*). Plato and Aristotle both warned that excess luxury and charging interest on loans were harmful.
-*   **Roman Law:** Provided the bedrock for markets through **Private Property Rights** and **Freedom of Contract**.
-*   **Medieval Order:** The Church banned interest (viewing time as belonging to God) and enforced the **Just Price** (covering costs plus an honest living). 
-*   **Eastern Trade (700–1200 CE):** Islamic thinkers praised commerce as mutual aid, developing early financial tools like *Suftaja* (bills of exchange) and *Mudaraba* (partnerships).
+## 3. Ancient & Medieval Thought
+* **Ancient Greece:** Focused on *oikonomia* (wise household management and meeting genuine human needs) and civic virtue rather than chasing wealth. Aristotle rejected *chrematistics* (making money from money, such as charging interest).
+* **Roman Law:** Established foundational market bedrock through **private property rights** and **freedom of contract**.
+* **Medieval Order:** Guilds fixed prices, and the Church banned interest because time belongs to God. The **Just Price** doctrine viewed charging extra due to a buyer's desperation as theft.
 
-### 4. Early Modern Era & Mercantilism (1450–1750)
-*   **Mercantilism:** Kings measured national power by accumulated gold (Bullionism). Trade was viewed as a zero-sum battle, pushing nations to maximize exports, block imports, and maintain cheap labor.
-*   **The 1714 Catalyst (Mandeville):** The *Fable of the Bees* argued that private desires for luxury create jobs, while total austerity destroys businesses.
-*   **The Physiocrats:** Believed only agriculture produces a true surplus, and advocated for *Laissez-Faire* (letting the economy balance itself without state tampering).
+## 4. The Rise of Global Trade & Mercantilism
+* **Eastern Trade:** Islamic thinkers (like Al-Ghazali) viewed commerce as virtuous mutual aid. Financial tools like *suftaja* (bills of exchange) and *mudaraba* (partnerships) safely enabled long-distance trade.
+* **Mercantilism (1450–1750):** Kings measured national power by the gold and silver in their vaults (**bullionism**). This system viewed trade as a zero-sum game, pushing nations to maximize exports, block imports, and maintain cheap labor. 
 
-### 5. The Classical Revolution & Industrial Growth
-*   **Adam Smith (1776):** Defined wealth as total human labor and production. Introduced the **Invisible Hand**, where self-interest and competition guide the public good naturally through price signals without central planners.
-*   **J.B. Say's Law:** Argued that ""supply creates its own demand,"" meaning production generates enough income to buy all output, preventing permanent general overproduction.
-*   **The Malthusian Trap:** Warned that population grows geometrically while food grows arithmetically, trapping mankind in poverty—until the **Industrial Revolution** (""Hockey Stick Breakout"") broke this ceiling using steam, coal, and machinery.
+## 5. The Enlightenment & Classical Economics
+* **The Physiocrats:** Argued that agriculture is the only true producer of wealth because it creates a biological surplus. They promoted **laissez-faire** (""let goods pass and let people produce"").
+* **Adam Smith (1776):** Proved true wealth is human labor and production. Through the **Invisible Hand**, individual self-interest and competition combine via price signals to meet society's daily needs without central planners.
+* **Say's Law:** Maintained that ""supply creates its own demand,"" meaning general, permanent overproduction is impossible because production generates equal purchasing power.
 
-### 6. Modern Critiques & Economic Crises
-*   **Karl Marx (19th Century):** Argued that capitalism exploits workers by extracting **Surplus Value** (profit from unpaid labor time).
-*   **Neoclassical Economics (1870s):** Shifted focus to **Marginal Utility** (subjective customer value) and self-balancing markets.
-*   **Keynes & The Great Depression (1929):** Showed that in a crisis (""Paradox of Thrift""), government must step in as a buyer of last resort through public spending to revive demand.
+## 6. Escaping the Malthusian Trap
+* **The Malthusian Trap:** Warned that food grows arithmetically while population grows geometrically, trapping humans in poverty.
+* **The Breakout:** Mineral energy (steam, coal) and machinery allowed production to outpace population growth, raising GDP per capita dramatically after 1820.
 
-### 7. Comparison of Modern Economic Systems
-*   **Capitalism:** Private ownership, decentralized prices, state acts as a referee protecting property.
-*   **Socialism:** Collectivized state ownership, central government planning.
-*   **Mixed System:** Private and public ownership, regulated open markets, state acts as a regulator and safety net.",5.229,5.228418666054495,3233,,5,5,5,"The summary is highly accurate, covers all key sections of the text, and uses accessible language appropriate for a beginner."
-W2 Economic Systems.pptx,Intermediate,"Here is a concise study summary tailored for an intermediate level, based directly on the provided course material.
+## 7. 19th and 20th-Century Shifts
+* **Karl Marx:** Argued that capitalism exploits workers by extracting **surplus value** (unpaid labor time beyond what covers a worker's daily wage).
+* **Neoclassical Economics (1870s):** Introduced **marginal utility**, arguing that subjective customer value (not labor hours) sets prices.
+* **Keynesian Economics (1929):** Triggered by the Great Depression, Keynes showed that during panic, private spending dies (the Paradox of Thrift), requiring governments to act as a **buyer of last resort** through deficit spending.
 
-# Study Summary: The Birth of Economic Thought
+## 8. Modern Economic Systems Taxonomy
+* **Capitalism:** Private ownership; decentralized price signals; state acts as a referee protecting property.
+* **Socialism:** Collectivized state ownership; central government decides; state is the total planner.
+* **Mixed System:** Both private and public ownership; regulated open markets; state acts as a regulator and safety net.",27.96,6.067109750001691,3237,,5,5,5,"The summary is highly accurate, covers all key sections of the text, and uses accessible language perfectly suited for a beginner."
+W2 Economic Systems.pptx,Intermediate,"Here is a concise study summary tailored for an intermediate level, grounded strictly in the provided course material.
+
+# Economic Systems: The Birth of Economic Thought — Study Summary
+
+## 1. The Foundational Problem
+Every society faces two universal economic questions due to limited resources (land, labor, tools):
+1. **What will be produced?** (e.g., food, defense weapons, or public temples).
+2. **How will it be shared?** (who receives the output: rulers, landowners, or workers).
+
+Societies coordinate allocation through three primary methods: **Tradition** (family customs), **Command** (central authority), and **The Market** (voluntary trade and price signals).
+
+---
+
+## 2. Philosophical & Institutional Foundations
+* **Classical Antiquity (Greece):** Focused on *oikonomia* (wise household management and civic virtue) rather than accumulating wealth. Plato advocated for job specialization to reduce waste. Aristotle distinguished natural economy (*oikonomia*) from unnatural wealth-making (*chrematistics*), condemning interest on loans.
+* **Roman Law:** Established bedrock market institutions through **private property rights** and **freedom of contract**, encouraging long-term investment.
+* **Medieval Order:** Governed by feudal guilds, static social structures, and Church bans on interest and unfair pricing (*Justum Pretium*). 
+* **Global Crossroads (700–1200 CE):** Islamic thinkers viewed commerce as virtuous mutual aid. Financial tools like *suftaja* (bills of exchange) and *mudaraba* (partnerships) enabled long-distance trade.
+
+---
+
+## 3. Early Modern Era & Mercantilism (1450–1750)
+* **Mercantilism:** Defined national power by gold reserves (bullionism). It utilized zero-sum trade logic to maximize exports, block imports, and maintain cheap labor. 
+* **Colbertism vs. 1688 England:** French Colbertism relied on heavy state command and inspectors, whereas the English 1688 Revolution secured property laws and Parliament limits, paving the way for industrialization.
+* **Mandeville's Fable of the Bees:** Argued that private vices (desire for luxury and vanity) drive public economic benefits, while total austerity destroys business.
+
+---
+
+## 4. Enlightenment to Classical Economics
+* **The Physiocrats:** Argued that agriculture is the only true source of biological surplus, introducing *laissez-faire, laissez-passer* (""let goods pass and let people produce"").
+* **Adam Smith (1776):** Shifted the definition of wealth to human labor and production. He explained how the **Invisible Hand** coordinates public good through self-interest, competition, and price signals.
+* **J.B. Say's Law:** Maintained that ""supply creates its own demand,"" making permanent economy-wide gluts impossible.
+* **The Malthusian Trap (1798):** Highlighted the pre-industrial trap where geometric population growth outpaced arithmetic food growth, keeping humanity in poverty until the ""Hockey Stick Breakout"" (steam, coal, machinery, and demographic transition).
+
+---
+
+## 5. 19th and 20th Century Paradigms
+* **Marxism:** Argued that workers are alienated and exploited because capitalists extract **surplus value** from unpaid labor hours.
+* **Neoclassical Economics (1870s):** Shifted value to subjective consumer demand (**marginal utility**, e.g., diamonds vs. water) and viewed markets as self-balancing.
+* **Keynesian Economics (1929 Great Depression):** Challenged self-balancing markets via the **Paradox of Thrift** (where hoarding cash freezes the economy). Keynes advocated for government deficit spending as a ""buyer of last resort.""
+
+---
+
+## 6. Comparative Economic Systems
+* **Capitalism:** Private ownership, decentralized price signals, state as a property-protecting referee.
+* **Socialism:** Collectivized state ownership, central government planning bureaus, state as total output planner.
+* **Mixed System:** Both private and public ownership, regulated open markets, state as regulator and safety net.",6.876,6.874900709022768,3276,,5,5,5,"The summary maintains high fidelity to the source, organizes the information logically for an intermediate student, and balances detail with conciseness."
+W2 Economic Systems.pptx,Advanced,"Here is a concise, advanced-level study summary based strictly on the provided course material.
+
+# Economic Systems: The Birth and Evolution of Economic Thought
 
 ## Key Concepts
 
-### 1. The Foundational Problem
-Every society faces two universal economic questions due to limited resources (land, labor, and tools):
-*   **What will be produced?** (e.g., food, weapons, temples)
-*   **How will it be shared?** (who receives the output)
+### 1. The Foundational Problem and Historical Coordination
+*   **The Two Universal Questions:** Societies must determine *what* to produce (given limited land, labor, and tools) and *how* to share output among rulers, landowners, and workers.
+*   **Three Coordination Mechanisms:** 
+    *   *Tradition:* Customs and family lines dictate jobs for stability.
+    *   *Command:* Central authorities issue all economic orders (e.g., Pharaohs, Soviet boards).
+    *   *The Market:* Independent buyers and sellers coordinate freely through voluntary trade and price signals.
 
-### 2. Historical Coordination Systems
-Societies have historically coordinated production and distribution through three main methods:
-*   **Tradition:** Customs and family lines (inherited jobs).
-*   **Command:** Central authority orders (from Pharaohs to Soviet planners).
-*   **Market:** Voluntary trade and price signals balancing supply and demand.
+### 2. Classical Antiquity to Medieval Order
+*   **Ancient Greek Thought:** Prioritized civic virtue and community harmony over wealth accumulation. 
+    *   *Plato:* Advocated for functional specialization and a rejection of luxury to prevent class conflict.
+    *   *Aristotle:* Distinguished between natural *oikonomia* (household management for genuine needs) and unnatural *chrematistics* (making money from money), condemning interest.
+*   **Roman Law:** Established foundational market institutions through secure **Private Property Rights** and **Freedom of Contract**.
+*   **Medieval Economy:** Dominated by strict guild protectionism, the ban on interest (viewed as selling time, which belongs to God), and the enforcement of the *Justum Pretium* (Just Price).
 
-### 3. Ancient & Medieval Economic Thought
-*   **Ancient Greece:** Focused on civic virtue and *oikonomia* (wise household management) rather than accumulating wealth. Plato advocated for specialization to reduce waste. Aristotle distinguished natural *oikonomia* (meeting real needs) from harmful *chrematistics* (making money from money, condemning interest).
-*   **Roman Law:** Established private property rights and freedom of contract, laying the bedrock for markets.
-*   **Medieval Order:** Governed by feudal guilds (fixed prices) and Church control. Charging interest was banned as ""selling time,"" and goods were expected to sell at a *Justum Pretium* (Just Price).
-*   **Global Crossroads (700–1200 CE):** Islamic thinkers viewed trade as virtuous mutual aid and supported free prices. They introduced vital financial tools like *suftaja* (bills of exchange) and *mudaraba* (partnerships).
+### 3. Global Crossroads and Early Modern Era
+*   **Islamic Contributions (700–1200 CE):** Promoted commerce as mutual aid, supported free prices without artificial caps, and pioneered financial instruments like *Suftaja* (bills of exchange) and *Mudaraba* (partnerships).
+*   **Mercantilism (1450–1750):** A zero-sum, militarized system focused on *Bullionism* (maximizing gold/silver reserves), boosting exports, blocking imports, and maintaining a cheap labor base. 
+    *   *Colbertism (France):* State command that stifled private innovation.
+    *   *1688 England:* Secure property laws that fueled industrialization.
+*   **Early Catalysts & Theories:**
+    *   *Mandeville (1714):* Argued that private vices (vanity, luxury demand) drive public employment and economic activity (""The Fable of the Bees"").
+    *   *Physiocrats:* Viewed soil and agriculture as the sole creators of biological surpluses, championing *laissez-faire*.
 
-### 4. Early Modern Era & Mercantilism (1450–1750)
-*   **Mercantilism:** Defined national power by accumulated bullion (gold and silver). It operated as a zero-sum game focused on maximizing exports, blocking imports via tariffs, and maintaining cheap labor.
-*   **Institutional Paths:** French Colbertism relied on strict state command and inspectors, whereas the 1688 English Revolution secured private property laws, fueling long-term investment.
-*   **Mandeville’s Fable of the Bees:** Argued that private vices (like vanity and demand for luxury) create public benefits and jobs.
+### 4. Classical Economics and the Industrial Breakout
+*   **Adam Smith (1776):** Defined wealth as annual labor and production rather than stored gold. Showed how self-interest aligns with public good via the **Invisible Hand** (Self-Interest $\rightarrow$ Competition $\rightarrow$ Price Signals $\rightarrow$ Public Good).
+*   **Say’s Law:** Posited that ""supply creates its own demand,"" making economy-wide permanent gluts impossible because production generates equal purchasing power.
+*   **The Malthusian Trap:** The historical cycle where geometric population booms quickly outgrew arithmetic food growth, keeping humanity in subsistence poverty until the **Hockey Stick Breakout** (driven by mineral energy and the demographic transition).
 
-### 5. Enlightenment & Classical Economics
-*   **The Physiocrats:** Believed only agriculture yields a true biological surplus. They championed *laissez-faire, laissez-passer* (""let goods pass and let people produce"").
-*   **Adam Smith (1776):** Defined wealth as human labor and production, not stored gold. He explained how the **Invisible Hand** coordinates public good through self-interest, competition, and price signals.
-*   **Say’s Law:** Argued that ""supply creates its own demand,"" making economy-wide permanent overproduction impossible.
-*   **The Malthusian Trap:** Warned that geometric population growth would always outpace arithmetic food growth, keeping humanity trapped in poverty until the **Hockey Stick Breakout** (driven by steam, coal, machinery, and the demographic transition).
+### 5. 19th and 20th-Century Paradigms
+*   **Marxist Critique:** Argued that worker alienation and the extraction of **surplus value** (unpaid labor time appropriated by capitalists) drive the capitalist system.
+*   **Neoclassical Economics (1870s):** Shifted focus to subjective *marginal utility* (customer value) and self-balancing markets where wages and prices adjust automatically.
+*   **Keynesian Economics (1929):** Emerged from the Great Depression, highlighting the *paradox of thrift* and arguing that government deficit spending must act as the ""buyer of last resort"" to revive consumer demand.
 
-### 6. 19th and 20th-Century Critiques & Shifts
-*   **Karl Marx:** Argued that capitalism relies on labor alienation and the extraction of surplus value (unpaid labor time) from workers.
-*   **Neoclassical Marginal Utility (1870s):** Shifted value to subjective customer satisfaction (marginal utility) and assumed self-balancing markets.
-*   **Keynesian Economics (1929):** Triggered by the Great Depression, Keynes highlighted the ""paradox of thrift"" and argued that governments must act as buyers of last resort through deficit spending to revive demand.
-
-### 7. Comparative Economic Systems
-*   **Capitalism:** Private ownership, decentralized price signals, state acts as a referee.
-*   **Socialism:** Collectivized ownership, central government planning, state controls all output.
-*   **Mixed System:** Private and public ownership, regulated open markets, state acts as regulator and safety net.",5.014,5.0138023749459535,3276,,5,5,5,"The summary maintains high fidelity to the source, provides a comprehensive overview, and uses a structure and vocabulary well-suited for an intermediate student."
-W2 Economic Systems.pptx,Advanced,"Here is a concise study summary of the course material, tailored for an advanced level.
-
-# Study Summary: Economic Systems & The Birth of Economic Thought
-
-## 1. The Foundational Problem
-Every society faces two universal economic questions due to limited resources (land, labor, and tools):
-1. **What will be produced?** (e.g., food, defense, public works)
-2. **How will it be shared?** (distribution among rulers, landowners, or workers)
-
-## 2. Historical Coordination Mechanisms
-Societies coordinate survival and wealth through three primary methods:
-* **Tradition:** Customs and hereditary jobs passed down through family lines.
-* **Command:** Direct allocation by a central authority (e.g., Pharaohs, Soviet planning boards).
-* **The Market:** Voluntary trade and price signals balancing supply and demand.
-
-## 3. Classical Antiquity & Philosophical Foundations
-* **Ancient Greece:** Focused on civic virtue and community harmony rather than wealth accumulation. 
-* **Oikonomia vs. Chrematistics (Aristotle):** *Oikonomia* represents natural household management and meeting genuine needs. *Chrematistics* (making money from money, such as charging interest) was viewed as unnatural and unproductive.
-* **Plato:** Advocated for specialization (everyone focusing on a single craft to reduce waste) and the rejection of luxury to prevent class conflict.
-
-## 4. Institutional Foundations & Medieval Order
-* **Roman Law:** Established private property rights and freedom of contract, laying the bedrock for secure long-term investment and trade.
-* **Medieval Guilds & Church:** Enforced strict price controls and static social orders. Charging interest (*usury*) was condemned because time belongs to God, and the ""Just Price"" (*Justum Pretium*) limited pricing strictly to material costs plus an honest living.
-* **Modern Interest Determinants:** Today, interest compensates for **time preference** (delaying consumption), **risk of default** (bankruptcy potential), and **inflation protection** (preserving purchasing power).
-
-## 5. Global Crossroads & Early Modern Era
-* **Islamic Golden Age (700–1200 CE):** Praised commerce as mutual aid, opposed artificial price caps (Al-Ghazali), and pioneered financial instruments like *Suftaja* (bills of exchange) and *Mudaraba* (partnerships).
-* **Mercantilism (1450–1750):** A zero-sum military game focused on **bullionism** (maximizing gold/silver via exports, blocking imports, and maintaining a cheap labor base). 
-* **Institutional Paths:** French *Colbertism* relied on suffocating state command, whereas England's 1688 Revolution secured property laws that fueled industrialization.
-
-## 6. Enlightenment to Classical Economics
-* **Mandeville (1714):** Argued in *The Fable of the Bees* that private vices (vanity and the pursuit of luxury) drive public benefits and employment.
-* **Physiocrats:** Believed agriculture was the sole biological surplus producer (*laissez-faire, laissez-passer*).
-* **Adam Smith (1776):** Defined wealth as annual labor and production. Explained how self-interest and competition interact through the **Invisible Hand** (Self-Interest $\rightarrow$ Competition $\rightarrow$ Price Signals $\rightarrow$ Public Good).
-* **Say’s Law:** ""Supply creates its own demand""; general overproduction is impossible because production generates equal purchasing power via wages, rent, and profit.
-
-## 7. The Malthusian Trap & The Hockey Stick Breakout
-* **Malthusian Trap (1798):** Arithmetic food growth could not keep pace with geometric population booms, trapping humanity in subsistence living.
-* **Breakout:** Industrial machinery (steam and coal) and the demographic transition allowed GDP per capita to surge exponentially after 1820.
-
-## 8. 19th-to-20th-Century Critiques and Paradigms
-* **Marx:** Argued that workers are alienated and exploited through **surplus value extraction** (capitalists pocketing unpaid labor time).
-* **Neoclassical Marginal Utility (1870s):** Value is subjective (determined by the consumer's marginal satisfaction, not labor hours), and markets are self-balancing.
-* **Keynes & The Great Depression (1929):** Highlighted the *paradox of thrift* (hoarding cash freezes the economy) and proved that governments must act as buyers of last resort via deficit spending to stimulate demand.
-
-## 9. Comparative Systems Taxonomy
-* **Capitalism:** Private individuals own resources; decentralized price signals decide output; the state acts as a property-protecting referee.
-* **Socialism:** Collectivized state ownership; central government bureaus decide output; the state is the total planner.
-* **Mixed System:** Both private and public ownership; regulated open markets; the state acts as a regulator and safety net.",3.781,3.78105058404617,3446,,5,5,5,"The summary is excellent, capturing the nuance of the material (such as the distinction between Oikonomia and Chrematistics) and using sophisticated formatting and terminology appropriate for an advanced level."
-"W3-Microeconomics_ Demand, Supply 1.pptx",Beginner,"Here is a concise study summary of the core concepts, tailored for a beginner level:
-
-### Study Summary: Demand, Supply, Market Balance, and Firm Scale
-
-#### 1. Consumer Demand
-* **Effective Demand:** Wanting an item is not enough; demand only exists when you have both the **willingness** to buy and the **ability to pay**.
-* **The Law of Demand:** As an item's price goes down, buyers purchase more of it. As the price goes up, they buy less (an inverse relationship).
-* **Why Prices Change Buying Habits:**
-  * *Income Effect:* Cheaper goods leave you with more real purchasing power.
-  * *Substitution Effect:* Buyers switch from expensive items to cheaper alternatives.
-* **Shifting the Demand Curve:** Factors like consumer income, modern trends, and the prices of related goods (substitutes and complements) can shift the *entire* demand line left or right.
-
-#### 2. Price Elasticity (Sensitivity)
-* **Price Elasticity of Demand (PED):** Measures how strongly customers react when a company changes its prices (like a stretching rubber band).
-* **Elastic vs. Inelastic:**
-  * *Elastic (High Sensitivity):* Customers have many alternatives, so a small price hike causes sales to drop sharply (e.g., rival cafes).
-  * *Inelastic (Low Sensitivity):* Vital goods with few alternatives; price changes barely affect purchases (e.g., life-saving insulin or tap water).
-
-#### 3. Producer Supply
-* **The Law of Supply:** Driven by the profit motive, businesses supply *more* units when market prices rise, and *fewer* units when prices fall.
-* **Shifting the Supply Curve:** Changes in input costs (like wages or electricity), new technology, or the number of market rivals can shift the entire supply line.
-
-#### 4. Market Balance (Equilibrium)
-* **Equilibrium (Point E):** The exact point where **Quantity Demanded = Quantity Supplied**. Shelves are neither empty nor overflowing.
-* **Market Imbalances:**
-  * *Surplus (Price too high):* Excess inventory forces sellers to offer discounts.
-  * *Shortage (Price too low):* High buyer competition drives prices back up.
-
-#### 5. Firm Scale and Efficiency
-* **Short Run vs. Long Run:** In the short run, some inputs are fixed (like store space), leading to diminishing returns if you add too much labor. In the long run, *all* inputs can expand.
-* **Economies of Scale:** As a company expands its production scale, its average unit costs drop due to specialization, automation, and bulk purchasing discounts. 
-* **Diseconomies of Scale:** If a firm grows *too* big, bureaucratic red tape and coordination drag can cause unit costs to rise again.",5.42,5.420242459047586,3437,,5,5,5,"The summary is highly accurate, covers all core themes, and uses accessible language perfectly suited for a beginner."
-"W3-Microeconomics_ Demand, Supply 1.pptx",Intermediate,"Here is a concise study summary of the core concepts, adapted for an intermediate-level student.
+### 6. Comparative Economic Systems
+*   **Capitalism:** Private ownership, decentralized price signals, state acts as a property referee.
+*   **Socialism:** Collectivized state ownership, central government planning bureaus.
+*   **Mixed System:** Both private and public elements, regulated open markets, state acts as regulator and safety net.",5.905,5.904688207898289,3323,,5,5,5,"The summary is excellent for an advanced student, utilizing precise terminology and a structured, analytical approach that synthesizes the material effectively."
+"W3-Microeconomics_ Demand, Supply 1.pptx",Beginner,"Here is a concise study summary of the course material, tailored for a beginner student.
 
 ---
 
 # Study Summary: Demand, Supply, Market Balance, and Firm Scale
 
 ### 1. Consumer Demand
-*   **Effective Demand:** Economic demand requires both *willingness* (desire) and *ability to pay* (purchasing power). 
-*   **The Law of Demand:** An inverse relationship exists between price and quantity demanded: as prices fall, buyers purchase more (and vice versa).
-*   **Why Demand Slopes Downward:**
-    *   *Income Effect:* Lower prices increase your real purchasing power, leaving you with extra cash.
-    *   *Substitution Effect:* Consumers replace relatively more expensive items with cheaper alternatives.
-*   **Shifting the Demand Curve:** Factors other than price—such as consumer income, modern trends, and the prices of related goods (substitutes and complements)—shift the entire demand curve left or right.
+* **Effective Demand:** Wanting a product is not enough; you must also have the *ability to pay* (purchasing power).
+* **The Law of Demand:** As a product's price goes down, buyers purchase more of it. As the price rises, they buy less (an inverse relationship).
+* **Why We Buy More When Prices Fall:**
+  * *Income Effect:* Lower prices leave you with extra cash, increasing your real purchasing power.
+  * *Substitution Effect:* Buyers switch from expensive items to cheaper alternatives.
+* **Shifting the Demand Curve:** Factors like changes in consumer income, local trends, or the prices of related goods (substitutes and complements) can shift the entire demand line.
 
 ### 2. Price Elasticity (Sensitivity)
-*   **Price Elasticity of Demand (PED):** Measures how strongly consumers react when prices change (the ratio of percentage change in quantity to percentage change in price).
-*   **Elastic vs. Inelastic:** 
-    *   *Elastic:* High sensitivity; easy alternatives exist (e.g., switching between rival cafes), causing sales to drop sharply when prices rise.
-    *   *Inelastic:* Low sensitivity; vital goods with no close substitutes (e.g., life-saving insulin, tap water), where price jumps cause tiny changes in consumption.
-*   **Exceptions:** *Veblen Goods* (luxuries where high prices signal prestige) and *Giffen Goods* (essential survival staples consumed more intensely when prices rise).
+* **Elasticity:** Measures how strongly consumers react when a price changes (like a stretching rubber band).
+  * **Elastic (High Sensitivity):** A small price change causes a massive change in sales because easy alternatives exist (e.g., swapping between rival cafes).
+  * **Inelastic (Low Sensitivity):** Price changes barely affect purchases because the item is essential and hard to replace (e.g., tap water or insulin).
 
 ### 3. Producer Supply
-*   **The Law of Supply:** Driven by the profit motive, a direct relationship exists between price and supply: as market prices rise, businesses supply more units.
-*   **Shifting the Supply Curve:** Changes in input costs (wages, rent), technological breakthroughs (automation), or the number of market rivals shift the entire supply line.
+* **The Law of Supply:** Driven by the profit motive, businesses supply more units as the market price rises, and reduce output when prices fall (a direct relationship).
+* **Shifting the Supply Curve:** Changes in input costs (like wages or rent), new technology, or the number of competitors shift the entire supply line.
 
 ### 4. Market Balance (Equilibrium)
-*   **Equilibrium (Point E):** The price point where *Quantity Demanded = Quantity Supplied*. Shelves are balanced with no unsold stock or long lines.
-*   **Market Imbalances:**
-    *   *Surplus (Price too high):* Excess inventory forces sellers to offer discounts, pulling prices down.
-    *   *Shortage (Price too low):* High competition among buyers bids prices back upward.
-*   **Market Shocks:** Demand surges (e.g., heatwaves driving up AC sales) and supply freezes (e.g., weather destroying crop yields) shift curves and alter market prices.
+* **Equilibrium (Point E):** The exact point where *Quantity Demanded* equals *Quantity Supplied*. The market is in harmony, with no empty shelves or wasted stock.
+* **Imbalances:**
+  * *Surplus (Price too high):* Excess inventory forces sellers to offer discounts, pulling the price down.
+  * *Shortage (Price too low):* High demand and low supply cause buyers to compete, bidding the price back upward.
 
-### 5. Firm Scale & Production Horizons
-*   **Short Run vs. Long Run:** In the short run, at least one input is fixed, leading to *diminishing returns* if variable labor is over-added. In the long run, all factors can be modified.
-*   **Three Phases of Long-Run Average Cost (AC):**
-    1.  *Economies of Scale:* Unit costs drop as the firm expands through specialization, automation, and bulk purchasing.
-    2.  *Minimum Efficient Scale (MES):* The optimal dip where the firm achieves peak production cost efficiency.
-    3.  *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape and coordination drag.
-*   **Internal vs. External Economies:** Internal cost reductions happen inside a single company (e.g., bulk volume discounts), while external economies occur when an entire industry clusters geographically (e.g., Silicon Valley).",6.34,6.3388408329337835,3621,,5,5,5,The summary maintains high fidelity to the text while incorporating slightly more technical terminology appropriate for an intermediate student.
-"W3-Microeconomics_ Demand, Supply 1.pptx",Advanced,"Here is your advanced study summary based strictly on the provided course material.
+### 5. Firm Scale and Efficiency
+* **Short Run vs. Long Run:** In the *short run*, at least one input is fixed (like store space), leading to crowding and diminishing returns. In the *long run*, all inputs can be expanded.
+* **Economies of Scale (Falling Unit Costs):** As a company expands its production scale, average costs drop due to worker specialization, heavy automation, and bulk purchasing discounts. 
+* **Diseconomies of Scale:** If a company grows *too* big, bureaucracy, communication loss, and coordination drag can cause unit costs to rise again.",5.567,5.566868958063424,3442,,5,5,5,"The summary is highly accurate, covers all core themes, and uses accessible language and clear bullet points perfect for a beginner."
+"W3-Microeconomics_ Demand, Supply 1.pptx",Intermediate,"Here is a concise study summary of the lecture material, tailored for an intermediate student level:
 
-# Principles of Economics: Study Summary (Advanced Level)
+# Study Summary: Demand, Supply, Market Balance, and Firm Scale
 
-## 1. Consumer Demand & Price Elasticity
-*   **Effective Demand:** Desire alone is insufficient; demand requires both willingness to buy and the financial ability to pay.
-*   **Law of Demand:** An inverse relationship exists between price and quantity demanded. 
-*   **Drivers of Demand Change:** 
-    *   *Income Effect:* Lower prices expand real purchasing power.
-    *   *Substitution Effect:* Consumers naturally switch from relatively expensive alternatives to cheaper options.
-*   **Curve Shifts vs. Movements:** A change in price results in a *movement along* the demand curve. Non-price factors—such as consumer income, tastes, and the prices of related goods (substitutes and complements)—*shift the entire curve*.
-*   **Price Elasticity of Demand (PED):** Measures consumer sensitivity to price changes (the ratio of percentage change in quantity demanded to percentage change in price). Goods with easy alternatives are *elastic*, while vital goods (e.g., insulin) are *inelastic*.
-*   **Exceptions:** *Veblen goods* (high prices signal luxury and prestige) and *Giffen goods* (extreme survival staples where higher prices force increased consumption due to budget constraints).
+## Key Concepts
 
-## 2. Producer Supply & Market Equilibrium
-*   **Law of Supply:** A direct relationship exists where higher market prices incentivize businesses to supply more units.
-*   **Curve Shifts:** Changes in input costs, technology, or the number of market rivals shift the entire supply curve.
-*   **Market Equilibrium (Point E):** Occurs where quantity demanded equals quantity supplied.
-    *   *Surplus:* Price set too high, leading to unsold stock and price corrections via discounts.
-    *   *Shortage:* Price set too low, leading to long lines and buyers bidding prices upward.
-*   **Market Shocks:** Demand surges (e.g., heatwaves driving up AC sales) shift demand right (higher price/volume), while supply freezes (e.g., agricultural supply contractions) contract supply left and spike prices.
+### 1. Consumer Demand & Elasticity
+*   **Effective Demand:** True economic demand requires both *willingness* to buy and the *ability to pay* (purchasing power).
+*   **The Law of Demand:** An inverse relationship exists between price and quantity demanded. As prices fall, buyers purchase more, driven by two forces:
+    *   *The Income Effect:* Lower prices increase real purchasing power.
+    *   *The Substitution Effect:* Buyers swap expensive items for cheaper alternatives.
+*   **Shifts vs. Movement:** Changes in price cause movement *along* the demand curve. Changes in external factors (income, tastes, or prices of related goods like *substitutes* and *complements*) shift the *entire* curve.
+*   **Price Elasticity of Demand (PED):** Measures how sensitive buyers are to price changes (the ratio of percentage change in quantity to percentage change in price). 
+    *   *Elastic:* High sensitivity (easy to find alternatives).
+    *   *Inelastic:* Low sensitivity (vital goods like insulin or water).
+*   **Exceptions:** *Veblen goods* (luxury items bought for prestige where high prices increase demand) and *Giffen goods* (essential survival staples).
 
-## 3. Firm Scale & Long-Run Production Costs
-*   **Production Horizons:** 
-    *   *Short Run:* At least one input is fixed, leading to *diminishing returns* as variable inputs (like labor) are added.
-    *   *Long Run:* All production factors are variable, allowing firms to choose an optimal operational scale.
+### 2. Producer Supply
+*   **The Law of Supply:** A direct relationship exists between price and supply. Higher market prices incentivize businesses to produce and supply more units.
+*   **Shifts in Supply:** Changes in input costs, technology, or the number of rival firms shift the entire supply curve (e.g., automation reduces costs and shifts supply to the right).
+
+### 3. Market Balance (Equilibrium)
+*   **Equilibrium (Point E):** Occurs where Quantity Demanded equals Quantity Supplied. 
+*   **Imbalances:**
+    *   *Surplus (Price too high):* Inventory exceeds demand; sellers lower prices.
+    *   *Shortage (Price too low):* Demand exceeds supply; buyers bid prices upward.
+*   **Market Shocks:** External events (like heatwaves shifting demand or freezes shrinking supply) alter the equilibrium price and quantity.
+
+### 4. Firm Scale & Production Horizons
+*   **Short Run vs. Long Run:** In the short run, at least one input is fixed, leading to *diminishing returns* as variable inputs (like labor) are added. In the long run, all factors can be scaled.
 *   **Long-Run Average Cost (LRAC) Phases:**
     1.  *Economies of Scale:* Unit costs drop due to specialization, automation, and bulk purchasing.
-    2.  *Minimum Efficient Scale (MES):* The optimal dip representing peak production efficiency and lowest unit cost.
-    3.  *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape, communication loss, and coordination drag.
-*   **Scale Economies Classification:** 
-    *   *Internal Economies:* Cost reductions achieved strictly inside the firm through strategic management and purchasing scale.
-    *   *External Economies:* Cost advantages gained when an entire industry clusters in a single geographic region (shared infrastructure and talent pools).",10.329,10.328930832911283,3518,,5,5,5,"The summary is concise, professional, and synthesizes the material effectively for an advanced learner without adding external information."
+    2.  *Minimum Efficient Scale (MES):* The optimal plant size where unit costs are minimized.
+    3.  *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape and communication breakdowns.
+*   **Economies Types:** *Internal economies* stem from a single firm's scale decisions, while *external economies* arise when an entire industry clusters in one geographic region.",5.427,5.426288167014718,3512,,5,5,5,"The summary maintains high fidelity to the text while introducing more technical terminology (e.g., LRAC, MES) appropriate for an intermediate student."
+"W3-Microeconomics_ Demand, Supply 1.pptx",Advanced,"Here is a concise, advanced-level study summary based on the provided material:
+
+# Principles of Economics: Study Summary
+
+## Key Concepts
+
+### 1. Consumer Demand & Elasticity
+* **Effective Demand:** Requires both the willingness to buy *and* the ability to pay (purchasing power). Desire alone does not constitute economic demand.
+* **Law of Demand:** An inverse relationship exists between price and quantity demanded. Driven by the **Income Effect** (changes in real purchasing power) and the **Substitution Effect** (replacing relative goods).
+* **Demand Shifts vs. Movements:** A change in price causes a *movement along* the demand curve. Non-price factors (income, tastes, and prices of related goods like **substitutes** and **complements**) shift the *entire* curve.
+* **Price Elasticity of Demand (PED):** Measures consumer sensitivity to price changes. 
+  * *Elastic:* High sensitivity, easy substitutes (e.g., cafe coffee).
+  * *Inelastic:* Low sensitivity, vital goods with no substitutes (e.g., insulin).
+* **Exceptions:** *Veblen Goods* (high price signals prestige) and *Giffen Goods* (inferior survival staples consumed more as prices rise).
+
+### 2. Producer Supply & Market Equilibrium
+* **Law of Supply:** A direct relationship where higher market prices incentivize higher output, creating an upward-sloping supply curve. 
+* **Supply Shifts:** Driven by input costs, new technology, and the number of market rivals.
+* **Market Equilibrium (Point E):** The price where Quantity Demanded equals Quantity Supplied.
+  * *Surplus (Price too high):* Excess inventory forces sellers to discount prices.
+  * *Shortage (Price too low):* High competition among buyers drives prices upward.
+* **Market Shocks:** Demand surges raise price and volume; supply freezes (like agricultural crop failures) restrict supply and spike prices.
+
+### 3. Firm Scale and Production Costs
+* **Production Horizons:** 
+  * *Short Run:* At least one input is fixed, leading to *diminishing returns* as variable inputs (e.g., labor) are added.
+  * *Long Run:* All factors of production are flexible.
+* **Long-Run Average Cost (LRAC) Phases:**
+  * *Economies of Scale:* Unit costs drop due to specialization, automation, and bulk purchasing.
+  * *Minimum Efficient Scale (MES):* The optimal plant size achieving the lowest unit cost.
+  * *Diseconomies of Scale:* Unit costs rise due to bureaucratic red tape, communication loss, and coordination drag.
+* **Economies Classification:** *Internal economies* stem from a single firm's expansion and management decisions; *external economies* arise from geographic industry clustering (e.g., Silicon Valley).",4.124,4.123926041997038,3435,,5,5,5,"The summary is concise and professional, effectively synthesizing the lecture into a high-level overview suitable for an advanced student."
 W4-How Markets Work and Market Structures.pptx,Beginner,"Here is a concise study summary of the course material, tailored for a beginner level:
 
-### Study Summary: How Markets Work & The Four Market Structures
+### **Study Summary: How Markets Work & The Four Market Structures**
 
-#### **Key Concepts**
-
-*   **Market Equilibrium ($Q_s = Q_d$):** The natural balance where the quantity sellers want to produce equals the quantity buyers want to purchase. There is no surplus or shortage, and the ""Invisible Hand"" automatically fixes imbalances without state intervention.
-*   **Static vs. Dynamic Analysis:** Static analysis looks only at beginning and ending states, while dynamic analysis studies price and quantity movements over time.
-*   **Barriers to Entry:** Obstacles that make it hard to enter a market. Low barriers (like a local coffee shop) lead to fierce competition and low profits; high barriers (like a commercial airline) allow firms to set prices.
-*   **The Four Market Structures:**
-    1.  **Perfect Competition:** Countless sellers, identical products, perfect information, and zero entry barriers. Firms are ""price takers"" with zero pricing power (e.g., commodity exchanges).
-    2.  **Monopoly:** A single seller with no close substitutes and impassable entry barriers. The firm is a ""price maker"" (e.g., utility infrastructure or patented drugs). Price discrimination is often used (personalized, volume-based, or group-based).
-    3.  **Oligopoly & Duopoly:** A few giant firms dominate the market. They face interdependent choices (game theory), meaning price-cutting usually fails because rivals will match it, leading firms to compete on branding instead. Firms may form cartels (like OPEC+) to control prices.
-    4.  **Monopolistic Competition:** Many sellers offering differentiated products using branding, status, and features to command higher prices (e.g., Starbucks or sneakers).
-*   **Monopsony:** A market structure where there is a single powerful buyer facing many sellers (e.g., a single processing plant buying from many farmers), giving the buyer the power to dictate low prices.",1.957,1.9566443340154365,2984,,5,5,5,"The summary is highly accurate, covers all essential blocks, and uses accessible language perfect for a beginner."
-W4-How Markets Work and Market Structures.pptx,Intermediate,"Here is a concise study summary of the course material, tailored for an intermediate level.
+#### **Key Concepts & Foundations**
+* **Economic Market:** Any physical or digital place where buyers and sellers exchange money for goods and services (e.g., street bazaars, Amazon, the App Store).
+* **Market Equilibrium ($Q_s = Q_d$):** The natural balance point where supply equals demand. There is no surplus (unsold stock) and no shortage (empty shelves), maximizing social welfare automatically through the ""Invisible Hand.""
+* **Static vs. Dynamic Analysis:** Static analysis looks only at the beginning and final states, while dynamic analysis studies how prices and quantities change over time.
 
 ---
+
+#### **The Four Market Structures**
+Markets are categorized based on how many sellers exist, the type of product, and how much control they have over pricing.
+
+1. **Perfect Competition**
+   * **Characteristics:** Countless buyers and sellers, identical products, perfect information, and free entry/exit.
+   * **Key Feature:** Firms are ""price takers"" with zero pricing power and zero advertising (since products are identical, like wheat). 
+   * **Short-Run & Long-Run:** Firms stay open during short-term losses if prices cover variable costs ($P \ge AVC$). In the long run, free entry drives economic profits down to zero.
+
+2. **Monopoly**
+   * **Characteristics:** A single seller controls the entire market with zero close substitutes. 
+   * **Key Feature:** The firm is a ""price maker"" with extreme entry barriers (natural, legal/patents, or technological). 
+   * **Pricing Strategies:** Monopolies use price discrimination (charging different prices based on person, quantity, or group) and face a downward-sloping demand curve where Marginal Revenue is less than Price ($MR < P$).
+   * *Note on Buyers:* A **Monopsony** occurs when there is only *one buyer* facing many sellers (e.g., a single processing plant buying from many farmers).
+
+3. **Oligopoly**
+   * **Characteristics:** A few giant firms dominate the market (can be pure/identical, like steel, or differentiated, like smartphones and gaming consoles).
+   * **Key Feature:** Game theory dictates that firms watch each other closely. Because price cuts are quickly matched and price hikes lose customers, prices tend to freeze, and competition shifts to advertising and branding. 
+   * **Cartels:** Firms sometimes form secret or public agreements (like OPEC+) to limit production and fix prices.
+
+4. **Monopolistic Competition**
+   * **Characteristics:** Many sellers offering differentiated products using heavy branding, status, and loyalty (e.g., Starbucks, branded sneakers, shampoos).
+   * **Key Feature:** Low entry barriers combined with high advertising to create a ""moat"" around the product, allowing moderate pricing power.
+
+---
+
+#### **Quick Comparison Table**
+| Market Structure | Sellers | Product Type | Price Control | Advertising | Entry Barriers |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Perfect Comp.** | Countless | Identical | Zero (Price Taker) | Zero | None |
+| **Oligopoly** | Few Giants | Same / Distinct | Mutual Watch | High | Very High |
+| **Monop. Comp.** | Many | Differentiated | Moderate | Very High | Low |
+| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable |
+
+* **Final Takeaway:** Consumers benefit most from **Perfect Competition** (lowest prices), while business founders aim for **Monopolies** or **Monopolistic Competition** to gain pricing power and profits.",3.676,3.6753704170696437,3364,,5,5,5,"The summary is highly accurate, covers all key blocks, and uses accessible language appropriate for a beginner."
+W4-How Markets Work and Market Structures.pptx,Intermediate,"Here is a concise study summary of the course material, adapted for an intermediate student:
 
 # Study Summary: How Markets Work & The Four Market Structures
 
 ## Key Concepts
 
 ### 1. Market Fundamentals & Mechanics
-* **Equilibrium ($P_e$):** The natural balance where supply equals demand ($Q_s = Q_d$), resulting in zero surplus, zero shortage, and maximum social welfare.
-* **Surplus vs. Shortage:** If $P > P_e$, unsold stock causes competitive price drops (surplus). If $P < P_e$, empty shelves trigger consumer bidding wars, raising prices (shortage). The **Invisible Hand** restores equilibrium automatically.
-* **Economic Methodology:** *Static analysis* compares only beginning and final states, while *dynamic analysis* tracks step-by-step movements over time.
-* **Barriers to Entry:** Capital requirements, legal rules, and technology dictate competition and profitability (e.g., low barriers in a local coffee shop vs. extreme barriers in a commercial airline).
-
----
+*   **Market Equilibrium ($Q_s = Q_d$):** The natural balance point where supply equals demand, leaving zero surplus and zero shortage, thereby maximizing social welfare.
+*   **Price Adjustment (The Invisible Hand):** When a surplus ($P > P_e$) occurs, excess inventory forces prices down. When a shortage ($P < P_e$) occurs, bidding wars push prices back up automatically.
+*   **Economic Analysis:** 
+    *   *Static Analysis:* Examines only the beginning and final states (e.g., price moving from $10 to $15).
+    *   *Dynamic Analysis:* Studies step-by-step movements over time (e.g., how harvest delays alter daily bids).
+*   **Barriers to Entry:** Capital requirements and regulations that dictate how difficult it is to enter an industry (e.g., minimal capital for a local coffee shop vs. tens of millions for a commercial airline).
 
 ### 2. The Four Market Structures
 
-| Market Structure | Number of Sellers | Product Type | Price Control | Advertising | Entry Barriers | Real-World Examples |
+| Market Structure | Number of Sellers | Product Type | Price Control | Advertising | Entry Barriers | Real-World Example |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Perfect Competition** | Countless | Identical | Zero (Price Taker) | Zero | None | Commodity/Currency Exchanges (CBOT) |
-| **Oligopoly** | Few Giants | Same or Distinct | Mutual Watch | High (Branding) | Very High | Commercial aviation, Mobile OS (iOS/Android), Oil (OPEC+) |
-| **Monopolistic Competition** | Many | Differentiated | Moderate (Loyalty) | Very High | Low | High-street coffee (Starbucks), Shampoos, Sneakers |
-| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable | Utility grids, Patented drugs (Ozempic) |
+| **Perfect Competition** | Countless | Identical | Zero (Price Taker) | Zero | None | Grain/Commodity Exchanges |
+| **Oligopoly** | Few Giants | Same or Distinct | Mutual Watch | High (Branding) | Very High | Aviation (Boeing/Airbus), Telco |
+| **Monopolistic Comp.** | Many | Differentiated | Moderate (Loyalty) | Very High | Low | Starbucks, Branded Sneakers |
+| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable | City Water Authorities, Patents |
+
+#### A. Perfect Competition
+*   **Pillars:** Countless buyers/sellers, identical products, perfect information, and free entry/exit. 
+*   **The Shutdown Rule (Short-Run):** A firm stays open at a loss if price covers average variable costs ($P \ge AVC$). If $P < AVC$, operations must halt immediately.
+*   **Long-Run Equilibrium:** High initial profits attract new entrants, flooding the market until economic profits fall to zero.
+
+#### B. Monopoly & Monopsony
+*   **Monopoly:** A single ""price maker"" with zero close substitutes and extreme barriers to entry (Natural, Legal/Patents, or Technology). 
+*   **Pricing Rule:** Because demand slopes downward, a monopolist must lower prices to sell more, meaning **Marginal Revenue is less than Price ($MR < P$)**.
+*   **Price Discrimination:** Charging different prices based on personalized willingness to pay (1st degree), quantity/usage tiers (2nd degree), or group/region (3rd degree).
+*   **Monopsony:** A market with a single buyer (e.g., Walmart or a single processing plant) who holds the power to dictate low prices to suppliers.
+
+#### C. Oligopoly & Game Theory
+*   **Oligopoly:** A market dominated by a few giants (Pure like cement, or Differentiated like gaming consoles).
+*   **Sweezy Result:** Because rivals match price cuts instantly but ignore price increases, prices tend to freeze, shifting competition toward advertising and branding.
+*   **Cartels:** Secret or public collusion (e.g., OPEC+) to artificially cap production and mimic a monopoly.
+
+#### D. Monopolistic Competition
+*   **High-Street Branding:** Many firms sell slightly differentiated products. Companies use branding, status, and design (like Starbucks or designer sneakers) to create loyalty and command a price markup despite low entry barriers. 
+
+### Final Takeaway
+Consumers thrive under **Perfect Competition** (lowest prices, max output), while business founders aim for **Monopoly** or **Monopolistic Competition** to gain pricing power and sustainable profits.",6.22,6.219162167049944,3439,,5,5,5,"The summary maintains professional terminology while providing clear, structured explanations suitable for an intermediate student."
+W4-How Markets Work and Market Structures.pptx,Advanced,"# Study Summary: Market Structures & Economic Mechanics
+
+## 1. Market Fundamentals & Equilibrium
+* **Economic Markets:** Physical meeting places (e.g., street bazaars) or digital global platforms (e.g., Amazon, App Store) where buyers and sellers exchange value.
+* **Market Equilibrium ($Q_s = Q_d$):** The natural balance point where supply equals demand, leaving zero surplus or shortage and maximizing social welfare without government force.
+* **Price Adjustment (The Invisible Hand):**
+  * **Surplus ($P > P_e$):** Excess supply causes warehouses to fill and competitive discounts push prices down.
+  * **Shortage ($P < P_e$):** Excess demand causes empty shelves and consumer bidding wars, pushing prices up.
+* **Economic Analysis:** **Static analysis** examines only beginning and final states, while **dynamic analysis** studies step-by-step movements over time.
 
 ---
 
-### 3. Deep Dive into Market Behaviors
-
-* **Perfect Competition & Shutdown Rules:** Firms are price takers with no need for advertising. In the short run, a firm stays open at a loss if price covers average variable costs ($P \ge AVC$); otherwise, it shuts down immediately ($P < AVC$). In the long run, free entry drives economic profit to zero.
-* **Monopoly Power & Pricing:** A single supplier acts as a *price maker*. Because of downward-sloping demand, lowering prices reduces revenue on earlier units, meaning **Marginal Revenue is less than Price ($MR < P$)**. Monopolies form via natural infrastructure, legal patents, or tech moats, and use **Price Discrimination** (1st, 2nd, and 3rd Degree) to maximize revenue.
-* **Monopsony & Complex Power:** A *monopsony* occurs when there is only a single buyer who dictates terms (e.g., agricultural processing plants). A *bilateral monopoly* features a single seller facing a single buyer, where price is determined strictly by bargaining power.
-* **Oligopoly & Game Theory:** Dominated by a few large firms. Due to strategic interdependence (cutting prices triggers matching cuts, while raising prices loses market share), prices tend to freeze, shifting competition toward advertising and branding. Firms may also attempt illegal collusive cartels (e.g., OPEC+).
-* **Monopolistic Competition:** Features many firms selling differentiated products. Companies use branding, ambiance, and product variations (like Starbucks or luxury sneakers) to build customer loyalty and command higher prices despite low entry barriers. 
-
----
-**Final Takeaway:** Consumers benefit most from **Perfect Competition** (lowest prices, max output), while business founders aim for **Monopoly** or **Monopolistic Competition** to gain pricing power and sustainable profits.",5.056,5.055315833073109,3374,,5,5,5,"Excellent use of a comparison table and technical terminology (MR < P, AVC) appropriate for an intermediate student."
-W4-How Markets Work and Market Structures.pptx,Advanced,"Here is a concise study summary of the course material, adapted for an advanced academic level.
-
-# Study Summary: Market Structures & Dynamics
-
-## Key Concepts
-
-### 1. Market Mechanics & Equilibrium
-* **Market Equilibrium ($Q_s = Q_d$):** The price point ($P_e$) where supply equals demand, leaving zero surplus and zero shortage, thereby maximizing social welfare.
-* **Self-Correction (The Invisible Hand):** Surpluses ($P > P_e$) drive competitive price cuts; shortages ($P < P_e$) trigger consumer bidding wars, restoring equilibrium automatically.
-* **Static vs. Dynamic Analysis:** Static analysis reviews only beginning and end states, whereas dynamic analysis studies sequential movements over time (e.g., harvest delays or seasonal shifts).
-
-### 2. Market Structure 1: Perfect Competition
-* **Characteristics:** Countless buyers and sellers, identical products, perfect information, and free entry/exit. 
-* **Price Takers:** Individual firms possess zero market power and cannot alter market prices.
-* **Short-Run Shutdown Rule:** Firms stay open at a loss as long as price covers average variable costs ($P \ge AVC$); they shut down immediately if $P < AVC$.
-* **Long-Run Equilibrium:** Temporary economic profits attract new market entrants, flooding supply and driving economic profit down to zero.
-
-### 3. Market Structure 2: Monopoly
-* **Characteristics:** A single seller of a unique good or service with zero close substitutes and impassable entry barriers (Natural, Legal/Patents, or Technological).
-* **Price Maker Dynamics:** Faces a downward-sloping demand curve. Because price cuts reduce revenue across all previous units, **Marginal Revenue is less than Price ($MR < P$)**.
-* **Price Discrimination:** Implemented across three degrees—personalized pricing (1st), quantity tiers (2nd), and group/regional segmentation (3rd).
-* **Related Concepts:** 
-  * *Monopsony:* A single buyer holding dominant pricing leverage over suppliers (e.g., Walmart, ÇAYKUR).
-  * *Bilateral Monopoly:* A single seller facing a single buyer, where pricing is determined by raw bargaining power.
-
-### 4. Market Structure 3: Oligopoly & Duopoly
-* **Characteristics:** Dominated by a few large firms offering either pure (identical) or differentiated products, backed by very high barriers to entry.
-* **Game Theory & Pricing (Sweezy Model):** Firms hesitate to change prices independently; raising prices causes loss of market share, while cutting prices triggers retaliatory matching. Consequently, prices freeze, and competition shifts to advertising and branding.
-* **Collusion & Cartels:** Formal agreements or quotas (e.g., OPEC+) designed to restrict supply and mimic unified monopoly behavior.
-
-### 5. Market Structure 4: Monopolistic Competition
-* **Characteristics:** Many firms with low entry barriers offering heavily differentiated products through branding, ambiance, or status (e.g., high-street coffee, footwear).
-* **Differentiation:** Firms maintain moderate price control and brand loyalty despite underlying product similarity, heavily relying on advertising.
+## 2. Market Structure 1: Perfect Competition
+* **Core Characteristics:** Countless buyers and sellers, identical products, perfect information, and free entry and exit.
+* **Price Takers:** Individual firms lack the volume to influence market prices (e.g., commodity exchanges for wheat or currency).
+* **Advertising:** None, as products are standardized and firms can sell all their stock at market price without marketing.
+* **Shutdown Decision:** Firms stay open at a loss in the short run if the price covers average variable costs ($P \ge AVC$). In the long run, economic profits fall to zero due to free market entry.
 
 ---
 
-### Quick-Reference Comparison Matrix
+## 3. Market Structure 2: Monopoly
+* **Core Characteristics:** A single seller controlling the entire supply of a unique good with zero close substitutes. Firms act as ""Price Makers"" with impassable barriers to entry.
+* **Formation Types:** Natural (infrastructure grids), Legal (patents), and Technological (extreme technical moats like ASML).
+* **Revenue Rule:** Because the demand curve slopes downward, the monopolist must lower prices to sell more units, meaning **Marginal Revenue is less than Price ($MR < P$)**.
+* **Price Discrimination:** Can be 1st Degree (personalized pricing), 2nd Degree (quantity and usage tiers), or 3rd Degree (group and regional discounts).
+* **Monopsony:** A market with a single dominant buyer facing many sellers (e.g., a single processing plant for local farmers), giving the buyer wage/price leverage.
+
+---
+
+## 4. Market Structure 3: Oligopoly
+* **Core Characteristics:** A market dominated by a few giant firms selling either pure (identical) or differentiated products. Barriers to entry are very high.
+* **Game Theory & Pricing:** Firms watch each other closely. Raising prices alone causes a massive loss of market share, while cutting prices triggers competitor retaliation, leading to sticky prices and heavy non-price competition (advertising and branding).
+* **Cartels:** Firms or sovereign states (like OPEC+) may collude on production quotas to mimic a unified monopoly.
+
+---
+
+## 5. Market Structure 4: Monopolistic Competition
+* **Core Characteristics:** Many firms selling differentiated products with low entry barriers and moderate pricing power driven by brand loyalty (e.g., Starbucks, high-street fashion, branded shampoos).
+* **Differentiation:** Relies heavily on branding, ambiance, or perceived status to split otherwise similar products into distinct market categories.
+
+---
+
+## Summary Comparison Matrix
 
 | Market Structure | Number of Sellers | Product Type | Price Control | Advertising | Entry Barriers |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Perfect Competition** | Countless | Identical | Zero (Price Taker) | Zero | None |
-| **Oligopoly** | Few Giants | Same or Distinct | Mutual Watch | High | Very High |
-| **Monopolistic Comp.** | Many | Differentiated | Moderate (Loyalty) | Very High | Low |
-| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable |",7.698,7.697757875081152,3362,,5,5,5,"The summary is concise, academically structured, and correctly identifies the theoretical models (Sweezy, MR < P) expected at an advanced level."
+| **Oligopoly** | Few Giants | Same / Distinct | Mutual Watch | High (Branding) | Very High |
+| **Monopolistic Competition** | Many | Differentiated | Moderate (Loyalty) | Very High | Low |
+| **Monopoly** | Only One | Unique | High (Price Maker) | PR Only | Impassable |",5.749,5.74813104106579,3424,,5,5,5,"The summary is concise, technically precise, and effectively synthesizes the core economic concepts for an advanced audience."

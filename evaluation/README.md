@@ -1,7 +1,8 @@
 # EduFlow – Evaluation
 
-This folder contains the evaluation pipeline for EduFlow and a **basic-prompting baseline**
-used as the comparison point for the main system.
+This folder contains the evaluation pipeline for EduFlow. It measures the application's real backend
+through the service contract, so different backend versions can be compared on identical cases.
+Measured results: [RESULTS.md](RESULTS.md).
 
 Owner: Gonca Yıldız (Evaluation)
 
@@ -10,12 +11,12 @@ Owner: Gonca Yıldız (Evaluation)
 | File | Purpose |
 |---|---|
 | `run_eval_app.py` | Main evaluation script. Evaluates any backend that implements the EduFlow service contract (`extract_text`, `generate_summary`, `generate_quiz`, `evaluate_quiz`). |
-| `contract_baseline.py` | Baseline backend (basic prompting, no retrieval). Implements the same service contract, so it can be evaluated with the same script as the main system. |
+| `team_adapter.py` | Runs the team's real backend (`backend/engine.py`) outside Streamlit for evaluation: replaces the Streamlit answer-key store with a dict (as in `tests/test_engine.py`), maps the evaluation `.env` to `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`, records token usage from API responses and retries HTTP 429/503. No team file is modified. |
+| `make_rating_sheet.py`, `compare_ratings.py` | Human review: creates a blind rating sheet (10 questions, 10 feedback items, judge scores hidden, relevant slide text shown) and compares human scores with judge scores (mean, exact and within-1 agreement). |
 | `judge.py` | LLM-as-judge prompts and scoring functions for summaries, quiz questions and feedback. |
 | `llm.py` | Shared LLM client (OpenAI-compatible API): reads configuration, rate limiting, retries on HTTP 429/503, stops on daily quota errors. |
+| `basic_prompting.py` | Approach 1 (baseline): basic zero-shot prompting. Same contract, transport, model and PDF extraction as the application; only the prompts differ (identical to the first backend version, commit `db8591b`). |
 | `materials.py` | Reads course material from PDF, PPTX or TXT. |
-| `run_eval.py`, `baseline_tutor.py`, `mock_tutor.py` | Earlier version of the pipeline that tests free-text answer grading with `data/student_answers.csv`. |
-| `data/student_answers.csv` | 36 student answers (18 questions on three economics lectures; for each question one correct answer written in different words and one incorrect answer), labelled `is_correct`. |
 | `env.example.txt` | Configuration template. Copy to `.env` and fill in the API key. |
 
 ## What is measured (`run_eval_app.py`)
@@ -38,10 +39,15 @@ For every course material and every level (Beginner, Intermediate, Advanced):
 - `is_correct_consistent`: `is_correct` equals `selected_index == correct_index`
 - `score_consistent`: `score` equals 100 × correct / total
 - `next_level_ok`: `next_level` follows the application rule (score ≥ 80 → level up, score < 50 → level down)
-- `feedback_correct`, `feedback_helpful`: the explanation for each answer, scored 1–5 by the judge
+- `feedback_correct`, `feedback_helpful`: the student-facing feedback for each answer (the `feedback` field if the
+  backend returns one, otherwise `explanation`), scored 1–5 by the judge
 
-**4. Cost and latency**: wall-clock time of each service call; token usage when the backend exposes a
-`USAGE` dictionary (otherwise reported as `n/a`).
+**4. Robustness**: invalid LLM outputs (e.g. malformed JSON, wrong number of questions, failed grounding
+check) are regenerated up to 3 times and counted; regenerations done inside the backend and API retries
+(HTTP 429/503, timeouts) are counted separately.
+
+**5. Cost and latency**: wall-clock time of each service call; total tokens per summary / quiz (summed over all LLM calls,
+including internal regenerations) taken from the API response `usage` field (`n/a` if the provider does not return it).
 
 Output: `results/app_<SERVICES>/` → `summaries.csv`, `questions.csv`, `feedback.csv`, `summary.csv`
 (per-item judge reasons are included in the CSV files).
@@ -62,8 +68,9 @@ Configuration (`.env`):
 | `OPENAI_API_KEY`, `OPENAI_BASE_URL` | API key and endpoint (OpenAI-compatible; e.g. Gemini's OpenAI-compatible endpoint) |
 | `JUDGE_MODE` | `api` (real judge) or `mock` (random scores, for testing the pipeline only) |
 | `JUDGE_MODEL` | model used as judge |
-| `TUTOR_MODEL` | model used by the baseline backend |
-| `SERVICES` | `baseline` (`contract_baseline.py`), `team` (the application's `shared/services.py`), `mock` (`shared/mock_data.py`) |
+| `SERVICES` | `team` (real backend via `team_adapter.py`, default), `basic` (`basic_prompting.py`) or `mock` (`shared/mock_data.py`, pipeline test only) |
+| `EDUFLOW_PATH` | repository root (default: parent folder of `evaluation/`) |
+| `TEAM_MODEL` | model used by the backend during evaluation |
 | `QUIZ_COUNT` | questions per quiz (default 5) |
 | `EVAL_LEVELS` | levels to evaluate (default `Beginner,Intermediate,Advanced`) |
 | `JUDGE_MIN_INTERVAL` | minimum seconds between calls to the same model (default 13, for free-tier limits) |
@@ -71,25 +78,32 @@ Configuration (`.env`):
 Generated content and judge scores are cached in `results/app_<SERVICES>/cache.json`; an interrupted
 run continues from where it stopped. Delete this file to start a new run.
 
+## Human review
+
+```bash
+python make_rating_sheet.py          # results/app_team/human_ratings.xlsx
+python compare_ratings.py            # judge vs human agreement
+```
+
 ## Design choices
 
-- **Same contract for all systems.** The baseline and the main system are evaluated by the same script
-  through the same four functions, so their results are directly comparable.
-- **Judge model different from the tutor model**, to reduce self-preference bias and to avoid sharing
+- **Same contract for every version.** Each backend version is evaluated by the same script through the
+  same four functions, so results are directly comparable.
+- **Judge model different from the generation model**, to reduce self-preference bias and to avoid sharing
   rate limits.
 - **Batched judge calls** (all questions of one quiz, or 10 feedback items, per request) to stay within
   free-tier request limits.
+- **Feedback simulation is deterministic** (question *i* → option *i* mod 4), so both systems receive the
+  same answer pattern.
 - **Answer keys are not exposed by `generate_quiz`** (as required by the contract); the evaluation reads
   `correct_index` from the `details` returned by `evaluate_quiz`.
 
 ## Limitations
 
-- Judge scores are produced by an LLM and have not yet been validated against human ratings.
-- If the judge and the tutor use models from the same family, the judge may rate the tutor's output
+- Judge scores are produced by an LLM; agreement with human ratings is measured on a small sample only.
+- If the judge and the generator use models from the same family, the judge may rate the generated output
   more favourably.
 - The simulated student answers are deterministic and do not represent real student behaviour.
-- The incorrect answers in `data/student_answers.csv` are clearly wrong; partially correct or ambiguous
-  answers are not covered.
 - Course materials are not included in the repository.
 
 `.env`, `results/` and `data/materials/` are excluded by `.gitignore`. No API keys are stored in this repository.

@@ -1,16 +1,16 @@
 """
-LLM-as-judge: üretilen soruları ve feedback'leri puanlar.
+LLM-as-judge: scores generated summaries, quiz questions and feedback.
 
-JUDGE_MODE=mock  -> API çağırmaz, rastgele puan verir (script'i test etmek için)
-JUDGE_MODE=api   -> OpenAI-uyumlu bir API çağırır (OpenAI, Gemini'nin OpenAI-uyumlu
-                    endpoint'i vb.). .env dosyasına OPENAI_API_KEY, OPENAI_BASE_URL,
+JUDGE_MODE=mock  -> no API call, random scores (for testing the pipeline only)
+JUDGE_MODE=api   -> calls an OpenAI-compatible API (OpenAI, Gemini's OpenAI-compatible
+                    endpoint, etc.). Set OPENAI_API_KEY, OPENAI_BASE_URL,
                     JUDGE_MODEL yaz.
 """
 import json
 import os
 import random
 
-from llm import as_list, call_json  # .env dosyasını da okur
+from llm import as_list, call_json  # also loads .env
 
 JUDGE_MODE = os.getenv("JUDGE_MODE", "mock")
 
@@ -69,7 +69,7 @@ Answer ONLY in JSON:
 
 
 def judge_summary_batch(material: str, items: list) -> list:
-    """items: [{level, summary}, ...] – aynı materyalin özetleri tek çağrıda."""
+    """items: [{level, summary}, ...] – all summaries of one material in one call."""
     if JUDGE_MODE == "mock":
         return [{"faithful": random.randint(3, 5), "coverage": random.randint(2, 5),
                  "level_fit": random.randint(3, 5), "reason": "mock"} for _ in items]
@@ -79,7 +79,7 @@ def judge_summary_batch(material: str, items: list) -> list:
 
 
 def judge_quiz(material: str, questions: list, level: str) -> list:
-    """Bir quiz'in TÜM sorularını tek API çağrısında puanlar (kota tasarrufu)."""
+    """Scores ALL questions of one quiz in a single API call (saves free-tier quota)."""
     if JUDGE_MODE == "mock":
         return [{k: random.randint(3, 5) for k in
                  ["grounded", "answer_correct", "clarity", "difficulty_match"]} | {"reason": "mock"}
@@ -92,7 +92,7 @@ def judge_quiz(material: str, questions: list, level: str) -> list:
 
 
 def judge_feedback_batch(items: list) -> list:
-    """items: [{question, correct_answer, student_answer, tutor_feedback}, ...] – tek çağrı."""
+    """items: [{question, correct_answer, student_answer, tutor_feedback}, ...] – one call."""
     if JUDGE_MODE == "mock":
         return [{"feedback_correct": random.randint(3, 5),
                  "feedback_helpful": random.randint(2, 5), "reason": "mock"} for _ in items]

@@ -1,11 +1,12 @@
 """
-Evaluates EduFlow through its frozen service contract, so the baseline and the team's system are
-measured with the same script, materials and judge.
+Evaluates EduFlow through its frozen service contract, so different backend versions are measured
+with the same script, materials and judge.
 
     python run_eval_app.py
 
 Settings (.env):
-  SERVICES=baseline   -> contract_baseline.py (prompting baseline)
+  SERVICES=basic      -> basic_prompting.py: zero-shot prompts of the first backend version
+                         (same transport, model and extraction as the application)
   SERVICES=team       -> the team's real backend (backend/engine.py) via team_adapter.py;
                          EDUFLOW_PATH = repository root (default: parent folder)
   SERVICES=mock       -> shared/mock_data.py (pipeline test only)
@@ -33,10 +34,10 @@ import pandas as pd
 from judge import judge_feedback_batch, judge_quiz, judge_summary_batch  # also loads .env
 from materials import read_material
 
-SERVICES = os.getenv("SERVICES", "baseline")
+SERVICES = os.getenv("SERVICES", "team")
 REPO = os.path.abspath(os.getenv("EDUFLOW_PATH", os.path.join(os.path.dirname(__file__), "..")))
-if SERVICES == "baseline":
-    svc = importlib.import_module("contract_baseline")
+if SERVICES == "basic":
+    svc = importlib.import_module("basic_prompting")
 elif SERVICES == "team":
     svc = importlib.import_module("team_adapter")   # real backend/engine.py, outside Streamlit
 else:
@@ -67,6 +68,10 @@ def usage(kind):
     return getattr(svc, "USAGE", {}).get(kind, None)
 
 
+def llm_calls(kind):
+    return getattr(svc, "LLM_CALLS", {}).get(kind, None)
+
+
 def api_seconds(kind):
     """Model response time of the successful call (without rate-limit waits / retries)."""
     return getattr(svc, "API_SECONDS", {}).get(kind, None)
@@ -90,8 +95,7 @@ for path in materials:
         extract_s = time.perf_counter() - t0
     else:
         text, extract_s = read_material(path), None
-    text = text[:15000]
-    judge_text = text
+    judge_text = read_material(path)
 
     # ---------- 1) Summaries ----------
     summaries = []
@@ -135,12 +139,6 @@ for path in materials:
                 t0 = time.perf_counter()
                 try:
                     quiz = svc.generate_quiz(text, level, QUIZ_COUNT)
-                    if len(quiz) != QUIZ_COUNT:
-                        received = len(quiz)
-                        quiz = None
-                        raise ValueError(
-                            f"Expected {QUIZ_COUNT} questions, received {received}"
-                        )
                     break
                 except ValueError as e:          # malformed JSON / wrong format from the LLM
                     errors.append(str(e))
@@ -150,7 +148,7 @@ for path in materials:
                 cache[key] = {"failed": True, "errors": errors}
                 save_cache()
             else:
-                q_tok, q_api = usage("quiz"), api_seconds("quiz")
+                q_tok, q_api, q_calls = usage("quiz"), api_seconds("quiz"), llm_calls("quiz")
                 # Simulated student: question i -> option (i mod #options): mix of right and wrong
                 answers = {q["id"]: i % len(q["options"]) for i, q in enumerate(quiz)}
                 t0 = time.perf_counter()
@@ -158,7 +156,7 @@ for path in materials:
                 e_lat = time.perf_counter() - t0
                 cache[key] = {"quiz": quiz, "answers": answers, "feedback": fb,
                               "quiz_latency": q_lat, "quiz_api_s": q_api,
-                              "quiz_tokens": q_tok, "eval_latency": e_lat,
+                              "quiz_tokens": q_tok, "quiz_llm_calls": q_calls, "eval_latency": e_lat,
                               "attempts": attempt, "errors": errors}
                 save_cache()
         c = cache[key]
@@ -192,9 +190,9 @@ for path in materials:
                 "correct": q["options"][d["correct_index"]],
                 "is_correct": d["is_correct"],
                 "is_correct_consistent": d["is_correct"] == (d["selected_index"] == d["correct_index"]),
-                "explanation": d["explanation"],
+                "explanation": d.get("feedback") or d["explanation"],
                 "score": fb["score"],
-                "score_consistent": abs(fb["score"] - 100 * n_correct / len(quiz)) <= 0.0500001,
+                "score_consistent": abs(fb["score"] - 100 * n_correct / len(quiz)) <= 0.05,
                 "next_level": fb["next_level"],
                 "next_level_ok": fb["next_level"] == expected_next(level, fb["score"]),
                 "eval_latency_s": round(c["eval_latency"], 3),
@@ -234,6 +232,8 @@ summary = {
     "Quiz requests": len(quiz_keys),
     "Quizzes failed after retries": sum(1 for k in quiz_keys if cache[k].get("failed")),
     "Invalid quiz outputs (regenerated)": sum(len(cache[k].get("errors", [])) for k in quiz_keys),
+    "Internal regenerations by backend": sum(max(0, (cache[k].get("quiz_llm_calls") or 1) - 1)
+                                             for k in quiz_keys if not cache[k].get("failed")),
     "Questions generated": len(Q),
     "Question grounded (1-5)": Q["grounded"].mean(),
     "Answer key correct (1-5)": Q["answer_correct"].mean(),

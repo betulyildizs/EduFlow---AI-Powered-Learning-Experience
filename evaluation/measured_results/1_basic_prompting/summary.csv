@@ -1,30 +1,31 @@
 Metric,Value
-Services,team
+Services,basic
 Model (services),gemini-3.5-flash-lite
 Model (judge),gemini-3.1-flash-lite
 Materials x levels,3 x 3
 Summary faithful (1-5),5.0
 Summary coverage (1-5),5.0
 Summary level fit (1-5),5.0
-"Avg summary time, wall clock incl. waits (s)",5.647
-"Avg summary time, model API only (s)",5.647
+"Avg summary time, wall clock incl. waits (s)",7.945
+"Avg summary time, model API only (s)",5.512
 Quiz requests,9
 Quizzes failed after retries,0
 Invalid quiz outputs (regenerated),0
+Internal regenerations by backend,0
 Questions generated,45
 Question grounded (1-5),5.0
 Answer key correct (1-5),5.0
 Question clarity (1-5),5.0
-Difficulty match (1-5),4.889
-"Avg quiz time, wall clock incl. waits (s)",6.201
-"Avg quiz time, model API only (s)",6.2
+Difficulty match (1-5),4.822
+"Avg quiz time, wall clock incl. waits (s)",5.332
+"Avg quiz time, model API only (s)",5.332
 Feedback items,45
 Grading consistent (%),100.0
 Score consistent (%),100.0
 Next level follows rule (%),100.0
 Feedback correct (1-5),5.0
-Feedback helpful (1-5),4.889
+Feedback helpful (1-5),4.756
 Avg evaluate time (s),0.0
-Avg tokens per summary,3361.222
-Avg tokens per quiz,3385.111
-API retries (429/503/timeout),0
+Avg tokens per summary,3383.556
+Avg tokens per quiz,3363.444
+API retries (429/503/timeout),1
