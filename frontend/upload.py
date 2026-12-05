@@ -1,23 +1,74 @@
 import streamlit as st
 from shared import services
 from shared.state import reset_outputs
+from frontend.ui import apply_theme, render_context_bar
+
+LEVEL_DESCRIPTIONS = {
+    'Beginner': 'Focuses on core definitions, foundational intuition, and direct factual recall.',
+    'Intermediate': 'Emphasizes conceptual connections, mechanisms, and applied understanding.',
+    'Advanced': 'Covers technical nuances, trade-offs, assumptions, and analytical evaluation.',
+}
+
+
+def _on_level_change() -> None:
+    new_level = st.session_state.upload_level_select
+    if new_level != st.session_state.level:
+        st.session_state.level = new_level
+        reset_outputs()
+        st.session_state.upload_level_notice = new_level
+
 
 def render():
-    st.header('Upload material')
-    level=st.selectbox('Student level',['Beginner','Intermediate','Advanced'],index=['Beginner','Intermediate','Advanced'].index(st.session_state.level))
-    if level != st.session_state.level:
-        st.session_state.level=level
-        reset_outputs()
-    file=st.file_uploader('Course material (PDF)',type=['pdf'])
-    if st.button('Process material',disabled=file is None):
-        try:
-            with st.spinner('Processing...'): text=services.extract_text(file.getvalue())
-            st.session_state.material_text=text
-            st.session_state.material_pdf=file.getvalue()
-            st.session_state.retrieval_index=None
-            st.session_state.retrieval_document_id=None
-            st.session_state.filename=file.name
-            reset_outputs()
-            st.success('Material loaded (mock).' if services.MODE == 'mock' else 'Material loaded.')
-        except Exception as exc: st.error(str(exc))
-    if st.session_state.filename: st.write('Current material:',st.session_state.filename)
+    apply_theme()
+    st.header('Upload Course Material')
+    render_context_bar()
+
+    levels = ['Beginner', 'Intermediate', 'Advanced']
+    with st.container(border=True):
+        st.subheader('1. Select Proficiency Level')
+        level = st.selectbox(
+            'Student Level',
+            levels,
+            index=levels.index(st.session_state.level),
+            key='upload_level_select',
+            on_change=_on_level_change,
+        )
+        st.caption(LEVEL_DESCRIPTIONS[level])
+        notice_level = st.session_state.pop('upload_level_notice', None)
+        if notice_level:
+            st.info(f'Level updated to **{notice_level}**. Previous summary and quiz outputs have been cleared.')
+
+    with st.container(border=True):
+        st.subheader('2. Upload PDF Document')
+        file = st.file_uploader(
+            'Choose a readable PDF file',
+            type=['pdf'],
+            key='upload_pdf_widget',
+            help='Empty, encrypted, or image-only scanned PDFs will be rejected.',
+        )
+        if st.button('Process Material', type='primary', disabled=file is None, key='upload_process_btn'):
+            try:
+                raw_bytes = file.getvalue()
+                with st.spinner('Extracting and validating PDF text...'):
+                    text = services.extract_text(raw_bytes)
+                st.session_state.material_text = text
+                st.session_state.material_pdf = raw_bytes
+                st.session_state.retrieval_index = None
+                st.session_state.retrieval_document_id = None
+                st.session_state.filename = file.name
+                reset_outputs()
+                label = 'Material loaded (mock mode).' if services.MODE == 'mock' else 'Material processed successfully.'
+                st.success(f"{label} Extracted {len(text):,} characters from **{file.name}**.")
+            except Exception as exc:
+                st.error(str(exc))
+
+    if st.session_state.material_text:
+        st.divider()
+        st.subheader('Active Material')
+        st.write(f"**Filename:** `{st.session_state.filename}` ({len(st.session_state.material_text):,} characters)")
+        with st.expander('Preview Extracted Text'):
+            preview = st.session_state.material_text[:2000]
+            if len(st.session_state.material_text) > 2000:
+                preview += '\n\n... [truncated for preview]'
+            st.text(preview)
+        st.info('**Next Step:** Open **Summary** or **Quiz** from the left sidebar.')
