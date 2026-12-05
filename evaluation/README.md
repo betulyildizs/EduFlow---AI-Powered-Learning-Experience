@@ -79,6 +79,33 @@ Configuration (`.env`):
 Generated content and judge scores are cached in `results/app_<SERVICES>/cache.json`; an interrupted
 run continues from where it stopped. Delete this file to start a new run.
 
+## Reproducing the reported results
+
+The results in [RESULTS.md](RESULTS.md) were produced with the three SWE015 lecture PDFs in `data/materials/`
+and these commands (run from this folder):
+
+```bash
+SERVICES=basic python run_eval_app.py              # approach 1 → results/app_basic/
+SERVICES=team  python run_eval_app.py              # approach 2 → results/app_team/
+python analyze_outputs.py results/app_basic results/app_team   # deterministic checks → output_checks.csv
+```
+
+Approach 2 was measured twice: before the fixes (backend commit `433a53d`) and after the fixes (commit `65fc675`);
+for the second run the previous `results/app_team/` folder was renamed so that the cache was not reused.
+The judge receives up to 60,000 characters of each material (the full document for the tested PDFs).
+
+`measured_results/` holds the outputs of these runs:
+
+| Folder | Run |
+|---|---|
+| `1_basic_prompting/` | Approach 1, basic prompting |
+| `2_structured_adaptive/` | Approach 2 before the fixes (commit `433a53d`) |
+| `3_structured_adaptive_fixed/` | Approach 2 after the fixes (commit `65fc675`) |
+
+Each folder contains `summaries.csv`, `questions.csv`, `feedback.csv`, `summary.csv`, `output_checks.csv` and the
+`cache.json` with all generated content and judge scores. In `summary.csv`, "model API only" times count only
+the successful model request; rate-limit waits and retries are excluded.
+
 ## Human review
 
 ```bash
